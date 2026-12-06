@@ -35,7 +35,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/astro-xao/astrolandscape.git",
+    "url": "git+https://github.com/meridian-astro/astrolandscape.git",
     "directory": "packages/search"
   },
   "dependencies": {

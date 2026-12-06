@@ -1,7 +1,7 @@
 import type { Lang } from './lib/data';
 
 /** Public source repository. */
-export const REPO_URL = 'https://github.com/astro-xao/astrolandscape';
+export const REPO_URL = 'https://github.com/meridian-astro/astrolandscape';
 
 /** Path prefix for a language: '' for en (default locale), '/zh' for zh. */
 export const prefix = (lang: Lang) => (lang === 'zh' ? '/zh' : '');

@@ -4,7 +4,7 @@ This file provides guidance to AI coding agents (Claude Code, Codex, Cursor, etc
 
 ## What this is
 
-AstroLandscape — "Mapping the Astronomy Software Ecosystem" (天文软件生态导航). A static, bilingual (en/zh) landscape of astronomy software, modeled on rootsongjc/ai-native-landscape. Built with Astro 7, deployed as a static site at https://landscape.huxulm.dev. GitHub: https://github.com/astro-xao/astrolandscape; npm: `astrolandscape-search`.
+AstroLandscape — "Mapping the Astronomy Software Ecosystem" (天文软件生态导航). A static, bilingual (en/zh) landscape of astronomy software, modeled on rootsongjc/ai-native-landscape. Built with Astro 7, deployed as a static site at https://landscape.huxulm.dev. GitHub: https://github.com/meridian-astro/astrolandscape; npm: `astrolandscape-search`.
 
 Naming rules: the "Astro" prefix collides with the Astro web framework, so user-facing text (titles, meta description, keywords) must say "astronomy software" explicitly. Keep the project brand separate from the author's Rust project Astraea, which is a different project.
 
