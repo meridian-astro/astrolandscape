@@ -1,11 +1,11 @@
 {
   "slug": "eht-imaging",
   "repo": "achael/eht-imaging",
-  "fetchedAt": "2026-12-04T13:47:40.784Z",
+  "fetchedAt": "2026-12-06T11:56:37.617Z",
   "stars": 5335,
-  "forks": 505,
+  "forks": 506,
   "archived": false,
-  "pushedAt": "2026-12-04T12:34:36Z",
+  "pushedAt": "2026-12-05T18:20:15Z",
   "createdAt": "2015-09-22T15:41:48Z",
   "ownerType": "User",
   "commits90": 0,
@@ -14,8 +14,8 @@
   "issuesSampled": 25,
   "issueResponseDays": 46.93,
   "prsSampled": 30,
-  "prMergeRate": 0.9,
-  "prMedianMergeDays": 50.75,
+  "prMergeRate": 0.933,
+  "prMedianMergeDays": 50.8,
   "contributors": 33,
   "topContributorShare": 0.716
 }

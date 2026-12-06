@@ -1,7 +1,7 @@
 {
   "slug": "pyuvdata",
   "repo": "radioastronomysoftwaregroup/pyuvdata",
-  "fetchedAt": "2026-12-04T13:47:40.784Z",
+  "fetchedAt": "2026-12-06T11:56:37.617Z",
   "stars": 103,
   "forks": 43,
   "archived": false,
@@ -9,7 +9,7 @@
   "createdAt": "2015-10-19T20:47:41Z",
   "ownerType": "Organization",
   "commits90": 69,
-  "commits365": 250,
+  "commits365": 249,
   "lastReleaseAt": "2026-11-19T18:37:08Z",
   "issuesSampled": 23,
   "issueResponseDays": 30.91,

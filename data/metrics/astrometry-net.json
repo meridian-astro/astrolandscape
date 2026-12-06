@@ -1,21 +1,21 @@
 {
   "slug": "astrometry-net",
   "repo": "dstndstn/astrometry.net",
-  "fetchedAt": "2026-12-04T13:47:40.784Z",
+  "fetchedAt": "2026-12-06T11:56:37.617Z",
   "stars": 882,
   "forks": 228,
   "archived": false,
-  "pushedAt": "2026-11-19T21:47:02Z",
+  "pushedAt": "2026-12-05T15:41:18Z",
   "createdAt": "2014-06-20T22:21:26Z",
   "ownerType": "User",
-  "commits90": 5,
-  "commits365": 21,
+  "commits90": 10,
+  "commits365": 26,
   "lastReleaseAt": "2024-12-02T21:43:26Z",
   "issuesSampled": 25,
   "issueResponseDays": 0.13,
   "prsSampled": 30,
   "prMergeRate": 0.6,
   "prMedianMergeDays": 0.71,
-  "contributors": 54,
-  "topContributorShare": 0.928
+  "contributors": 55,
+  "topContributorShare": 0.927
 }

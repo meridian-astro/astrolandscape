@@ -1,8 +1,8 @@
 {
   "slug": "aladin-lite",
   "repo": "cds-astro/aladin-lite",
-  "fetchedAt": "2026-12-04T13:47:40.784Z",
-  "stars": 173,
+  "fetchedAt": "2026-12-06T11:56:37.617Z",
+  "stars": 174,
   "forks": 59,
   "archived": false,
   "pushedAt": "2026-12-03T11:04:31Z",
@@ -12,10 +12,10 @@
   "commits365": 69,
   "lastReleaseAt": "2026-12-03T12:56:45Z",
   "issuesSampled": 18,
-  "issueResponseDays": 2.25,
+  "issueResponseDays": 2.29,
   "prsSampled": 30,
-  "prMergeRate": 0.833,
-  "prMedianMergeDays": 2.07,
+  "prMergeRate": 0.867,
+  "prMedianMergeDays": 5.29,
   "contributors": 14,
   "topContributorShare": 0.678
 }

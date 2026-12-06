@@ -1,15 +1,15 @@
 {
   "slug": "sofars",
   "repo": "meridian-astro/sofars",
-  "fetchedAt": "2026-12-05T13:10:25.883Z",
+  "fetchedAt": "2026-12-06T11:56:37.617Z",
   "stars": 13,
   "forks": 1,
   "archived": false,
-  "pushedAt": "2026-12-05T12:13:37Z",
+  "pushedAt": "2026-12-06T03:11:00Z",
   "createdAt": "2025-03-19T10:42:20Z",
   "ownerType": "Organization",
-  "commits90": 6,
-  "commits365": 118,
+  "commits90": 13,
+  "commits365": 125,
   "lastReleaseAt": "2026-11-07T09:41:44Z",
   "issuesSampled": 0,
   "issueResponseDays": null,
@@ -17,5 +17,5 @@
   "prMergeRate": 0.778,
   "prMedianMergeDays": 0,
   "contributors": 3,
-  "topContributorShare": 0.944
+  "topContributorShare": 0.946
 }

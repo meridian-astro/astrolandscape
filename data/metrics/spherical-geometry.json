@@ -1,7 +1,7 @@
 {
   "slug": "spherical-geometry",
   "repo": "spacetelescope/spherical_geometry",
-  "fetchedAt": "2026-12-04T13:47:40.784Z",
+  "fetchedAt": "2026-12-06T11:56:37.617Z",
   "stars": 75,
   "forks": 33,
   "archived": false,
@@ -15,7 +15,7 @@
   "issueResponseDays": 22.95,
   "prsSampled": 30,
   "prMergeRate": 0.8,
-  "prMedianMergeDays": 1.06,
+  "prMedianMergeDays": 1.22,
   "contributors": 31,
   "topContributorShare": 0.309
 }

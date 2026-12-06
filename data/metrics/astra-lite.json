@@ -1,7 +1,7 @@
 {
   "slug": "astra-lite",
   "repo": "art-den/astra_lite",
-  "fetchedAt": "2026-12-04T13:47:40.784Z",
+  "fetchedAt": "2026-12-06T11:56:37.617Z",
   "stars": 54,
   "forks": 5,
   "archived": false,
@@ -13,8 +13,8 @@
   "lastReleaseAt": null,
   "issuesSampled": 19,
   "issueResponseDays": 0.19,
-  "prsSampled": 5,
-  "prMergeRate": 0.8,
+  "prsSampled": 6,
+  "prMergeRate": 0.667,
   "prMedianMergeDays": 3.66,
   "contributors": 2,
   "topContributorShare": 0.999

@@ -1,11 +1,11 @@
 {
   "slug": "hydrax",
   "repo": "isaac-cf-wong/hydrax",
-  "fetchedAt": "2026-12-04T13:47:40.784Z",
+  "fetchedAt": "2026-12-06T11:56:37.617Z",
   "stars": 0,
   "forks": 0,
   "archived": false,
-  "pushedAt": "2026-11-30T06:52:31Z",
+  "pushedAt": "2026-12-05T23:42:58Z",
   "createdAt": "2026-07-30T15:56:45Z",
   "ownerType": "User",
   "commits90": 29,
@@ -14,7 +14,7 @@
   "issuesSampled": 1,
   "issueResponseDays": 60,
   "prsSampled": 30,
-  "prMergeRate": 0.833,
+  "prMergeRate": 0.8,
   "prMedianMergeDays": 0,
   "contributors": 3,
   "topContributorShare": 0.543

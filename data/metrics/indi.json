@@ -1,21 +1,21 @@
 {
   "slug": "indi",
   "repo": "indilib/indi",
-  "fetchedAt": "2026-12-04T13:47:40.784Z",
+  "fetchedAt": "2026-12-06T11:56:37.617Z",
   "stars": 460,
   "forks": 459,
   "archived": false,
-  "pushedAt": "2026-12-04T06:42:40Z",
+  "pushedAt": "2026-12-06T06:28:58Z",
   "createdAt": "2016-05-15T19:56:13Z",
   "ownerType": "Organization",
-  "commits90": 293,
-  "commits365": 521,
+  "commits90": 303,
+  "commits365": 531,
   "lastReleaseAt": "2026-12-01T05:43:39Z",
   "issuesSampled": 30,
   "issueResponseDays": 3.94,
   "prsSampled": 30,
-  "prMergeRate": 0.867,
-  "prMedianMergeDays": 0.41,
+  "prMergeRate": 0.933,
+  "prMedianMergeDays": 0.43,
   "contributors": 201,
-  "topContributorShare": 0.65
+  "topContributorShare": 0.649
 }

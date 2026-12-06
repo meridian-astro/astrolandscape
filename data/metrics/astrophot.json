@@ -1,7 +1,7 @@
 {
   "slug": "astrophot",
   "repo": "autostronomy/astrophot",
-  "fetchedAt": "2026-12-04T13:47:40.784Z",
+  "fetchedAt": "2026-12-06T11:56:37.617Z",
   "stars": 106,
   "forks": 13,
   "archived": false,
@@ -9,13 +9,13 @@
   "createdAt": "2022-03-23T13:51:16Z",
   "ownerType": "Organization",
   "commits90": 16,
-  "commits365": 62,
+  "commits365": 59,
   "lastReleaseAt": "2026-11-23T15:41:04Z",
   "issuesSampled": 12,
   "issueResponseDays": 0.4,
   "prsSampled": 30,
-  "prMergeRate": 0.933,
-  "prMedianMergeDays": 2.75,
+  "prMergeRate": 0.967,
+  "prMedianMergeDays": 2.43,
   "contributors": 8,
   "topContributorShare": 0.872
 }

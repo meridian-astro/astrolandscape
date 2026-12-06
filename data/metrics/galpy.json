@@ -1,8 +1,8 @@
 {
   "slug": "galpy",
   "repo": "jobovy/galpy",
-  "fetchedAt": "2026-12-04T13:47:40.784Z",
-  "stars": 286,
+  "fetchedAt": "2026-12-06T11:56:37.617Z",
+  "stars": 285,
   "forks": 120,
   "archived": false,
   "pushedAt": "2026-12-03T04:51:55Z",
@@ -14,8 +14,8 @@
   "issuesSampled": 20,
   "issueResponseDays": 0.82,
   "prsSampled": 30,
-  "prMergeRate": 0.9,
-  "prMedianMergeDays": 1.42,
+  "prMergeRate": 0.967,
+  "prMedianMergeDays": 1.39,
   "contributors": 40,
   "topContributorShare": 0.89
 }

@@ -1,21 +1,21 @@
 {
   "slug": "survey-sim",
   "repo": "nuclear-multimessenger-astronomy/survey-sim",
-  "fetchedAt": "2026-12-04T13:47:40.784Z",
+  "fetchedAt": "2026-12-06T11:56:37.617Z",
   "stars": 1,
-  "forks": 1,
+  "forks": 2,
   "archived": false,
-  "pushedAt": "2026-12-04T13:49:57Z",
+  "pushedAt": "2026-12-05T19:24:42Z",
   "createdAt": "2026-03-04T14:37:23Z",
   "ownerType": "Organization",
-  "commits90": 39,
-  "commits365": 83,
+  "commits90": 44,
+  "commits365": 88,
   "lastReleaseAt": null,
   "issuesSampled": 0,
   "issueResponseDays": null,
   "prsSampled": 17,
   "prMergeRate": 0.882,
   "prMedianMergeDays": 1.39,
-  "contributors": 2,
-  "topContributorShare": 0.506
+  "contributors": 3,
+  "topContributorShare": 0.523
 }

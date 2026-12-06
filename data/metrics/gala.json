@@ -1,7 +1,7 @@
 {
   "slug": "gala",
   "repo": "adrn/gala",
-  "fetchedAt": "2026-12-04T13:47:40.784Z",
+  "fetchedAt": "2026-12-06T11:56:37.617Z",
   "stars": 153,
   "forks": 64,
   "archived": false,
@@ -15,7 +15,7 @@
   "issueResponseDays": 2.12,
   "prsSampled": 30,
   "prMergeRate": 1,
-  "prMedianMergeDays": 0.75,
+  "prMedianMergeDays": 0.87,
   "contributors": 25,
   "topContributorShare": 0.909
 }

@@ -1,7 +1,7 @@
 {
   "slug": "tetra3rs",
   "repo": "ssmichael1/tetra3rs",
-  "fetchedAt": "2026-12-04T13:47:40.784Z",
+  "fetchedAt": "2026-12-06T11:56:37.617Z",
   "stars": 20,
   "forks": 7,
   "archived": false,
@@ -14,7 +14,7 @@
   "issuesSampled": 12,
   "issueResponseDays": 0.83,
   "prsSampled": 30,
-  "prMergeRate": 0.9,
+  "prMergeRate": 0.867,
   "prMedianMergeDays": 0.01,
   "contributors": 2,
   "topContributorShare": 0.997
