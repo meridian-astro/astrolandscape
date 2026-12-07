@@ -1,52 +1,122 @@
-/* AstroLandscape — printed star-atlas look by day, red night-vision palette by night.
-   Tokens are the only place colors live; components use the variables. */
+/* AstroLandscape — a quiet, data-first research tool. Three themes: light (default), dark, and
+   red night vision for use at the telescope. Tokens are the only place colors live; components
+   use the variables. Every new surface needs a value in all three themes. */
 
 :root {
-  --paper: #e8edf1; /* cool atlas paper */
-  --paper-2: #dde4ea; /* plate bands, inputs */
-  --ink: #15233a; /* chart ink */
-  --ink-2: #4a5b73; /* secondary text */
-  --grid: #a9bacb; /* coordinate grid, rules */
-  --link: #245e9e; /* deep-sky-object blue */
-  --mark: #b0153e; /* H-alpha crimson: focus, active filters */
-  --plate: #fbfcfd; /* backing for logos */
-  /* Radar status tokens (day chart) */
-  --status-covered: #1f6a4c;
-  --status-emerging: #8a6112;
-  --status-legacy: #4a5b73;
-  --status-gap: #b0153e;
+  /* Surfaces: page ground, raised cards, insets */
+  --bg: #f6f7f9;
+  --surface: #ffffff;
+  --surface-2: #f0f2f5;
+  --border: #e1e5ea;
+  --border-strong: #c9d0d9;
+  /* Text */
+  --ink: #0f1722;
+  --ink-2: #5b6676;
+  --ink-3: #8a94a3;
+  /* Instrument blue: links, focus, active state, data bars */
+  --accent: #1f6fd1;
+  --accent-ink: #1a5fb4;
+  --accent-soft: #e6effb;
+  --danger: #d03b2e;
+  --plate: #ffffff; /* backing for logos */
+  --shadow-1: 0 1px 2px rgb(15 23 34 / 0.06);
+  --shadow-2: 0 12px 32px -8px rgb(15 23 34 / 0.18), 0 2px 6px rgb(15 23 34 / 0.06);
+  --overlay: rgb(15 23 34 / 0.32);
+  /* Radar status */
+  --status-covered: #1d7a52;
+  --status-emerging: #a86a0c;
+  --status-legacy: #6b7686;
+  --status-gap: #d03b2e;
   /* Generated tiles (no logo): hue comes from the name, these set saturation/lightness. */
-  --tile-sat: 36%;
-  --tile-bg-l: 87%;
-  --tile-line-l: 66%;
-  --tile-ink-l: 27%;
+  --tile-sat: 26%;
+  --tile-bg-l: 93%;
+  --tile-line-l: 78%;
+  --tile-ink-l: 28%;
 
-  --serif: 'Spectral', 'Noto Serif SC', 'Source Han Serif SC', 'Songti SC', 'SimSun', Georgia, serif;
-  --ui: 'Barlow Semi Condensed', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', system-ui, sans-serif;
+  /* Legacy names, kept so older selectors read the new palette. */
+  --paper: var(--bg);
+  --paper-2: var(--surface-2);
+  --grid: var(--border);
+  --link: var(--accent-ink);
+  --mark: var(--accent);
 
-  /* Type scale: 1.25 ratio on a 17px body */
-  --step--1: 0.84rem;
-  --step-0: 1.0625rem;
-  --step-1: 1.33rem;
-  --step-2: 1.66rem;
-  --step-3: 2.6rem;
+  --sans: 'IBM Plex Sans', 'PingFang SC', 'Noto Sans SC', 'Microsoft YaHei', system-ui, sans-serif;
+  --mono: 'IBM Plex Mono', ui-monospace, 'SFMono-Regular', Consolas, 'PingFang SC', 'Microsoft YaHei', monospace;
+  /* Names on generated map tiles: a condensed face, measured in src/lib/tilename.ts. */
+  --tile-font: 'Barlow Semi Condensed', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+  --serif: var(--sans);
+  --ui: var(--sans);
+
+  /* Type scale on a 15px UI body */
+  --step--2: 0.75rem;
+  --step--1: 0.8125rem;
+  --step-0: 0.9375rem;
+  --step-1: 1.125rem;
+  --step-2: 1.5rem;
+  --step-3: 2rem;
+
+  --r-sm: 4px;
+  --r-md: 8px;
+  --r-lg: 12px;
+  --s-1: 0.25rem;
+  --s-2: 0.5rem;
+  --s-3: 0.75rem;
+  --s-4: 1rem;
+  --s-5: 1.5rem;
+  --s-6: 2.5rem;
 
   --measure: 68ch;
-  --gutter: clamp(1rem, 3vw, 2.25rem);
+  --gutter: clamp(1rem, 3vw, 2rem);
   color-scheme: light;
+}
+
+/* Dark: neutral, layered by borders rather than shadows. */
+:root[data-theme='dark'] {
+  --bg: #0b0e13;
+  --surface: #12161d;
+  --surface-2: #181d26;
+  --border: #242b36;
+  --border-strong: #343d4b;
+  --ink: #e6eaf0;
+  --ink-2: #97a2b3;
+  --ink-3: #6b7585;
+  --accent: #5ea4ff;
+  --accent-ink: #7cb5ff;
+  --accent-soft: #15263d;
+  --danger: #ff6b5e;
+  --plate: #f3f5f8;
+  --shadow-1: none;
+  --shadow-2: 0 16px 40px -8px rgb(0 0 0 / 0.6);
+  --overlay: rgb(0 0 0 / 0.55);
+  --status-covered: #43c18a;
+  --status-emerging: #e3a83c;
+  --status-legacy: #8590a0;
+  --status-gap: #ff6b5e;
+  --tile-sat: 22%;
+  --tile-bg-l: 17%;
+  --tile-line-l: 30%;
+  --tile-ink-l: 82%;
+  color-scheme: dark;
 }
 
 /* Night vision: astronomers dim everything to red to keep their dark adaptation. */
 :root[data-theme='night'] {
-  --paper: #000;
-  --paper-2: #190302;
+  --bg: #000;
+  --surface: #0a0100;
+  --surface-2: #160302;
+  --border: #3a0e07;
+  --border-strong: #5a170b;
   --ink: #e0412f;
   --ink-2: #a8301f;
-  --grid: #4d1309;
-  --link: #ff6a4a;
-  --mark: #ff8a5c;
+  --ink-3: #7a2416;
+  --accent: #ff6a4a;
+  --accent-ink: #ff6a4a;
+  --accent-soft: #240503;
+  --danger: #ff8a5c;
   --plate: #9c2f1c; /* logos are multiplied onto this, giving red monochrome */
-  /* Radar status tokens (night vision: red spectrum only) */
+  --shadow-1: none;
+  --shadow-2: 0 0 0 1px #5a170b;
+  --overlay: rgb(0 0 0 / 0.7);
   --status-covered: #e0553b;
   --status-emerging: #c44028;
   --status-legacy: #8f2818;
@@ -66,35 +136,39 @@
 }
 
 html {
-  background: var(--paper);
+  background: var(--bg);
   color: var(--ink);
-  font-family: var(--serif);
+  font-family: var(--sans);
   font-size: 100%;
   -webkit-text-size-adjust: 100%;
+  -webkit-font-smoothing: antialiased;
+  scrollbar-gutter: stable; /* short pages without a scrollbar don't shift sideways */
 }
 
 body {
   margin: 0;
   font-size: var(--step-0);
   line-height: 1.55;
-  font-variant-numeric: oldstyle-nums proportional-nums;
+  font-variant-numeric: tabular-nums;
 }
 
 :lang(zh) body {
-  line-height: 1.75;
+  line-height: 1.7;
 }
 
 a {
   color: var(--link);
-  text-decoration-thickness: 1px;
-  text-underline-offset: 0.18em;
+  text-decoration: none;
+  transition: color 0.15s;
 }
 a:hover {
-  text-decoration-thickness: 2px;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.2em;
 }
 
 :focus-visible {
-  outline: 2px solid var(--mark);
+  outline: 2px solid var(--accent);
   outline-offset: 2px;
 }
 
@@ -102,7 +176,8 @@ h1,
 h2,
 h3 {
   font-weight: 600;
-  line-height: 1.15;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
   margin: 0;
 }
 
@@ -112,7 +187,9 @@ h3 {
   padding: 0 var(--gutter);
 }
 
-body.wide .wrap {
+/* Header and footer keep one width on every page, so switching pages never shifts them. */
+body.wide .wrap,
+.wrap.shell {
   max-width: 112rem;
 }
 
@@ -124,9 +201,9 @@ body.wide .wrap {
   width: var(--s);
   height: var(--s);
   flex: none;
-  border-radius: 4px;
+  border-radius: var(--r-sm);
   background: var(--plate);
-  border: 1px solid var(--grid);
+  border: 1px solid var(--border);
   overflow: hidden;
 }
 .plate img {
@@ -142,7 +219,7 @@ body.wide .wrap {
 .plate.gen {
   --hue: var(--tile-hue, var(--h));
   background: hsl(var(--hue) var(--tile-sat) var(--tile-bg-l));
-  border-color: hsl(var(--hue) var(--tile-sat) calc(var(--tile-line-l) + 12%));
+  border-color: hsl(var(--hue) var(--tile-sat) calc(var(--tile-line-l) + 6%));
 }
 .plate.gen svg {
   position: absolute;
@@ -163,16 +240,16 @@ body.wide .wrap {
 }
 .plate .mono {
   position: relative;
-  font-family: var(--ui);
+  font-family: var(--tile-font);
   font-weight: 600;
   font-size: var(--fs);
   line-height: 1;
   letter-spacing: 0.01em;
   color: hsl(var(--hue) var(--tile-sat) var(--tile-ink-l));
 }
-/* Full-name tiles (map): up to two lines, size set at build time; the engraving steps back. */
+/* Full-name tiles (map): up to three lines, size set at build time; the engraving steps back. */
 .plate.full svg {
-  opacity: 0.6;
+  opacity: 0.5;
 }
 .plate.full .mono {
   display: grid;
@@ -190,8 +267,13 @@ body.wide .wrap {
 }
 
 .ui {
-  font-family: var(--ui);
+  font-family: var(--sans);
   font-variant-numeric: lining-nums tabular-nums;
+}
+.num {
+  font-family: var(--mono);
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.01em;
 }
 
 .visually-hidden {
@@ -203,25 +285,108 @@ body.wide .wrap {
   white-space: nowrap;
 }
 
-/* Tags: small lowercase-friendly chips, never all caps. */
+/* Buttons: one primary, one secondary. They lift on hover and press on click. */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  height: 2.25rem;
+  padding: 0 0.9rem;
+  font: inherit;
+  font-size: var(--step--1);
+  font-weight: 500;
+  color: var(--ink);
+  background: var(--surface);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--r-md);
+  box-shadow: var(--shadow-1);
+  text-decoration: none;
+  cursor: pointer;
+  transition: transform 0.12s, border-color 0.15s, background 0.15s;
+}
+.btn:hover {
+  text-decoration: none;
+  border-color: var(--ink-3);
+  transform: translateY(-1px);
+}
+.btn:active {
+  transform: translateY(0) scale(0.98);
+}
+.btn.primary {
+  color: var(--surface);
+  background: var(--ink);
+  border-color: var(--ink);
+}
+[data-theme='night'] .btn.primary {
+  color: #000;
+  background: var(--ink);
+}
+.btn svg {
+  width: 0.95rem;
+  height: 0.95rem;
+  fill: currentColor;
+}
+
+/* Cards: one family. A linked card lifts 2px. */
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--r-lg);
+  box-shadow: var(--shadow-1);
+}
+a.card {
+  color: inherit;
+  transition: transform 0.15s, border-color 0.15s, box-shadow 0.15s;
+}
+a.card:hover {
+  text-decoration: none;
+  transform: translateY(-2px);
+  border-color: var(--border-strong);
+  box-shadow: var(--shadow-2);
+}
+
+/* Section eyebrow: a small label above a heading or a block. */
+.eyebrow {
+  font-family: var(--mono);
+  font-size: var(--step--2);
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+}
+:lang(zh) .eyebrow {
+  letter-spacing: 0.1em;
+}
+
+/* Tags: small chips, never all caps. */
 .tags {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.3rem 0.4rem;
+  gap: 0.3rem;
   margin: 0;
   padding: 0;
   list-style: none;
-  font-family: var(--ui);
-  font-size: var(--step--1);
+  font-size: var(--step--2);
   color: var(--ink-2);
 }
 .tags li {
-  border: 1px solid var(--grid);
-  border-radius: 3px;
-  padding: 0 0.4rem;
-  line-height: 1.6;
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  padding: 0 0.5rem;
+  line-height: 1.7;
 }
 .tags li.is-source-closed,
 .tags li.is-source-available {
   border-style: dashed;
+  background: transparent;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
 }

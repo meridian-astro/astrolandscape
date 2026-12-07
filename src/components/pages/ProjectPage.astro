@@ -34,15 +34,20 @@ const pct = (x: number) => `${Math.round(x * 100)}%`;
         <h1>{p.name}</h1>
       </div>
       <p class="lede">{p.description[lang]}</p>
-      <p class="links ui">
-        {p.repo && <a href={p.repo}>{s.repository}</a>}
-        {p.homepage && <a href={p.homepage}>{s.homepage}</a>}
-        {p.ascl && <a href={`https://ascl.net/${p.ascl}`}>{s.ascl} {p.ascl}</a>}
+      <p class="links">
+        {p.repo && <a class="btn primary" href={p.repo}>{s.repository} <span aria-hidden="true">↗</span></a>}
+        {p.homepage && <a class="btn" href={p.homepage}>{s.homepage} <span aria-hidden="true">↗</span></a>}
+        {p.ascl && <a class="btn" href={`https://ascl.net/${p.ascl}`}>{s.ascl} <span class="num">{p.ascl}</span></a>}
       </p>
+      <ul class="tags">
+        {p.source !== 'open' && <li class={`is-source-${p.source}`}>{s.sourceLabel[p.source]}</li>}
+        <li>{p.license}</li>
+        {p.languages.map((l) => <li>{l}</li>)}
+      </ul>
     </header>
 
     <div class="cols">
-      <section class="health" aria-labelledby="h-health">
+      <section class="health card" aria-labelledby="h-health">
         <h2 id="h-health">{s.healthTitle}</h2>
         {p.health === null ? (
           <div class="total">
@@ -53,16 +58,16 @@ const pct = (x: number) => `${Math.round(x * 100)}%`;
           <>
             <div class="total">
               <HealthDot health={p.health} size={44} label={`${s.health} ${p.health}`} />
-              <span class="big ui">{p.health}</span>
+              <span class="big num">{p.health}<span class="of">/100</span></span>
               {p.flags.length > 0 && <p class="flags">{p.flags.map((f) => s.flags[f]).join('. ')}.</p>}
             </div>
             <dl class="dims">
               {dims.map((d) => (
                 <div class="dim">
-                  <dt>{s.dimension[d]} <span class="w ui">{Math.round(WEIGHTS[d] * 100)}%</span></dt>
+                  <dt>{s.dimension[d]} <span class="w num">{Math.round(WEIGHTS[d] * 100)}%</span></dt>
                   <dd>
                     <span class="bar" aria-hidden="true"><span style={`width:${p.dimensions[d]}%`} /></span>
-                    <span class="v ui">{p.dimensions[d]}</span>
+                    <span class="v num">{p.dimensions[d]}</span>
                     <p class="help">{s.dimensionHelp[d]}</p>
                   </dd>
                 </div>
@@ -71,7 +76,7 @@ const pct = (x: number) => `${Math.round(x * 100)}%`;
           </>
         )}
         {m && (
-          <dl class="metrics ui">
+          <dl class="metrics">
             <div><dt>{s.stars}</dt><dd>{m.stars.toLocaleString(lang)}</dd></div>
             <div><dt>{s.commits90}</dt><dd>{m.commits90}</dd></div>
             {m.contributors !== null && <div><dt>{s.contributors}</dt><dd>{m.contributors}</dd></div>}
@@ -81,10 +86,10 @@ const pct = (x: number) => `${Math.round(x * 100)}%`;
             {m.prMergeRate !== null && <div><dt>{s.mergeRate}</dt><dd>{pct(m.prMergeRate)}</dd></div>}
           </dl>
         )}
-        {m && <p class="measured ui">{s.measured} {formatDate(m.fetchedAt, lang)}</p>}
+        {m && <p class="measured num">{s.measured} {formatDate(m.fetchedAt, lang)}</p>}
       </section>
 
-      <section class="facts" aria-labelledby="h-facts">
+      <section class="facts card" aria-labelledby="h-facts">
         <h2 id="h-facts">{s.facts}</h2>
         <dl>
           <dt>{s.source}</dt><dd>{s.sourceLabel[p.source]}</dd>
@@ -104,8 +109,11 @@ const pct = (x: number) => `${Math.round(x * 100)}%`;
         <ul>
           {siblings.map((x) => (
             <li>
-              <HealthDot health={x.health} size={14} label={x.health === null ? s.notScored : `${s.health} ${x.health}`} />
-              <a href={`${prefix(lang)}/p/${x.slug}/`}>{x.name}</a>
+              <a class="card sib" href={`${prefix(lang)}/p/${x.slug}/`}>
+                <ProjectLogo name={x.name} logo={x.logo} size={36} />
+                <span class="sib-name">{x.name}</span>
+                <span class="sib-h num" title={x.health === null ? s.notScored : `${s.health} ${x.health}`}>{x.health ?? '—'}</span>
+              </a>
             </li>
           ))}
         </ul>
@@ -119,16 +127,16 @@ const pct = (x: number) => `${Math.round(x * 100)}%`;
     padding-top: 1.5rem;
   }
   .crumbs {
+    margin: 0 0 1.25rem;
     font-size: var(--step--1);
-    color: var(--ink-2);
-    margin: 0;
+    color: var(--ink-3);
   }
   .crumbs a {
-    color: inherit;
+    color: var(--ink-2);
   }
   .head {
-    margin: 1.5rem 0 2.5rem;
-    max-width: 46rem;
+    max-width: 52rem;
+    margin-bottom: 2rem;
   }
   .title {
     display: flex;
@@ -136,149 +144,192 @@ const pct = (x: number) => `${Math.round(x * 100)}%`;
     gap: 1rem;
   }
   h1 {
-    font-size: var(--step-3);
-    font-weight: 400;
-    line-height: 1.05;
+    font-size: clamp(1.75rem, 4vw, var(--step-3));
+    letter-spacing: -0.02em;
   }
   .lede {
+    margin: 1rem 0 1.25rem;
     font-size: var(--step-1);
-    line-height: 1.5;
-    margin: 0.8rem 0;
+    line-height: 1.55;
+    color: var(--ink-2);
   }
   .links {
     display: flex;
     flex-wrap: wrap;
-    gap: 0.4rem 1.4rem;
-    margin: 0;
-  }
-  h2 {
-    font-size: var(--step-1);
-    margin-bottom: 1rem;
+    gap: 0.5rem;
+    margin: 0 0 1rem;
   }
   .cols {
     display: grid;
     grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
-    gap: 3rem;
+    gap: 1rem;
+    align-items: start;
+  }
+  .card {
+    padding: 1.25rem 1.4rem;
+  }
+  h2 {
+    font-size: var(--step--1);
+    font-weight: 600;
+    color: var(--ink-2);
+    margin-bottom: 1rem;
   }
   .total {
     display: flex;
     align-items: center;
-    gap: 0.8rem;
-    flex-wrap: wrap;
+    gap: 0.75rem;
+    margin-bottom: 1.25rem;
   }
   .total p {
     margin: 0;
-    max-width: 34rem;
   }
   .big {
-    font-size: var(--step-3);
+    font-size: 2.75rem;
     font-weight: 500;
     line-height: 1;
+    letter-spacing: -0.04em;
+  }
+  .big .of {
+    font-size: var(--step--1);
+    letter-spacing: 0;
+    color: var(--ink-3);
+    margin-left: 0.2rem;
   }
   .flags {
-    color: var(--mark);
-    flex-basis: 100%;
-  }
-  .dims {
-    margin: 1.5rem 0 0;
-  }
-  .dim {
-    display: grid;
-    grid-template-columns: 9rem 1fr;
-    gap: 0 1rem;
-    padding: 0.7rem 0;
-    border-top: 1px solid var(--grid);
-  }
-  .dim dt {
-    font-weight: 600;
-  }
-  .w {
-    font-weight: 400;
-    color: var(--ink-2);
+    color: var(--danger);
     font-size: var(--step--1);
   }
-  .dim dd {
-    margin: 0;
+  .dims {
     display: grid;
-    grid-template-columns: 1fr 2.5rem;
+    gap: 0.9rem;
+    margin: 0;
+  }
+  .dim dt {
+    display: flex;
+    justify-content: space-between;
+    font-weight: 500;
+    font-size: var(--step--1);
+  }
+  .w {
+    color: var(--ink-3);
+    font-size: var(--step--2);
+    font-weight: 400;
+  }
+  .dim dd {
+    display: grid;
+    grid-template-columns: 1fr 2.2rem;
     align-items: center;
-    gap: 0 0.8rem;
+    gap: 0.2rem 0.75rem;
+    margin: 0.35rem 0 0;
   }
   .bar {
     height: 6px;
-    background: var(--paper-2);
-    border: 1px solid var(--grid);
+    background: var(--surface-2);
+    border-radius: 3px;
+    overflow: hidden;
   }
   .bar span {
     display: block;
     height: 100%;
-    background: var(--ink);
+    background: var(--accent);
+    border-radius: 3px;
   }
   .v {
     text-align: right;
-    font-weight: 500;
+    font-size: var(--step--1);
   }
   .help {
     grid-column: 1 / -1;
-    margin: 0.3rem 0 0;
-    font-size: var(--step--1);
-    color: var(--ink-2);
+    margin: 0;
+    font-size: var(--step--2);
+    color: var(--ink-3);
   }
   .metrics {
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(11rem, 1fr));
-    gap: 0.8rem 1.5rem;
-    margin: 2rem 0 0;
+    grid-template-columns: repeat(auto-fill, minmax(8.5rem, 1fr));
+    margin: 1.5rem 0 0;
+    border: 1px solid var(--border);
+    border-radius: var(--r-md);
+    overflow: hidden;
+  }
+  .metrics div {
+    padding: 0.7rem 0.85rem;
+    /* hairlines between cells; the frame's overflow clips the outer ones */
+    box-shadow: 1px 0 0 var(--border), 0 1px 0 var(--border);
   }
   .metrics dt {
-    font-size: var(--step--1);
-    color: var(--ink-2);
+    font-size: var(--step--2);
+    color: var(--ink-3);
   }
   .metrics dd {
-    margin: 0;
+    margin: 0.2rem 0 0;
+    font-family: var(--mono);
     font-size: var(--step-1);
+    font-weight: 500;
   }
   .measured {
-    font-size: var(--step--1);
-    color: var(--ink-2);
-    margin-top: 1rem;
+    margin: 0.75rem 0 0;
+    font-size: var(--step--2);
+    color: var(--ink-3);
   }
   .facts dl {
     display: grid;
     grid-template-columns: max-content 1fr;
-    gap: 0.5rem 1.2rem;
     margin: 0;
+    font-size: var(--step--1);
+  }
+  .facts dt,
+  .facts dd {
+    padding: 0.55rem 0;
+    border-top: 1px solid var(--border);
+  }
+  .facts dt:first-of-type,
+  .facts dd:first-of-type {
+    border-top: 0;
   }
   .facts dt {
-    color: var(--ink-2);
-    font-family: var(--ui);
+    padding-right: 1.5rem;
+    color: var(--ink-3);
   }
   .facts dd {
     margin: 0;
   }
   .siblings {
-    margin-top: 3.5rem;
+    margin-top: 2.5rem;
   }
   .siblings ul {
-    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr));
+    gap: 0.6rem;
     margin: 0;
     padding: 0;
-    columns: 3 14rem;
-    column-gap: 2rem;
+    list-style: none;
   }
-  .siblings li {
+  .sib {
     display: flex;
     align-items: center;
-    gap: 0.5rem;
-    padding: 0.2rem 0;
-    break-inside: avoid;
+    gap: 0.75rem;
+    padding: 0.6rem 0.75rem;
+    border-radius: var(--r-md);
+  }
+  .sib-name {
+    flex: 1;
+    min-width: 0;
+    font-weight: 500;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+  .sib-h {
+    font-size: var(--step--1);
+    color: var(--ink-2);
   }
   @media (max-width: 52rem) {
     .cols {
       grid-template-columns: 1fr;
     }
-    .dim {
-      grid-template-columns: 1fr;
+    .card {
+      padding: 1rem;
     }
   }
 </style>

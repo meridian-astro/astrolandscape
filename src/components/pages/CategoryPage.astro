@@ -22,19 +22,19 @@ const total = groups.reduce((n, g) => n + g.items.length, 0);
     <header class="head">
       <h1>{cat.name[lang]}</h1>
       <p class="lede">{cat.description[lang]}</p>
-      <p class="ui n">{s.projectsCount(total)}</p>
+      <p class="n num">{s.projectsCount(total)}</p>
     </header>
 
     <div class="cols">
       <nav class="toc ui" aria-label={cat.name[lang]}>
         <ul>
-          {groups.map((g) => <li><a href={`#${g.id}`}>{g.name[lang]}</a> <span>{g.items.length}</span></li>)}
+          {groups.map((g) => <li><a href={`#${g.id}`}>{g.name[lang]} <span class="num">{g.items.length}</span></a></li>)}
         </ul>
       </nav>
       <div>
         {groups.map((g) => (
           <section id={g.id} class="group">
-            <h2>{g.name[lang]}</h2>
+            <h2>{g.name[lang]} <span class="num">{g.items.length}</span></h2>
             <ol class="list">
               {g.items.map((p) => <ProjectRow p={p} lang={lang} categories={categories} compact />)}
             </ol>
@@ -63,80 +63,117 @@ const total = groups.reduce((n, g) => n + g.items.length, 0);
     color: var(--ink-2);
   }
   .head {
-    margin: 1.5rem 0 2.5rem;
-    max-width: 46rem;
+    margin: 1.25rem 0 2rem;
+    max-width: 48rem;
   }
   h1 {
-    font-size: var(--step-3);
-    font-weight: 400;
-    line-height: 1.05;
+    font-size: clamp(1.75rem, 4vw, var(--step-3));
+    letter-spacing: -0.02em;
   }
   .lede {
     font-size: var(--step-1);
-    line-height: 1.5;
-    margin: 0.8rem 0 0.4rem;
+    line-height: 1.55;
+    color: var(--ink-2);
+    margin: 0.8rem 0 0.75rem;
   }
   .n {
-    color: var(--ink-2);
+    display: inline-block;
     margin: 0;
+    padding: 0.15rem 0.6rem;
+    font-size: var(--step--2);
+    color: var(--ink-2);
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 999px;
   }
   .cols {
     display: grid;
-    grid-template-columns: 15rem minmax(0, 1fr);
-    gap: 2.5rem;
+    grid-template-columns: 14rem minmax(0, 1fr);
+    gap: 2rem;
   }
   .toc {
     position: sticky;
-    top: 1rem;
+    top: 4.5rem;
     align-self: start;
     font-size: var(--step--1);
+  }
+  .toc ul {
+    list-style: none;
+    margin: 0 0 2rem;
+    padding: 0;
+    border-left: 1px solid var(--border);
+  }
+  .toc a {
+    display: flex;
+    justify-content: space-between;
+    gap: 0.5rem;
+    margin-left: -1px;
+    padding: 0.35rem 0.75rem;
+    color: var(--ink-2);
+    border-left: 2px solid transparent;
+  }
+  .toc a:hover {
+    color: var(--ink);
+    border-left-color: var(--accent);
+    text-decoration: none;
+  }
+  .toc .num,
+  .group h2 .num {
+    color: var(--ink-3);
+    font-size: var(--step--2);
+    font-weight: 400;
   }
   .browse {
     grid-column: 2;
     font-size: var(--step--1);
   }
   .browse h2 {
-    font-size: var(--step-0);
-    margin-bottom: 0.5rem;
+    font-size: var(--step--1);
+    color: var(--ink-2);
+    margin-bottom: 0.75rem;
   }
   .browse ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
     list-style: none;
     margin: 0;
     padding: 0;
-    columns: 2 14rem;
   }
-  .browse li {
-    padding: 0.2rem 0;
+  .browse a {
+    display: inline-block;
+    padding: 0.35rem 0.75rem;
+    color: var(--ink);
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    transition: border-color 0.15s, transform 0.15s;
   }
-  .toc ul {
-    list-style: none;
-    margin: 0 0 2rem;
-    padding: 0;
-  }
-  .toc li {
-    padding: 0.2rem 0;
-  }
-  .toc span {
-    color: var(--ink-2);
+  .browse a:hover {
+    border-color: var(--accent);
+    text-decoration: none;
+    transform: translateY(-1px);
   }
   .group {
-    margin-bottom: 2.5rem;
-    scroll-margin-top: 1rem;
+    margin-bottom: 2rem;
+    scroll-margin-top: 4.5rem;
   }
   .group h2 {
-    font-size: var(--step-2);
-    font-weight: 400;
-    font-style: italic;
-    margin-bottom: 0.5rem;
-  }
-  :global(:lang(zh)) .group h2 {
-    font-style: normal;
+    display: flex;
+    align-items: baseline;
+    gap: 0.5rem;
+    font-size: var(--step-1);
+    margin-bottom: 0.75rem;
   }
   .list {
     list-style: none;
     margin: 0;
     padding: 0;
-    border-bottom: 1px solid var(--grid);
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--r-lg);
+    box-shadow: var(--shadow-1);
+    overflow: hidden;
   }
   @media (max-width: 52rem) {
     .cols {

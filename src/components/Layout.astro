@@ -1,11 +1,17 @@
 ---
-import '@fontsource/spectral/400.css';
-import '@fontsource/spectral/400-italic.css';
-import '@fontsource/spectral/600.css';
-import '@fontsource/barlow-semi-condensed/400.css';
-import '@fontsource/barlow-semi-condensed/500.css';
+import '@fontsource/ibm-plex-sans/400.css';
+import '@fontsource/ibm-plex-sans/500.css';
+import '@fontsource/ibm-plex-sans/600.css';
+import '@fontsource/ibm-plex-mono/400.css';
+import '@fontsource/ibm-plex-mono/500.css';
 import '@fontsource/barlow-semi-condensed/600.css';
 import '../styles/global.css';
+// Preloaded so the first paint already uses Plex: without it the browser finds the files only
+// after parsing the CSS, draws in a system font, then swaps (the header text visibly jumps).
+import plexSans400 from '@fontsource/ibm-plex-sans/files/ibm-plex-sans-latin-400-normal.woff2?url';
+import plexSans500 from '@fontsource/ibm-plex-sans/files/ibm-plex-sans-latin-500-normal.woff2?url';
+import plexSans600 from '@fontsource/ibm-plex-sans/files/ibm-plex-sans-latin-600-normal.woff2?url';
+import plexMono400 from '@fontsource/ibm-plex-mono/files/ibm-plex-mono-latin-400-normal.woff2?url';
 import SearchDialog from './SearchDialog.astro';
 import { prefix, switchPath, otherLang, t, REPO_URL } from '../i18n';
 import type { Lang } from '../lib/data';
@@ -35,7 +41,7 @@ const langs = [
   { lang: 'en', label: 'English', short: 'EN', href: switchPath(path, 'en') },
   { lang: 'zh', label: '中文', short: '中', href: switchPath(path, 'zh') },
 ] as const;
-const themes = ['auto', 'day', 'night'] as const;
+const themes = ['auto', 'day', 'dark', 'night'] as const;
 ---
 <!doctype html>
 <html lang={lang === 'zh' ? 'zh-CN' : 'en'}>
@@ -50,21 +56,25 @@ const themes = ['auto', 'day', 'night'] as const;
     <meta property="og:description" content={description ?? s.metaDescription} />
     <meta property="og:type" content="website" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    {[plexSans400, plexSans500, plexSans600, plexMono400].map((href) => (
+      <link rel="preload" href={href} as="font" type="font/woff2" crossorigin />
+    ))}
     <script is:inline>
-      // Apply the theme before first paint to avoid a flash. localStorage.theme: auto | day | night.
+      // Apply the theme before first paint to avoid a flash. localStorage.theme: auto | day | dark | night.
+      // Auto follows the system between light and dark; night vision (red) is only ever chosen.
       (() => {
         const saved = localStorage.getItem('theme');
-        const mode = saved === 'day' || saved === 'night' ? saved : 'auto';
-        const night = mode === 'night' || (mode === 'auto' && matchMedia('(prefers-color-scheme: dark)').matches);
+        const mode = saved === 'day' || saved === 'dark' || saved === 'night' ? saved : 'auto';
+        const theme = mode === 'auto' ? (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'day') : mode;
         const root = document.documentElement;
         root.dataset.themeMode = mode;
-        if (night) root.dataset.theme = 'night';
+        if (theme !== 'day') root.dataset.theme = theme;
       })();
     </script>
   </head>
   <body class:list={{ wide }}>
     <header class="site-header">
-      <div class="wrap bar ui">
+      <div class="wrap shell bar ui">
         <a class="brand" href={home}>
           <svg class="mark" viewBox="0 0 32 32" aria-hidden="true">
             <line x1="7" y1="23" x2="15" y2="11" /><line x1="15" y1="11" x2="25" y2="17" />
@@ -74,14 +84,14 @@ const themes = ['auto', 'day', 'night'] as const;
         </a>
 
         <nav class="primary" aria-label={s.menu}>
-          {nav.slice(0, 1).map((n) => <a href={n.href} aria-current={current(n.href)}>{n.label}</a>)}
-          <button type="button" class="search-btn" data-open-search>
-            <svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="4.5" /><line x1="10.4" y1="10.4" x2="14" y2="14" /></svg>
-            {s.nav.search}
-            <kbd data-kbd>Ctrl K</kbd>
-          </button>
-          {nav.slice(1).map((n) => <a href={n.href} aria-current={current(n.href)}>{n.label}</a>)}
+          {nav.map((n) => <a href={n.href} aria-current={current(n.href)}>{n.label}</a>)}
         </nav>
+
+        <button type="button" class="search-btn" data-open-search>
+          <svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="4.5" /><line x1="10.4" y1="10.4" x2="14" y2="14" /></svg>
+          <span class="search-label">{s.siteSearch.placeholder}</span>
+          <kbd data-kbd class="num">Ctrl K</kbd>
+        </button>
 
         <div class="tools">
           <button type="button" class="icon-btn search-icon" data-open-search aria-label={s.nav.search}>
@@ -110,7 +120,8 @@ const themes = ['auto', 'day', 'night'] as const;
               <svg class="ti ti-day" viewBox="0 0 16 16" aria-hidden="true">
                 <circle cx="8" cy="8" r="3" /><path d="M8 1v2M8 13v2M1 8h2M13 8h2M3 3l1.4 1.4M11.6 11.6L13 13M3 13l1.4-1.4M11.6 4.4L13 3" />
               </svg>
-              <svg class="ti ti-night" viewBox="0 0 16 16" aria-hidden="true"><path d="M12.5 10.5A5.5 5.5 0 0 1 5.5 3.5a5.5 5.5 0 1 0 7 7Z" /></svg>
+              <svg class="ti ti-dark" viewBox="0 0 16 16" aria-hidden="true"><path d="M12.5 10.5A5.5 5.5 0 0 1 5.5 3.5a5.5 5.5 0 1 0 7 7Z" /></svg>
+              <svg class="ti ti-night" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="5.5" /><circle class="dot" cx="8" cy="8" r="2" /></svg>
               <svg class="caret" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 4 L5 7 L8 4" /></svg>
             </summary>
             <div class="pop" role="group" aria-label={s.theme.label}>
@@ -145,28 +156,41 @@ const themes = ['auto', 'day', 'night'] as const;
       <slot />
     </main>
     <footer class="site-footer">
-      <div class="wrap ui">
-        <p>{s.footer} <a href={`${prefix(lang)}/radar/`}>{s.nav.radar}</a> <a href={`${prefix(lang)}/methodology/`}>{s.nav.methodology}</a> <a href={`${prefix(lang)}/about/`}>{s.nav.about}</a></p>
-        <p>
-          {s.dataLinks}
-          <a href="/api/projects.json">projects.json</a>
-          <a href="/api/projects.csv">projects.csv</a>
-          <a href="/api/categories.json">categories.json</a>
-          <a href="/api/radar.json">radar.json</a>
-        </p>
+      <div class="wrap shell foot">
+        <div class="foot-about">
+          <a class="brand small" href={home}>
+            <svg class="mark" viewBox="0 0 32 32" aria-hidden="true">
+              <line x1="7" y1="23" x2="15" y2="11" /><line x1="15" y1="11" x2="25" y2="17" />
+              <circle cx="7" cy="23" r="2.6" /><circle cx="15" cy="11" r="4.2" /><circle cx="25" cy="17" r="3" />
+            </svg>
+            <span>{s.siteTitle}</span>
+          </a>
+          <p>{s.footer}</p>
+        </div>
+        <nav class="foot-col" aria-label={s.menu}>
+          {nav.map((n) => <a href={n.href}>{n.label}</a>)}
+          <a href={REPO_URL}>{s.github}</a>
+        </nav>
+        <div class="foot-col">
+          <p>{s.dataLinks}</p>
+          <a class="num" href="/api/projects.json">projects.json</a>
+          <a class="num" href="/api/projects.csv">projects.csv</a>
+          <a class="num" href="/api/categories.json">categories.json</a>
+          <a class="num" href="/api/radar.json">radar.json</a>
+        </div>
       </div>
     </footer>
     <SearchDialog lang={lang} />
     <script>
       const root = document.documentElement;
       const dark = matchMedia('(prefers-color-scheme: dark)');
-      type Mode = 'auto' | 'day' | 'night';
+      type Mode = 'auto' | 'day' | 'dark' | 'night';
 
       function apply(mode: Mode) {
         root.dataset.themeMode = mode;
-        const night = mode === 'night' || (mode === 'auto' && dark.matches);
-        if (night) root.dataset.theme = 'night';
-        else delete root.dataset.theme;
+        const theme = mode === 'auto' ? (dark.matches ? 'dark' : 'day') : mode;
+        if (theme === 'day') delete root.dataset.theme;
+        else root.dataset.theme = theme;
         for (const b of document.querySelectorAll<HTMLButtonElement>('[data-theme-choice]')) {
           b.setAttribute('aria-pressed', String(b.dataset.themeChoice === mode));
         }
@@ -216,77 +240,111 @@ const themes = ['auto', 'day', 'night'] as const;
     position: sticky;
     top: 0;
     z-index: 20;
-    background: color-mix(in srgb, var(--paper) 92%, transparent);
-    backdrop-filter: blur(6px);
-    border-bottom: 1px solid var(--grid);
+    background: var(--surface);
+    border-bottom: 1px solid var(--border);
   }
   .bar {
     display: flex;
     align-items: center;
-    gap: 1.5rem;
-    min-height: 3.5rem;
+    gap: 1.25rem;
+    height: 3.5rem;
     font-size: var(--step--1);
   }
   .brand {
     display: inline-flex;
     align-items: center;
-    gap: 0.55rem;
+    gap: 0.5rem;
     color: var(--ink);
-    text-decoration: none;
-    font-family: var(--serif);
-    font-size: var(--step-1);
+    font-size: 1rem;
     font-weight: 600;
-    letter-spacing: 0.01em;
+    letter-spacing: -0.01em;
     white-space: nowrap;
   }
+  .brand:hover {
+    text-decoration: none;
+  }
   .mark {
-    width: 1.6rem;
-    height: 1.6rem;
+    width: 1.5rem;
+    height: 1.5rem;
     color: var(--ink);
   }
   .mark circle {
     fill: currentColor;
   }
+  .mark circle:nth-of-type(2) {
+    fill: var(--accent);
+  }
   .mark line {
     stroke: currentColor;
-    stroke-width: 1.2;
+    stroke-width: 1.4;
+    opacity: 0.5;
   }
 
   .primary {
     display: flex;
-    align-items: center;
+    align-items: stretch;
+    align-self: stretch;
     gap: 0.25rem;
-    margin-left: auto;
   }
-  .primary a,
-  .search-btn {
+  .primary a {
+    position: relative;
     display: inline-flex;
     align-items: center;
-    gap: 0.4rem;
-    padding: 0.35rem 0.65rem;
+    padding: 0 0.6rem;
     color: var(--ink-2);
-    text-decoration: none;
-    font: inherit;
-    font-size: var(--step-0);
     font-weight: 500;
-    background: none;
-    border: 0;
-    border-radius: 4px;
-    cursor: pointer;
   }
-  .primary a:hover,
-  .search-btn:hover {
+  .primary a:hover {
     color: var(--ink);
+    text-decoration: none;
   }
   .primary a[aria-current='page'] {
     color: var(--ink);
-    text-decoration: underline;
-    text-decoration-color: var(--mark);
-    text-decoration-thickness: 2px;
-    text-underline-offset: 0.45em;
+  }
+  .primary a[aria-current='page']::after {
+    content: '';
+    position: absolute;
+    left: 0.6rem;
+    right: 0.6rem;
+    bottom: -1px;
+    height: 2px;
+    border-radius: 2px;
+    background: var(--accent);
+  }
+
+  /* Looks like a search field; opens the command palette. */
+  .search-btn {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    flex: 0 1 20rem;
+    min-width: 0;
+    height: 2.25rem;
+    margin-left: auto;
+    padding: 0 0.4rem 0 0.7rem;
+    color: var(--ink-3);
+    font: inherit;
+    text-align: left;
+    background: var(--surface-2);
+    border: 1px solid var(--border);
+    border-radius: var(--r-md);
+    cursor: pointer;
+    transition: border-color 0.15s, background 0.15s;
+  }
+  .search-btn:hover {
+    border-color: var(--border-strong);
+    color: var(--ink-2);
+  }
+  .search-label {
+    flex: 1;
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
   }
   .search-btn svg,
   .icon-btn svg {
+    flex: none;
     width: 0.95rem;
     height: 0.95rem;
     fill: none;
@@ -294,37 +352,39 @@ const themes = ['auto', 'day', 'night'] as const;
     stroke-width: 1.5;
   }
   kbd {
-    font: inherit;
-    font-size: 0.78em;
+    flex: none;
+    font-size: var(--step--2);
     color: var(--ink-2);
-    border: 1px solid var(--grid);
-    border-radius: 3px;
-    padding: 0 0.3rem;
-    line-height: 1.5;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--r-sm);
+    padding: 0 0.35rem;
+    line-height: 1.6;
   }
 
   .tools {
     display: flex;
     align-items: center;
-    gap: 0.45rem;
+    gap: 0.35rem;
   }
   .pill,
   .icon-btn {
     display: inline-flex;
     align-items: center;
     gap: 0.35rem;
-    height: 2rem;
-    padding: 0 0.65rem;
-    color: var(--ink);
+    height: 2.25rem;
+    padding: 0 0.6rem;
+    color: var(--ink-2);
     font: inherit;
     font-size: var(--step--1);
-    text-decoration: none;
+    font-weight: 500;
     background: none;
-    border: 1px solid var(--grid);
-    border-radius: 4px;
+    border: 1px solid transparent;
+    border-radius: var(--r-md);
     cursor: pointer;
     list-style: none;
     white-space: nowrap;
+    transition: background 0.15s, color 0.15s;
   }
   .pill::-webkit-details-marker {
     display: none;
@@ -332,11 +392,17 @@ const themes = ['auto', 'day', 'night'] as const;
   .pill:hover,
   .icon-btn:hover,
   details[open] > .pill {
-    border-color: var(--ink-2);
+    color: var(--ink);
+    background: var(--surface-2);
+    text-decoration: none;
+  }
+  .pill:active,
+  .icon-btn:active {
+    transform: scale(0.97);
   }
   .pill svg {
-    width: 0.95rem;
-    height: 0.95rem;
+    width: 1rem;
+    height: 1rem;
   }
   .gh svg {
     fill: currentColor;
@@ -349,19 +415,19 @@ const themes = ['auto', 'day', 'night'] as const;
     stroke-width: 1.4;
   }
   .ti {
+    display: none;
     fill: none;
     stroke: currentColor;
     stroke-width: 1.4;
   }
-  .ti-auto path {
+  .ti-auto path,
+  .ti-night .dot {
     fill: currentColor;
     stroke: none;
   }
-  .ti {
-    display: none;
-  }
   :global([data-theme-mode='auto']) .ti-auto,
   :global([data-theme-mode='day']) .ti-day,
+  :global([data-theme-mode='dark']) .ti-dark,
   :global([data-theme-mode='night']) .ti-night {
     display: block;
   }
@@ -377,73 +443,85 @@ const themes = ['auto', 'day', 'night'] as const;
   .pop {
     position: absolute;
     right: 0;
-    top: calc(100% + 0.35rem);
-    min-width: 11rem;
+    top: calc(100% + 0.4rem);
+    min-width: 12rem;
     margin: 0;
     padding: 0.3rem;
     list-style: none;
-    background: var(--paper);
-    border: 1px solid var(--ink-2);
-    border-radius: 6px;
-    box-shadow: 0 6px 18px color-mix(in srgb, var(--ink) 18%, transparent);
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--r-md);
+    box-shadow: var(--shadow-2);
   }
   .pop a,
   .pop button {
     display: block;
     width: 100%;
-    padding: 0.4rem 0.6rem;
+    padding: 0.45rem 0.6rem;
     color: var(--ink);
     font: inherit;
-    font-size: var(--step-0);
+    font-size: var(--step--1);
     text-align: left;
-    text-decoration: none;
     background: none;
     border: 0;
-    border-radius: 4px;
+    border-radius: var(--r-sm);
     cursor: pointer;
   }
   .pop a:hover,
   .pop button:hover {
-    background: var(--paper-2);
+    background: var(--surface-2);
+    text-decoration: none;
   }
   .pop [aria-current='true'],
   .pop [aria-current='page'],
   .pop [aria-pressed='true'] {
     font-weight: 600;
-    border-left: 2px solid var(--mark);
-    border-radius: 0 4px 4px 0;
+    color: var(--accent-ink);
+    background: var(--accent-soft);
   }
   .pop small {
     display: block;
-    font-size: var(--step--1);
+    font-size: var(--step--2);
     color: var(--ink-2);
     font-weight: 400;
   }
 
+  @media (max-width: 960px) {
+    .search-label {
+      display: none;
+    }
+    .search-btn {
+      flex: none;
+    }
+  }
   @media (max-width: 760px) {
     .bar {
-      gap: 0.5rem;
+      gap: 0.25rem;
     }
     .brand {
+      min-width: 0;
       font-size: var(--step-0);
-      gap: 0.4rem;
     }
-    .mark {
-      width: 1.3rem;
-      height: 1.3rem;
+    .brand span {
+      overflow: hidden;
+      text-overflow: ellipsis;
     }
     .primary,
+    .search-btn,
     .long,
     .caret {
       display: none;
     }
     .tools {
       margin-left: auto;
-      gap: 0.3rem;
+      gap: 0.15rem;
     }
     .pill,
     .icon-btn {
-      padding: 0 0.5rem;
+      width: 2.75rem;
+      height: 2.75rem;
+      padding: 0;
+      justify-content: center;
     }
     .short {
       display: inline;
@@ -452,28 +530,72 @@ const themes = ['auto', 'day', 'night'] as const;
     .burger {
       display: inline-flex;
     }
+    .burger > .pill {
+      display: inline-flex;
+    }
     .burger svg {
       fill: none;
       stroke: currentColor;
       stroke-width: 1.5;
     }
+    .pop a,
+    .pop button {
+      padding: 0.7rem 0.75rem;
+      font-size: var(--step-0);
+    }
+  }
+
+  /* Narrow phones: GitHub moves to the footer only, so the brand keeps its full name. */
+  @media (max-width: 430px) {
+    .gh {
+      display: none;
+    }
   }
 
   .site-footer {
     margin-top: 5rem;
-    border-top: 1px solid var(--grid);
+    border-top: 1px solid var(--border);
+    background: var(--surface);
     color: var(--ink-2);
     font-size: var(--step--1);
   }
-  .site-footer .wrap {
-    padding-top: 1.25rem;
-    padding-bottom: 2rem;
+  .foot {
+    display: grid;
+    grid-template-columns: minmax(0, 2fr) minmax(0, 1fr) minmax(0, 1fr);
+    gap: 2rem;
+    padding-top: 2.25rem;
+    padding-bottom: 2.75rem;
   }
-  .site-footer p {
-    margin: 0.3rem 0;
-    max-width: var(--measure);
+  .foot-about p {
+    margin: 0.6rem 0 0;
+    max-width: 44ch;
   }
-  .site-footer a {
-    margin-left: 0.6rem;
+  .brand.small .mark {
+    width: 1.25rem;
+    height: 1.25rem;
+  }
+  .foot-col {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.4rem;
+  }
+  .foot-col p {
+    margin: 0 0 0.25rem;
+  }
+  .foot-col a {
+    color: var(--ink-2);
+  }
+  .foot-col a:hover {
+    color: var(--ink);
+  }
+  @media (max-width: 760px) {
+    .foot {
+      grid-template-columns: 1fr;
+      gap: 1.5rem;
+    }
+    .foot-col a {
+      padding: 0.35rem 0;
+    }
   }
 </style>

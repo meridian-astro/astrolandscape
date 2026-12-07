@@ -11,33 +11,81 @@ const { lang } = Astro.props;
 const s = t(lang);
 const { categories, projects } = await loadLandscape();
 const scored = projects.filter((p) => p.health !== null).length;
+const stats = [
+  [projects.length, s.stats.projects],
+  [scored, s.stats.scored],
+  [categories.length, s.stats.categories],
+] as const;
 ---
 <Layout lang={lang} wide>
   <div class="wrap">
-    <section class="hero">
-      <h1>{s.tagline}</h1>
-      <p class="intro">{s.intro(projects.length, scored)}</p>
-    </section>
+    <header class="page-head">
+      <div class="title">
+        <h1>{s.tagline}</h1>
+        <p class="intro">{s.intro(projects.length, scored)}</p>
+      </div>
+      <dl class="stats">
+        {stats.map(([n, label]) => (
+          <div>
+            <dt class="visually-hidden">{label}</dt>
+            <dd><span class="num">{n}</span> {label}</dd>
+          </div>
+        ))}
+      </dl>
+    </header>
     <Explorer lang={lang} categories={categories} projects={projects} />
   </div>
 </Layout>
 
 <style>
-  .hero {
-    padding: clamp(1.5rem, 4vw, 2.75rem) 0 1.5rem;
-    max-width: 48rem;
+  .page-head {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 1rem 2.5rem;
+    padding: 1.75rem 0 1.25rem;
+  }
+  .title {
+    max-width: 52rem;
   }
   h1 {
-    font-size: clamp(1.9rem, 4vw, var(--step-3));
-    font-weight: 400;
-    letter-spacing: -0.01em;
-    line-height: 1.08;
+    font-size: var(--step-2);
+    font-weight: 600;
+    letter-spacing: -0.02em;
   }
   .intro {
-    margin: 0.8rem 0 0;
-    font-size: var(--step-1);
-    line-height: 1.5;
+    margin: 0.4rem 0 0;
+    font-size: var(--step--1);
+    line-height: 1.55;
     color: var(--ink-2);
-    max-width: 42em;
+  }
+  .stats {
+    flex: none;
+    display: flex;
+    gap: 0.4rem;
+    margin: 0;
+  }
+  .stats dd {
+    margin: 0;
+    padding: 0.3rem 0.7rem;
+    font-size: var(--step--1);
+    color: var(--ink-2);
+    white-space: nowrap;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 999px;
+  }
+  .stats .num {
+    color: var(--ink);
+    font-weight: 500;
+  }
+  @media (max-width: 64rem) {
+    .page-head {
+      flex-direction: column;
+      align-items: flex-start;
+    }
+    .stats {
+      flex-wrap: wrap;
+    }
   }
 </style>

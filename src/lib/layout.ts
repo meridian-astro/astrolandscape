@@ -9,11 +9,12 @@
  * lines beat one line of towers. Widths count in tile widths: a line holds `width`, each box
  * costs `boxCost` extra (padding, border, gap), and each line of boxes costs `headCost` tile
  * heights for its titles. Ties go to fewer lines, then fewer rows.
- * Defaults match a 1440px window: the boxes area is 1281px, a tile column 78.4px.
+ * Defaults match a 1440px window: the boxes area is about 1335px, a tile column 78.4px
+ * (LandscapeGrid.astro: band card with a horizontal title row, 0.75rem padding, 0.5rem gaps).
  */
 export function bandColumns(
   counts: number[],
-  width = 16.25,
+  width = 16.9,
   { boxCost = 0.25, headCost = 0.6, min = 3 } = {},
 ): { rows: number; cols: number[] } {
   const most = Math.max(1, ...counts);

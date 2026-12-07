@@ -311,15 +311,14 @@ function sourceShift(replaces: { source: 'open' | 'available' | 'closed' }[], mo
     justify-content: space-between;
     gap: 1.25rem 2rem;
     padding-bottom: 1.5rem;
-    border-bottom: 1px solid var(--grid);
+    border-bottom: 1px solid var(--border);
   }
   .head-copy {
     max-width: 52rem;
   }
   h1 {
-    font-size: clamp(1.9rem, 4vw, var(--step-3));
-    font-weight: 400;
-    letter-spacing: -0.01em;
+    font-size: clamp(1.75rem, 4vw, var(--step-3));
+    letter-spacing: -0.02em;
   }
   .lede {
     font-size: var(--step-1);
@@ -334,11 +333,11 @@ function sourceShift(replaces: { source: 'open' | 'available' | 'closed' }[], mo
   }
   .jump a {
     padding: 0.3rem 0.65rem;
-    border: 1px solid var(--grid);
-    border-radius: 4px;
+    border: 1px solid var(--border);
+    border-radius: var(--r-md);
     text-decoration: none;
     color: var(--ink);
-    background: var(--paper-2);
+    background: var(--surface);
   }
   .jump a:hover {
     border-color: var(--ink-2);
@@ -356,10 +355,10 @@ function sourceShift(replaces: { source: 'open' | 'available' | 'closed' }[], mo
     flex-direction: column;
     gap: 0.2rem;
     padding: 1rem 1.15rem;
-    background: var(--paper-2);
-    border: 1px solid var(--grid);
-    border-radius: 6px;
-    border-top: 3px solid var(--grid);
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--r-lg);
+    border-top: 3px solid var(--border);
   }
   .kpi-rust {
     border-top-color: var(--link);
@@ -376,7 +375,9 @@ function sourceShift(replaces: { source: 'open' | 'available' | 'closed' }[], mo
   }
   .kpi-val {
     font-size: clamp(1.65rem, 3vw, 2.25rem);
-    font-weight: 600;
+    font-family: var(--mono);
+    font-weight: 500;
+    letter-spacing: -0.03em;
     line-height: 1.1;
     color: var(--ink);
   }
@@ -395,7 +396,7 @@ function sourceShift(replaces: { source: 'open' | 'available' | 'closed' }[], mo
   }
   .sec-head h2 {
     font-size: var(--step-2);
-    font-weight: 400;
+    font-weight: 600;
   }
   .sec-desc {
     color: var(--ink-2);
@@ -445,9 +446,9 @@ function sourceShift(replaces: { source: 'open' | 'available' | 'closed' }[], mo
     gap: 1.25rem;
   }
   .band {
-    border: 1px solid var(--grid);
-    border-radius: 6px;
-    background: var(--paper-2);
+    border: 1px solid var(--border);
+    border-radius: var(--r-lg);
+    background: var(--surface);
     overflow: hidden;
   }
   .band-head {
@@ -457,7 +458,7 @@ function sourceShift(replaces: { source: 'open' | 'available' | 'closed' }[], mo
     justify-content: space-between;
     gap: 0.75rem 1.5rem;
     padding: 0.7rem 1rem;
-    border-bottom: 1px solid var(--grid);
+    border-bottom: 1px solid var(--border);
   }
   .band-head h3 {
     font-family: var(--serif);
@@ -482,8 +483,8 @@ function sourceShift(replaces: { source: 'open' | 'available' | 'closed' }[], mo
   .meter-track {
     width: 7.5rem;
     height: 5px;
-    background: color-mix(in srgb, var(--grid) 55%, var(--paper));
-    border-radius: 3px;
+    background: color-mix(in srgb, var(--border) 55%, var(--paper));
+    border-radius: var(--r-sm);
     overflow: hidden;
     display: inline-block;
   }
@@ -505,9 +506,9 @@ function sourceShift(replaces: { source: 'open' | 'available' | 'closed' }[], mo
     flex-direction: column;
     gap: 0.45rem;
     padding: 0.7rem 0.8rem;
-    border: 1px solid var(--grid);
-    border-left: 3px solid var(--grid);
-    border-radius: 4px;
+    border: 1px solid var(--border);
+    border-left: 3px solid var(--border);
+    border-radius: var(--r-md);
     background: var(--paper);
   }
   .sub-cell.status-covered {
@@ -548,7 +549,7 @@ function sourceShift(replaces: { source: 'open' | 'available' | 'closed' }[], mo
     font-size: 0.76rem;
     font-weight: 600;
     padding: 0.08rem 0.42rem;
-    border-radius: 3px;
+    border-radius: var(--r-sm);
     border: 1px solid currentColor;
     line-height: 1.4;
   }
@@ -580,7 +581,7 @@ function sourceShift(replaces: { source: 'open' | 'available' | 'closed' }[], mo
     font-size: 0.74rem;
     font-weight: 600;
     padding: 0 0.35rem;
-    border-radius: 3px;
+    border-radius: var(--r-sm);
     border: 1px solid currentColor;
   }
   .prio-tag.prio-p0 {
@@ -607,8 +608,8 @@ function sourceShift(replaces: { source: 'open' | 'available' | 'closed' }[], mo
     align-items: center;
     gap: 0.3rem;
     padding: 0.05rem 0.42rem;
-    border: 1px solid var(--grid);
-    border-radius: 3px;
+    border: 1px solid var(--border);
+    border-radius: var(--r-sm);
     background: var(--paper);
     color: var(--link);
     text-decoration: none;
@@ -643,8 +644,8 @@ function sourceShift(replaces: { source: 'open' | 'available' | 'closed' }[], mo
   /* Replacement table */
   .table-wrap {
     overflow-x: auto;
-    border: 1px solid var(--grid);
-    border-radius: 6px;
+    border: 1px solid var(--border);
+    border-radius: var(--r-lg);
     background: var(--paper);
   }
   .rep-table {
@@ -657,11 +658,11 @@ function sourceShift(replaces: { source: 'open' | 'available' | 'closed' }[], mo
   .rep-table td {
     text-align: left;
     padding: 0.65rem 0.85rem;
-    border-bottom: 1px solid var(--grid);
+    border-bottom: 1px solid var(--border);
     vertical-align: top;
   }
   .rep-table thead th {
-    background: var(--paper-2);
+    background: var(--surface);
     color: var(--ink-2);
     font-weight: 600;
     white-space: nowrap;
@@ -686,8 +687,8 @@ function sourceShift(replaces: { source: 'open' | 'available' | 'closed' }[], mo
     align-items: center;
     gap: 0.25rem;
     padding: 0.05rem 0.45rem;
-    border: 1px solid var(--grid);
-    border-radius: 3px;
+    border: 1px solid var(--border);
+    border-radius: var(--r-sm);
     text-decoration: none;
     color: var(--ink);
   }
@@ -708,16 +709,16 @@ function sourceShift(replaces: { source: 'open' | 'available' | 'closed' }[], mo
     min-width: 2rem;
     text-align: center;
     padding: 0.05rem 0.35rem;
-    border-radius: 3px;
-    border: 1px solid var(--grid);
-    background: var(--paper-2);
+    border-radius: var(--r-sm);
+    border: 1px solid var(--border);
+    background: var(--surface);
     font-weight: 600;
     color: var(--ink);
   }
   .shift-badge {
     display: inline-block;
     padding: 0.05rem 0.4rem;
-    border-radius: 3px;
+    border-radius: var(--r-sm);
     border: 1px solid var(--status-covered);
     color: var(--status-covered);
     background: color-mix(in srgb, var(--status-covered) 12%, var(--paper));
@@ -730,8 +731,8 @@ function sourceShift(replaces: { source: 'open' | 'available' | 'closed' }[], mo
   .mat-badge {
     display: inline-block;
     padding: 0.05rem 0.42rem;
-    border-radius: 3px;
-    border: 1px solid var(--grid);
+    border-radius: var(--r-sm);
+    border: 1px solid var(--border);
     font-weight: 500;
     white-space: nowrap;
   }
@@ -745,7 +746,7 @@ function sourceShift(replaces: { source: 'open' | 'available' | 'closed' }[], mo
   }
   .mat-prototype {
     color: var(--status-legacy);
-    border-color: var(--grid);
+    border-color: var(--border);
   }
   .muted {
     color: var(--ink-2);
@@ -762,9 +763,9 @@ function sourceShift(replaces: { source: 'open' | 'available' | 'closed' }[], mo
     flex-direction: column;
     gap: 0.65rem;
     padding: 1rem 1.15rem;
-    border: 1px solid var(--grid);
-    border-top: 3px solid var(--grid);
-    border-radius: 6px;
+    border: 1px solid var(--border);
+    border-top: 3px solid var(--border);
+    border-radius: var(--r-lg);
     background: var(--paper);
   }
   .gap-card.prio-p0 {
@@ -786,7 +787,7 @@ function sourceShift(replaces: { source: 'open' | 'available' | 'closed' }[], mo
   .prio-pill {
     font-weight: 600;
     padding: 0.08rem 0.45rem;
-    border-radius: 3px;
+    border-radius: var(--r-sm);
     border: 1px solid currentColor;
   }
   .prio-pill.prio-p0 {
@@ -828,7 +829,7 @@ function sourceShift(replaces: { source: 'open' | 'available' | 'closed' }[], mo
   .gap-details {
     margin: 0.25rem 0 0;
     padding-top: 0.65rem;
-    border-top: 1px solid var(--grid);
+    border-top: 1px solid var(--border);
     display: flex;
     flex-direction: column;
     gap: 0.55rem;

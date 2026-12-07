@@ -178,26 +178,26 @@ const text = {
 
 <style>
   .site-search {
-    width: min(38rem, calc(100vw - 2rem));
+    width: min(40rem, calc(100vw - 2rem));
     margin-top: 12vh;
     padding: 0;
     color: var(--ink);
-    background: var(--paper);
-    border: 1px solid var(--ink-2);
-    border-radius: 6px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--r-lg);
+    box-shadow: var(--shadow-2);
+    overflow: hidden;
   }
   .site-search::backdrop {
-    background: color-mix(in srgb, var(--ink) 35%, transparent);
-  }
-  :global([data-theme='night']) .site-search::backdrop {
-    background: rgb(0 0 0 / 0.7);
+    background: var(--overlay);
+    backdrop-filter: blur(2px);
   }
   .field {
     display: flex;
     align-items: center;
     gap: 0.7rem;
-    padding: 0.8rem 1rem;
-    border-bottom: 1px solid var(--grid);
+    padding: 0.85rem 1rem;
+    border-bottom: 1px solid var(--border);
   }
   .field svg {
     width: 1.1rem;
@@ -214,28 +214,30 @@ const text = {
     font-size: var(--step-1);
     color: var(--ink);
     background: none;
+    padding: 0;
     border: 0;
     outline: none;
   }
   input::placeholder {
-    color: var(--ink-2);
+    color: var(--ink-3);
   }
   input::-webkit-search-cancel-button {
     display: none;
   }
   kbd {
-    font-family: var(--ui);
-    font-size: var(--step--1);
+    font-family: var(--mono);
+    font-size: var(--step--2);
     color: var(--ink-2);
-    border: 1px solid var(--grid);
-    border-radius: 3px;
+    background: var(--surface-2);
+    border: 1px solid var(--border);
+    border-radius: var(--r-sm);
     padding: 0 0.35rem;
   }
   .results {
     max-height: min(60vh, 30rem);
     overflow-y: auto;
     margin: 0;
-    padding: 0.3rem;
+    padding: 0.4rem;
     list-style: none;
   }
   .results:empty {
@@ -245,15 +247,18 @@ const text = {
     display: flex;
     align-items: center;
     gap: 0.75rem;
-    padding: 0.45rem 0.6rem;
+    padding: 0.5rem 0.65rem;
     color: var(--ink);
     text-decoration: none;
-    border-left: 2px solid transparent;
-    border-radius: 0 4px 4px 0;
+    border-radius: var(--r-md);
+    box-shadow: inset 2px 0 0 transparent;
+  }
+  .results :global(a:hover) {
+    background: var(--surface-2);
   }
   .results :global([aria-selected='true'] a) {
-    background: var(--paper-2);
-    border-left-color: var(--mark);
+    background: var(--accent-soft);
+    box-shadow: inset 2px 0 0 var(--accent);
   }
   .results :global(.txt) {
     display: flex;
@@ -266,19 +271,20 @@ const text = {
     line-height: 1.25;
   }
   .results :global(.where) {
-    font-size: var(--step--1);
-    color: var(--ink-2);
+    font-size: var(--step--2);
+    color: var(--ink-3);
     white-space: nowrap;
     overflow: hidden;
     text-overflow: ellipsis;
   }
   .results :global(.hd) {
     display: inline-flex;
-    color: var(--ink);
+    color: var(--ink-2);
   }
   .results :global(.map) {
     padding: 0.2rem 0;
-    color: var(--link);
+    font-weight: 500;
+    color: var(--accent-ink);
   }
   .status:empty {
     display: none;
@@ -291,10 +297,11 @@ const text = {
   }
   .keys {
     margin: 0;
-    padding: 0.45rem 1rem;
-    border-top: 1px solid var(--grid);
-    color: var(--ink-2);
-    font-size: var(--step--1);
+    padding: 0.5rem 1rem;
+    border-top: 1px solid var(--border);
+    background: var(--surface-2);
+    color: var(--ink-3);
+    font-size: var(--step--2);
     text-align: center;
   }
 </style>

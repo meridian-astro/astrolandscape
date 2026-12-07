@@ -463,37 +463,80 @@ const payload = projects.map((p) => {
 </script>
 
 <style>
+  /* Toolbar: one strip of controls on a card; sticks under the header on wide screens. */
   .toolbar {
     display: flex;
     flex-wrap: wrap;
     align-items: center;
     gap: 0.5rem;
+    padding: 0.5rem;
     font-size: var(--step--1);
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--r-lg);
+    box-shadow: var(--shadow-1);
   }
   .search {
+    position: relative;
     flex: 1 1 16rem;
+  }
+  .search::before {
+    content: '';
+    position: absolute;
+    left: 0.7rem;
+    top: 50%;
+    width: 0.55rem;
+    height: 0.55rem;
+    border: 1.5px solid var(--ink-3);
+    border-radius: 50%;
+    transform: translateY(-62%);
+    pointer-events: none;
+  }
+  .search::after {
+    content: '';
+    position: absolute;
+    left: 1.22rem;
+    top: 50%;
+    width: 0.3rem;
+    height: 1.5px;
+    background: var(--ink-3);
+    transform: translateY(0.18rem) rotate(45deg);
+    pointer-events: none;
   }
   input[type='search'],
   select,
   summary {
     font: inherit;
-    font-size: 0.95rem;
+    font-size: var(--step--1);
     color: var(--ink);
-    background: var(--paper-2);
-    border: 1px solid var(--grid);
-    border-radius: 3px;
-    padding: 0.35rem 0.55rem;
-    height: 2.1rem;
-  }
-  input[type='search'] {
-    width: 100%;
-  }
-  input[type='search']:focus,
-  select:focus {
-    border-color: var(--ink);
+    background: var(--surface-2);
+    border: 1px solid var(--border);
+    border-radius: var(--r-md);
+    padding: 0 0.65rem;
+    height: 2.25rem;
+    transition: border-color 0.15s, background 0.15s;
   }
   select {
     max-width: 15rem;
+    cursor: pointer;
+  }
+  input[type='search'] {
+    width: 100%;
+    padding-left: 2rem;
+  }
+  input[type='search']::placeholder {
+    color: var(--ink-3);
+  }
+  select:hover,
+  summary:hover {
+    border-color: var(--border-strong);
+  }
+  input[type='search']:focus,
+  select:focus {
+    outline: none;
+    border-color: var(--accent);
+    background: var(--surface);
+    box-shadow: 0 0 0 3px var(--accent-soft);
   }
   .more {
     position: relative;
@@ -501,7 +544,7 @@ const payload = projects.map((p) => {
   summary {
     display: inline-flex;
     align-items: center;
-    gap: 0.4rem;
+    gap: 0.45rem;
     cursor: pointer;
     list-style: none;
   }
@@ -510,11 +553,11 @@ const payload = projects.map((p) => {
   }
   summary::after {
     content: '';
-    width: 0.4rem;
-    height: 0.4rem;
-    border-right: 1.5px solid currentColor;
-    border-bottom: 1.5px solid currentColor;
-    transform: translateY(-0.12rem) rotate(45deg);
+    width: 0.35rem;
+    height: 0.35rem;
+    border-right: 1.5px solid var(--ink-2);
+    border-bottom: 1.5px solid var(--ink-2);
+    transform: translateY(-0.1rem) rotate(45deg);
   }
   .more[open] summary::after {
     transform: translateY(0.1rem) rotate(-135deg);
@@ -523,24 +566,25 @@ const payload = projects.map((p) => {
     min-width: 1.15rem;
     padding: 0 0.3rem;
     border-radius: 999px;
-    background: var(--mark);
-    color: var(--paper);
-    font-size: 0.75rem;
+    background: var(--accent);
+    color: var(--surface);
+    font-size: var(--step--2);
+    font-weight: 600;
     text-align: center;
   }
   .panel {
     position: absolute;
     z-index: 30;
-    top: calc(100% + 0.35rem);
+    top: calc(100% + 0.4rem);
     left: 0;
     display: grid;
     grid-template-columns: repeat(3, max-content);
-    gap: 1.5rem;
-    padding: 0.9rem 1.1rem;
-    background: var(--paper);
-    border: 1px solid var(--ink-2);
-    border-radius: 4px;
-    box-shadow: 0 8px 24px color-mix(in srgb, var(--ink) 18%, transparent);
+    gap: 1.75rem;
+    padding: 1rem 1.15rem;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--r-lg);
+    box-shadow: var(--shadow-2);
   }
   fieldset {
     margin: 0;
@@ -550,32 +594,39 @@ const payload = projects.map((p) => {
   }
   legend {
     padding: 0;
-    margin-bottom: 0.35rem;
-    color: var(--ink-2);
-    font-weight: 500;
+    margin-bottom: 0.4rem;
+    font-family: var(--mono);
+    font-size: var(--step--2);
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: var(--ink-3);
   }
   .chk {
     display: flex;
     align-items: center;
-    gap: 0.45rem;
-    padding: 0.12rem 0;
-    font-size: 0.95rem;
+    gap: 0.5rem;
+    padding: 0.2rem 0;
+    font-size: var(--step--1);
     cursor: pointer;
   }
   .chk input,
   .views input {
-    accent-color: var(--mark);
+    accent-color: var(--accent);
     margin: 0;
   }
   .clear {
     font: inherit;
-    color: var(--link);
+    font-weight: 500;
+    color: var(--accent-ink);
     background: none;
     border: 0;
-    padding: 0 0.2rem;
-    text-decoration: underline;
-    text-underline-offset: 0.18em;
+    border-radius: var(--r-md);
+    height: 2.25rem;
+    padding: 0 0.6rem;
     cursor: pointer;
+  }
+  .clear:hover {
+    background: var(--accent-soft);
   }
   .right {
     margin-left: auto;
@@ -583,11 +634,14 @@ const payload = projects.map((p) => {
     gap: 0.5rem;
     align-items: center;
   }
+  /* Segmented control */
   .views {
     display: inline-flex;
-    border: 1px solid var(--grid);
-    border-radius: 3px;
-    overflow: hidden;
+    gap: 2px;
+    padding: 2px;
+    background: var(--surface-2);
+    border: 1px solid var(--border);
+    border-radius: var(--r-md);
   }
   .views label {
     cursor: pointer;
@@ -598,21 +652,23 @@ const payload = projects.map((p) => {
   }
   .views span {
     display: block;
-    padding: 0.4rem 0.8rem;
-    font-size: 0.95rem;
-    line-height: 1.2;
+    padding: 0 0.85rem;
+    line-height: calc(2.25rem - 6px);
+    font-weight: 500;
+    color: var(--ink-2);
+    border-radius: calc(var(--r-md) - 2px);
+    transition: background 0.15s, color 0.15s;
+  }
+  .views label:hover span {
+    color: var(--ink);
   }
   .views input:checked + span {
-    background: var(--ink);
-    color: var(--paper);
-  }
-  :global([data-theme='night']) .views input:checked + span {
-    background: var(--paper-2);
+    background: var(--surface);
     color: var(--ink);
-    box-shadow: inset 0 0 0 1px var(--ink-2);
+    box-shadow: var(--shadow-1), 0 0 0 1px var(--border);
   }
   .views input:focus-visible + span {
-    outline: 2px solid var(--mark);
+    outline: 2px solid var(--accent);
     outline-offset: -2px;
   }
   .status {
@@ -620,12 +676,15 @@ const payload = projects.map((p) => {
     flex-wrap: wrap;
     justify-content: space-between;
     gap: 0.4rem 1.5rem;
-    margin: 0.8rem 0 0.6rem;
-    font-size: var(--step--1);
+    margin: 0.9rem 0.25rem 0.7rem;
+    font-size: var(--step--2);
     color: var(--ink-2);
   }
   .status p {
     margin: 0;
+  }
+  .count {
+    font-family: var(--mono);
   }
   .legend {
     display: flex;
@@ -638,28 +697,33 @@ const payload = projects.map((p) => {
     gap: 0.4rem;
   }
   .legend svg {
-    fill: var(--ink);
+    fill: var(--ink-2);
   }
   .legend .ring {
     fill: none;
-    stroke: var(--mark);
+    stroke: var(--danger);
     stroke-width: 1.3;
   }
   .legend .dash {
     fill: none;
-    stroke: var(--ink-2);
+    stroke: var(--ink-3);
     stroke-dasharray: 2 2;
   }
   .list {
     list-style: none;
     margin: 0;
     padding: 0;
-    border-bottom: 1px solid var(--grid);
-    max-width: 62rem;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--r-lg);
+    box-shadow: var(--shadow-1);
+    overflow: hidden;
   }
   .empty {
     max-width: var(--measure);
-    font-style: italic;
+    margin: 3rem auto;
+    text-align: center;
+    color: var(--ink-2);
   }
 
   /*
@@ -673,10 +737,10 @@ const payload = projects.map((p) => {
     width: min(20rem, calc(100vw - 1rem));
     padding: 0;
     color: var(--ink);
-    background: var(--paper);
-    border: 1px solid var(--ink-2);
-    border-radius: 6px;
-    box-shadow: 0 10px 28px color-mix(in srgb, var(--ink) 20%, transparent);
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--r-lg);
+    box-shadow: var(--shadow-2);
     overflow: hidden;
   }
   @media (prefers-reduced-motion: no-preference) {
@@ -733,14 +797,15 @@ const payload = projects.map((p) => {
     margin: 0;
   }
   .hl :global(svg) {
-    fill: var(--ink);
+    fill: var(--ink-2);
   }
   .hl :global(svg.flagged) {
     fill: none;
-    stroke: var(--mark);
+    stroke: var(--danger);
     stroke-width: 1.3;
   }
   .hl :global(.num) {
+    font-family: var(--mono);
     font-size: var(--step-1);
     font-weight: 600;
     line-height: 1;
@@ -764,8 +829,8 @@ const payload = projects.map((p) => {
   .card .flags {
     margin: -0.3rem 0 0;
     padding: 0 0.85rem 0.6rem;
-    font-size: 0.78rem;
-    color: var(--mark);
+    font-size: var(--step--2);
+    color: var(--danger);
   }
   /* Two columns of label · bar · value; labels size to the longest, so none is cut off. */
   .card .dims {
@@ -773,8 +838,8 @@ const payload = projects.map((p) => {
     grid-template-columns: max-content 1fr 1.4rem max-content 1fr 1.4rem;
     gap: 0.35rem 0.45rem;
     padding: 0.6rem 0.85rem;
-    border-top: 1px solid var(--grid);
-    font-size: 0.75rem;
+    border-top: 1px solid var(--border);
+    font-size: var(--step--2);
   }
   /* Compact card for small windows (see place()): no dimension bars, two lines of description. */
   .card.compact .dims,
@@ -803,25 +868,27 @@ const payload = projects.map((p) => {
   }
   .card .dims :global(.bar) {
     align-self: center;
-    height: 3px;
-    background: var(--paper-2);
+    height: 4px;
+    background: var(--surface-2);
     border-radius: 2px;
     overflow: hidden;
   }
   .card .dims :global(.bar span) {
     display: block;
     height: 100%;
-    background: var(--ink);
+    border-radius: 2px;
+    background: var(--accent);
   }
   .card .dims :global(.v) {
+    font-family: var(--mono);
     text-align: right;
   }
   .foot {
     display: grid;
     gap: 0.3rem;
     padding: 0.55rem 0.85rem;
-    border-top: 1px solid var(--grid);
-    font-size: 0.78rem;
+    border-top: 1px solid var(--border);
+    font-size: var(--step--2);
   }
   .foot p {
     margin: 0;
@@ -848,13 +915,21 @@ const payload = projects.map((p) => {
   .hint {
     margin: 0;
     padding: 0.35rem 0.85rem;
-    background: var(--paper-2);
-    color: var(--ink-2);
+    background: var(--surface-2);
+    border-top: 1px solid var(--border);
+    color: var(--ink-3);
     font-size: 0.7rem;
   }
   @media (max-width: 40rem) {
+    .toolbar > label:not(.search) {
+      flex: 1 1 100%;
+    }
+    .toolbar select {
+      width: 100%;
+      max-width: none;
+    }
     .right {
-      margin-left: 0;
+      margin-left: auto;
     }
     .panel {
       grid-template-columns: 1fr;
