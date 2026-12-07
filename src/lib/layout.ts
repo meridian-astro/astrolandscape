@@ -9,8 +9,12 @@
  * lines beat one line of towers. Widths count in tile widths: a line holds `width`, each box
  * costs `boxCost` extra (padding, border, gap), and each line of boxes costs `headCost` tile
  * heights for its titles. Ties go to fewer lines, then fewer rows.
- * Defaults match a 1440px window: the boxes area is about 1335px, a tile column 78.4px
- * (LandscapeGrid.astro: band card with a horizontal title row, 0.75rem padding, 0.5rem gaps).
+ * Defaults match a 1440px window. Measured in Chrome with a 15px scrollbar (the worst case;
+ * overlay scrollbars leave more room): the boxes area is 1335px and a tile column 78.4px, so a
+ * line really holds (1335 + 8) / 78.4 = 17.13 tile widths. 16.9 keeps a safety margin, since
+ * a box really costs 21.2px (0.27 tiles), a little over `boxCost`. LandscapeGrid.astro passes
+ * 11.5 below 1440px; at 1024px the area is 923px, which holds 11.87.
+ * Re-measure both if the band, box or tile padding, gaps or sizes change.
  */
 export function bandColumns(
   counts: number[],
