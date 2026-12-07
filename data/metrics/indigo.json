@@ -1,15 +1,15 @@
 {
   "slug": "indigo",
   "repo": "indigo-astronomy/indigo",
-  "fetchedAt": "2026-12-06T11:56:37.617Z",
+  "fetchedAt": "2026-12-07T13:29:54.717Z",
   "stars": 208,
   "forks": 90,
   "archived": false,
-  "pushedAt": "2026-12-06T10:35:23Z",
+  "pushedAt": "2026-12-07T12:47:05Z",
   "createdAt": "2016-09-24T12:03:00Z",
   "ownerType": "Organization",
-  "commits90": 2697,
-  "commits365": 3975,
+  "commits90": 2710,
+  "commits365": 4000,
   "lastReleaseAt": "2026-10-28T19:53:20Z",
   "issuesSampled": 30,
   "issueResponseDays": 3.5,
@@ -17,5 +17,5 @@
   "prMergeRate": 0.5,
   "prMedianMergeDays": 0.14,
   "contributors": 37,
-  "topContributorShare": 0.515
+  "topContributorShare": 0.514
 }

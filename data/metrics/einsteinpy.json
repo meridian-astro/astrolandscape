@@ -1,9 +1,9 @@
 {
   "slug": "einsteinpy",
   "repo": "einsteinpy/einsteinpy",
-  "fetchedAt": "2026-12-06T11:56:37.617Z",
+  "fetchedAt": "2026-12-07T13:29:54.717Z",
   "stars": 708,
-  "forks": 234,
+  "forks": 235,
   "archived": false,
   "pushedAt": "2026-11-26T09:42:26Z",
   "createdAt": "2019-01-30T07:56:15Z",
@@ -14,8 +14,8 @@
   "issuesSampled": 25,
   "issueResponseDays": 4.31,
   "prsSampled": 30,
-  "prMergeRate": 0.267,
-  "prMedianMergeDays": 6.86,
+  "prMergeRate": 0.3,
+  "prMedianMergeDays": 4.42,
   "contributors": 71,
   "topContributorShare": 0.379
 }
