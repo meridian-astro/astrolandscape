@@ -32,6 +32,10 @@ Copy `data/projects/astropy.yaml` to `data/projects/<slug>.yaml` and fill it in.
 (`GPL-3.0-or-later`, not `GPL-3.0`). Projects without a git repo are listed but not scored.
 Run `npm run check`.
 
+## Acknowledgements
+
+Inspired by [ai-native-landscape](https://github.com/rootsongjc/ai-native-landscape).
+
 ## License
 
 MIT
