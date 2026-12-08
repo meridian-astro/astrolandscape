@@ -1,6 +1,8 @@
 name: Metrics
-# Daily refresh of health metrics. Pages uses direct upload (no Git integration),
-# so this workflow also redeploys after committing new metrics.
+# Daily refresh of health metrics. Pages uses direct upload (no Git integration), and a push
+# made with GITHUB_TOKEN doesn't trigger CI, so this workflow also redeploys after committing.
+# Repos that are not found or have moved don't fail the run: they are listed in the job
+# summary and in one tracking issue, which is closed once the list is empty.
 on:
   schedule:
     - cron: '17 3 * * *' # daily, 03:17 UTC
@@ -8,6 +10,7 @@ on:
 
 permissions:
   contents: write
+  issues: write
 
 concurrency:
   group: metrics
@@ -16,16 +19,40 @@ concurrency:
 jobs:
   refresh:
     runs-on: ubuntu-latest
+    timeout-minutes: 30
+    outputs:
+      changed: ${{ steps.commit.outputs.changed }}
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
         with:
-          node-version: 22
+          node-version: 24
           cache: npm
       - run: npm ci
       - run: npm run metrics
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          METRICS_REPORT: ${{ runner.temp }}/metrics-report.md
+      # Runs only when the refresh itself succeeded, so a crashed run never closes the issue.
+      - name: Update the tracking issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPORT: ${{ runner.temp }}/metrics-report.md
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          TITLE="metrics: unreachable or moved repositories"
+          NUM=$(gh issue list --repo "$GITHUB_REPOSITORY" --state open --search "\"$TITLE\" in:title" \
+            --json number,title --jq "map(select(.title == \"$TITLE\")) | .[0].number // empty")
+          if [ -s "$REPORT" ]; then
+            echo "Last checked by $RUN_URL" >> "$REPORT"
+            if [ -n "$NUM" ]; then
+              gh issue edit "$NUM" --repo "$GITHUB_REPOSITORY" --body-file "$REPORT"
+            else
+              gh issue create --repo "$GITHUB_REPOSITORY" --title "$TITLE" --body-file "$REPORT"
+            fi
+          elif [ -n "$NUM" ]; then
+            gh issue close "$NUM" --repo "$GITHUB_REPOSITORY" --comment "Every repository resolved in $RUN_URL."
+          fi
       - name: Commit metrics
         id: commit
         run: |
@@ -39,9 +66,28 @@ jobs:
             git push
             echo "changed=true" >> "$GITHUB_OUTPUT"
           fi
-      - name: Deploy
-        if: steps.commit.outputs.changed == 'true'
-        run: npm run deploy
+  # A separate job so it can share the production-deploy queue with CI's deploy.
+  deploy:
+    needs: refresh
+    if: needs.refresh.outputs.changed == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    environment: production
+    concurrency:
+      group: production-deploy
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main # the metrics commit just pushed
+          persist-credentials: false
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npm run deploy
         env:
+          ASTRO_TELEMETRY_DISABLED: 1
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}

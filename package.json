@@ -30,7 +30,7 @@
     "spdx-license-ids": "^3.0.24"
   },
   "engines": {
-    "node": ">=22"
+    "node": ">=24"
   },
   "devDependencies": {
     "sharp": "^0.35.6",

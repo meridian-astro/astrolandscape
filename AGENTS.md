@@ -29,7 +29,7 @@ The pipeline has two stages, so changing the formula never needs a refetch:
 1. `scripts/metrics/fetch.ts` writes **raw** metrics per GitHub-hosted project, using batched GraphQL plus a REST call for contributors. Issue and PR samples come from search (`created:<14 days ago`), so very active repos still get mature samples. Issue response time only counts issues filed by outsiders, meaning `authorAssociation` is not OWNER, MEMBER or COLLABORATOR, because maintainers' own tracking issues are never "answered". A close also counts as a response.
 2. `scoreProject()` in `src/lib/score.ts` is a pure function that turns those metrics into five 0–100 dimensions: activity .30, community .20, adoption .20, sustainability .20, academic .10. A dimension with no data is dropped and the remaining weights are renormalized. Stars are log-compressed and are only part of adoption. Academic is bonus-only (an ASCL entry). Projects that are stale (no push in 2+ years) or archived are flagged and capped at 30. `src/lib/score.test.ts` pins the intended ordering. Update it when you change weights.
 
-`loadValidated()` attaches `score` to each project, or `null` for closed-source projects, projects not on GitHub, or projects with no metrics file. It also fails the build if a metrics file has no matching project. `.github/workflows/metrics.yml` refreshes metrics daily, commits them, and redeploys. It needs the `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID` secrets once the repo is on GitHub.
+`loadValidated()` attaches `score` to each project, or `null` for closed-source projects, projects not on GitHub, or projects with no metrics file. It also fails the build if a metrics file has no matching project. `.github/workflows/metrics.yml` refreshes metrics daily, commits them, and redeploys. A repo that is not found or has moved (GraphQL follows renames, so `nameWithOwner` differs from the yaml) doesn't fail the run: it is listed in the job summary and in one tracking issue, "metrics: unreachable or moved repositories", which the workflow updates and closes once the list is empty. A project whose repo is not found keeps its last metrics file. It needs the `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID` secrets once the repo is on GitHub.
 
 ## Candidate seeding (`scripts/seed/`)
 
@@ -39,11 +39,11 @@ The ranking is only for building the shortlist. It is not the health score. Ever
 
 ## Deployment
 
-Cloudflare Pages project `astrolandscape` (config in `wrangler.jsonc`) uses **direct upload, not Git integration**. Every push is NOT auto-deployed. Production is https://landscape.huxulm.dev, served through a proxied CNAME to `astrolandscape.pages.dev` in the `huxulm.dev` zone. Deploy only with `npm run deploy`.
+Cloudflare Pages project `astrolandscape` (config in `wrangler.jsonc`) uses **direct upload, not Git integration**, so Cloudflare never builds from the repo. Production is https://landscape.huxulm.dev, served through a proxied CNAME to `astrolandscape.pages.dev` in the `huxulm.dev` zone. Every deploy, by hand or from CI, is `npm run deploy`.
 
-The project already exists, so don't pass `--force` to wrangler pages commands. That flag was only needed once, at creation, because wrangler 4.x refuses to delegate Pages-to-Workers at an npm-workspaces root. A commit by itself doesn't redeploy anything. The only automated deploy is the step at the end of `.github/workflows/metrics.yml`.
+The project already exists, so don't pass `--force` to wrangler pages commands. That flag was only needed once, at creation, because wrangler 4.x refuses to delegate Pages-to-Workers at an npm-workspaces root. Two workflows deploy, both in the `production` environment and the shared `production-deploy` concurrency group so two deploys never overlap: the `deploy` job in `ci.yml` after each green push to main, and the `deploy` job in `metrics.yml` after it commits new metrics (a push made with `GITHUB_TOKEN` doesn't trigger CI, so metrics deploys itself).
 
-There is no linter yet. CI (`.github/workflows/ci.yml`, Node 22) runs `npm ci && npm run check && npm test`, then builds the search package.
+There is no linter yet. CI (`.github/workflows/ci.yml`, Node 24) runs `npm ci && npm run check && npm test`, then builds the search package. Check and test run under `scripts/offline-guard.mjs` (preloaded through `NODE_OPTIONS=--import`, adapted from ai-native-landscape under Apache-2.0), which fails the step on any network request that leaves the machine: the build and tests must stay offline. `ASTRO_TELEMETRY_DISABLED=1` is set because Astro's telemetry is such a request. To reproduce locally on Windows, pass the guard as a `file:///` URL.
 
 ## Architecture
 

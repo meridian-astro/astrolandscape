@@ -2,10 +2,13 @@
  * Fetch raw health metrics for every project with a GitHub repo.
  *   npm run metrics            → data/metrics/<slug>.json (one file per project)
  *   npm run metrics -- <slug>  → only those slugs
+ * Repos that are not found or have moved are reported, not fatal: as ::warning:: lines, in the
+ * job summary ($GITHUB_STEP_SUMMARY), and as a Markdown report at $METRICS_REPORT when set
+ * (the metrics workflow keeps one tracking issue from it).
  * Needs GITHUB_TOKEN or a `gh` login. Scores are computed at build time from these files
  * (src/lib/score.ts), so changing the formula never requires a refetch.
  */
-import { existsSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+import { appendFileSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { parse } from 'yaml';
 import { githubSlug, githubToken, repoKey, sleep } from '../seed/lib.ts';
 import type { RawMetrics } from '../../src/lib/score.ts';
@@ -17,7 +20,7 @@ const SAMPLE_MIN_AGE_DAYS = 14; // ignore issues/PRs too young to have been answ
 const UNANSWERED_PENALTY_DAYS = 60; // an issue never answered counts as this slow
 
 const repoFields = (since90: string, since365: string) => `
-  stargazerCount forkCount isArchived pushedAt createdAt owner { __typename login }
+  nameWithOwner stargazerCount forkCount isArchived pushedAt createdAt owner { __typename login }
   defaultBranchRef { target { ... on Commit {
     h90: history(since: "${since90}") { totalCount }
     h365: history(since: "${since365}") { totalCount }
@@ -140,6 +143,7 @@ async function main() {
   const entries = [...projects.entries()];
   let ok = 0;
   const failed: string[] = [];
+  const moved: string[] = [];
   for (let i = 0; i < entries.length; i += BATCH) {
     const batch = entries.slice(i, i + BATCH);
     const query =
@@ -169,6 +173,8 @@ async function main() {
         failed.push(`${slug} (${gh})`);
         continue;
       }
+      // GraphQL follows renames and transfers; the yaml still names the old repo.
+      if (r.nameWithOwner.toLowerCase() !== gh.toLowerCase()) moved.push(`${slug}: ${gh} → ${r.nameWithOwner}`);
       const metrics: RawMetrics = {
         slug,
         repo: gh,
@@ -190,8 +196,31 @@ async function main() {
       if (!projects.has(f.replace(/\.json$/, ''))) rmSync(`${OUT}/${f}`);
     }
   }
-  console.log(`metrics written: ${ok}${failed.length ? `; not found: ${failed.join(', ')}` : ''}`);
-  if (failed.length && existsSync(OUT)) process.exitCode = 1;
+  console.log(`metrics written: ${ok}; not found: ${failed.length}; moved: ${moved.length}`);
+  for (const f of failed) console.log(`::warning::repository not found: ${f}`);
+  for (const m of moved) console.log(`::warning::repository moved: ${m}`);
+  report(ok, failed, moved);
+}
+
+/** Not-found and moved repos go to the job summary and, if any, to the tracking-issue report. */
+function report(ok: number, failed: string[], moved: string[]) {
+  const list = (title: string, xs: string[]) => (xs.length ? [`### ${title}`, '', ...xs.map((x) => `- ${x}`), ''] : []);
+  const sections = [
+    ...list('Not found (deleted, private or suspended)', failed),
+    ...list('Moved (update `repo:` in data/projects/<slug>.yaml)', moved),
+  ];
+  const summary = ['## Metrics', '', '| written | not found | moved |', '|---|---|---|', `| ${ok} | ${failed.length} | ${moved.length} |`, '', ...sections];
+  if (process.env.GITHUB_STEP_SUMMARY) appendFileSync(process.env.GITHUB_STEP_SUMMARY, summary.join('\n') + '\n');
+  const out = process.env.METRICS_REPORT;
+  if (out && sections.length) {
+    const head = [
+      'The daily metrics refresh could not use these repositories as listed. Projects not found keep their last metrics file until fixed.',
+      '',
+      'This issue is updated by the `Metrics` workflow and closed once the list is empty.',
+      '',
+    ];
+    writeFileSync(out, [...head, ...sections].join('\n') + '\n');
+  }
 }
 
 main().catch((e) => {
