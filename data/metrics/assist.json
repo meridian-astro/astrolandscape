@@ -1,7 +1,7 @@
 {
   "slug": "assist",
   "repo": "matthewholman/assist",
-  "fetchedAt": "2026-12-07T13:29:54.717Z",
+  "fetchedAt": "2026-12-08T14:29:22.267Z",
   "stars": 47,
   "forks": 17,
   "archived": false,
@@ -13,9 +13,9 @@
   "lastReleaseAt": "2023-09-30T22:47:16Z",
   "issuesSampled": 25,
   "issueResponseDays": 0.04,
-  "prsSampled": 30,
-  "prMergeRate": 0.8,
-  "prMedianMergeDays": 2.39,
+  "prsSampled": 0,
+  "prMergeRate": null,
+  "prMedianMergeDays": null,
   "contributors": 8,
   "topContributorShare": 0.488
 }

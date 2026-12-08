@@ -1,7 +1,7 @@
 {
   "slug": "cosmopower",
   "repo": "alessiospuriomancini/cosmopower",
-  "fetchedAt": "2026-12-07T13:29:54.717Z",
+  "fetchedAt": "2026-12-08T14:29:22.267Z",
   "stars": 87,
   "forks": 35,
   "archived": false,
@@ -13,9 +13,9 @@
   "lastReleaseAt": "2024-07-28T16:42:06Z",
   "issuesSampled": 18,
   "issueResponseDays": 0.03,
-  "prsSampled": 20,
-  "prMergeRate": 0.75,
-  "prMedianMergeDays": 0,
+  "prsSampled": 0,
+  "prMergeRate": null,
+  "prMedianMergeDays": null,
   "contributors": 5,
   "topContributorShare": 0.744
 }

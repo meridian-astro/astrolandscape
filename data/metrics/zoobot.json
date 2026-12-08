@@ -1,7 +1,7 @@
 {
   "slug": "zoobot",
   "repo": "mwalmsley/zoobot",
-  "fetchedAt": "2026-12-07T13:29:54.717Z",
+  "fetchedAt": "2026-12-08T14:29:22.267Z",
   "stars": 134,
   "forks": 35,
   "archived": false,
@@ -13,9 +13,9 @@
   "lastReleaseAt": "2025-07-25T20:19:21Z",
   "issuesSampled": 16,
   "issueResponseDays": 24.84,
-  "prsSampled": 30,
-  "prMergeRate": 1,
-  "prMedianMergeDays": 0.01,
+  "prsSampled": 0,
+  "prMergeRate": null,
+  "prMedianMergeDays": null,
   "contributors": 6,
   "topContributorShare": 0.962
 }

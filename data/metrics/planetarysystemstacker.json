@@ -1,7 +1,7 @@
 {
   "slug": "planetarysystemstacker",
   "repo": "rolf-hempel/planetarysystemstacker",
-  "fetchedAt": "2026-12-07T13:29:54.717Z",
+  "fetchedAt": "2026-12-08T14:29:22.267Z",
   "stars": 352,
   "forks": 47,
   "archived": false,
@@ -13,9 +13,9 @@
   "lastReleaseAt": "2026-09-21T18:02:48Z",
   "issuesSampled": 27,
   "issueResponseDays": 36.92,
-  "prsSampled": 24,
-  "prMergeRate": 0.583,
-  "prMedianMergeDays": 0.66,
+  "prsSampled": 0,
+  "prMergeRate": null,
+  "prMedianMergeDays": null,
   "contributors": 8,
   "topContributorShare": 0.914
 }

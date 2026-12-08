@@ -1,11 +1,11 @@
 {
   "slug": "galsim",
   "repo": "galsim-developers/galsim",
-  "fetchedAt": "2026-12-07T13:29:54.717Z",
+  "fetchedAt": "2026-12-08T14:29:22.267Z",
   "stars": 278,
   "forks": 126,
   "archived": false,
-  "pushedAt": "2026-12-06T01:13:30Z",
+  "pushedAt": "2026-12-07T13:51:59Z",
   "createdAt": "2012-02-22T02:51:45Z",
   "ownerType": "Organization",
   "commits90": 46,
@@ -13,9 +13,9 @@
   "lastReleaseAt": "2026-08-05T03:03:20Z",
   "issuesSampled": 25,
   "issueResponseDays": 0.15,
-  "prsSampled": 30,
-  "prMergeRate": 0.7,
-  "prMedianMergeDays": 3.15,
+  "prsSampled": 0,
+  "prMergeRate": null,
+  "prMedianMergeDays": null,
   "contributors": 52,
   "topContributorShare": 0.469
 }

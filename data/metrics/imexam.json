@@ -1,7 +1,7 @@
 {
   "slug": "imexam",
   "repo": "spacetelescope/imexam",
-  "fetchedAt": "2026-12-07T13:29:54.717Z",
+  "fetchedAt": "2026-12-08T14:29:22.267Z",
   "stars": 75,
   "forks": 46,
   "archived": false,
@@ -13,9 +13,9 @@
   "lastReleaseAt": "2018-12-14T21:32:12Z",
   "issuesSampled": 27,
   "issueResponseDays": 60,
-  "prsSampled": 30,
-  "prMergeRate": 0.567,
-  "prMedianMergeDays": 0.03,
+  "prsSampled": 0,
+  "prMergeRate": null,
+  "prMedianMergeDays": null,
   "contributors": 15,
   "topContributorShare": 0.783
 }

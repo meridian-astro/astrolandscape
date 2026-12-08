@@ -1,7 +1,7 @@
 {
   "slug": "skyshot-solver",
   "repo": "ashtree74/skyshot-solver",
-  "fetchedAt": "2026-12-07T13:29:54.717Z",
+  "fetchedAt": "2026-12-08T14:29:22.267Z",
   "stars": 32,
   "forks": 5,
   "archived": false,
@@ -11,7 +11,7 @@
   "commits90": 12,
   "commits365": 12,
   "lastReleaseAt": null,
-  "issuesSampled": 2,
+  "issuesSampled": 4,
   "issueResponseDays": 60,
   "prsSampled": 0,
   "prMergeRate": null,

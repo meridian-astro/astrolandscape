@@ -1,7 +1,7 @@
 {
   "slug": "apsis",
   "repo": "gabrielestefanski/apsis",
-  "fetchedAt": "2026-12-07T13:29:54.717Z",
+  "fetchedAt": "2026-12-08T14:29:22.267Z",
   "stars": 4,
   "forks": 0,
   "archived": false,
@@ -13,9 +13,9 @@
   "lastReleaseAt": "2026-07-04T20:17:45Z",
   "issuesSampled": 0,
   "issueResponseDays": null,
-  "prsSampled": 30,
-  "prMergeRate": 1,
-  "prMedianMergeDays": 0.03,
+  "prsSampled": 0,
+  "prMergeRate": null,
+  "prMedianMergeDays": null,
   "contributors": 1,
   "topContributorShare": 1
 }

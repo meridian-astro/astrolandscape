@@ -1,7 +1,7 @@
 {
   "slug": "isochrones",
   "repo": "isochrones/isochrones",
-  "fetchedAt": "2026-12-07T13:29:54.717Z",
+  "fetchedAt": "2026-12-08T14:29:22.267Z",
   "stars": 144,
   "forks": 73,
   "archived": false,
@@ -13,9 +13,9 @@
   "lastReleaseAt": "2020-02-05T08:38:05Z",
   "issuesSampled": 30,
   "issueResponseDays": 60,
-  "prsSampled": 30,
-  "prMergeRate": 0.6,
-  "prMedianMergeDays": 0.16,
+  "prsSampled": 0,
+  "prMergeRate": null,
+  "prMedianMergeDays": null,
   "contributors": 15,
   "topContributorShare": 0.969
 }

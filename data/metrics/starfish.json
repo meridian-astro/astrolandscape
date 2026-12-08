@@ -1,9 +1,9 @@
 {
   "slug": "starfish",
   "repo": "starfish-develop/starfish",
-  "fetchedAt": "2026-12-07T13:29:54.717Z",
+  "fetchedAt": "2026-12-08T14:29:22.267Z",
   "stars": 78,
-  "forks": 23,
+  "forks": 24,
   "archived": false,
   "pushedAt": "2026-07-22T12:57:22Z",
   "createdAt": "2013-07-24T13:14:29Z",
@@ -13,9 +13,9 @@
   "lastReleaseAt": "2022-06-07T07:03:32Z",
   "issuesSampled": 21,
   "issueResponseDays": 2.77,
-  "prsSampled": 30,
-  "prMergeRate": 0.8,
-  "prMedianMergeDays": 0.34,
+  "prsSampled": 0,
+  "prMergeRate": null,
+  "prMedianMergeDays": null,
   "contributors": 10,
   "topContributorShare": 0.819
 }

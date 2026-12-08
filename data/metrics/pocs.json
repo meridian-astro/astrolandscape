@@ -1,7 +1,7 @@
 {
   "slug": "pocs",
   "repo": "panoptes/pocs",
-  "fetchedAt": "2026-12-07T13:29:54.717Z",
+  "fetchedAt": "2026-12-08T14:29:22.267Z",
   "stars": 84,
   "forks": 50,
   "archived": false,
@@ -13,9 +13,9 @@
   "lastReleaseAt": "2026-06-03T19:21:32Z",
   "issuesSampled": 0,
   "issueResponseDays": null,
-  "prsSampled": 30,
-  "prMergeRate": 0.367,
-  "prMedianMergeDays": 0.04,
+  "prsSampled": 0,
+  "prMergeRate": null,
+  "prMedianMergeDays": null,
   "contributors": 23,
   "topContributorShare": 0.9
 }

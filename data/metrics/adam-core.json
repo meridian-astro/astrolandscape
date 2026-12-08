@@ -1,7 +1,7 @@
 {
   "slug": "adam-core",
   "repo": "b612-asteroid-institute/adam_core",
-  "fetchedAt": "2026-12-07T13:29:54.717Z",
+  "fetchedAt": "2026-12-08T14:29:22.267Z",
   "stars": 25,
   "forks": 5,
   "archived": false,
@@ -13,9 +13,9 @@
   "lastReleaseAt": "2026-11-10T21:39:41Z",
   "issuesSampled": 4,
   "issueResponseDays": 60,
-  "prsSampled": 30,
-  "prMergeRate": 0.767,
-  "prMedianMergeDays": 0.93,
+  "prsSampled": 0,
+  "prMergeRate": null,
+  "prMedianMergeDays": null,
   "contributors": 6,
   "topContributorShare": 0.478
 }

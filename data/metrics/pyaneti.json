@@ -1,7 +1,7 @@
 {
   "slug": "pyaneti",
   "repo": "oscaribv/pyaneti",
-  "fetchedAt": "2026-12-07T13:29:54.717Z",
+  "fetchedAt": "2026-12-08T14:29:22.267Z",
   "stars": 54,
   "forks": 15,
   "archived": false,
@@ -13,8 +13,8 @@
   "lastReleaseAt": "2019-09-30T07:25:51Z",
   "issuesSampled": 17,
   "issueResponseDays": 60,
-  "prsSampled": 4,
-  "prMergeRate": 0,
+  "prsSampled": 0,
+  "prMergeRate": null,
   "prMedianMergeDays": null,
   "contributors": 1,
   "topContributorShare": 1

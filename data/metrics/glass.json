@@ -1,7 +1,7 @@
 {
   "slug": "glass",
   "repo": "glass-dev/glass",
-  "fetchedAt": "2026-12-07T13:29:54.717Z",
+  "fetchedAt": "2026-12-08T14:29:22.267Z",
   "stars": 56,
   "forks": 15,
   "archived": false,
@@ -13,9 +13,9 @@
   "lastReleaseAt": "2026-10-20T10:46:35Z",
   "issuesSampled": 6,
   "issueResponseDays": 0.86,
-  "prsSampled": 30,
-  "prMergeRate": 0.767,
-  "prMedianMergeDays": 1,
+  "prsSampled": 0,
+  "prMergeRate": null,
+  "prMedianMergeDays": null,
   "contributors": 12,
   "topContributorShare": 0.343
 }

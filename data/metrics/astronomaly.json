@@ -1,7 +1,7 @@
 {
   "slug": "astronomaly",
   "repo": "michellelochner/astronomaly",
-  "fetchedAt": "2026-12-07T13:29:54.717Z",
+  "fetchedAt": "2026-12-08T14:29:22.267Z",
   "stars": 113,
   "forks": 13,
   "archived": false,
@@ -13,9 +13,9 @@
   "lastReleaseAt": "2024-12-13T09:51:26Z",
   "issuesSampled": 8,
   "issueResponseDays": 60,
-  "prsSampled": 30,
-  "prMergeRate": 0.9,
-  "prMedianMergeDays": 0,
+  "prsSampled": 0,
+  "prMergeRate": null,
+  "prMedianMergeDays": null,
   "contributors": 5,
   "topContributorShare": 0.836
 }

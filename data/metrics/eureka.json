@@ -1,11 +1,11 @@
 {
   "slug": "eureka",
   "repo": "kevin218/eureka",
-  "fetchedAt": "2026-12-07T13:29:54.717Z",
+  "fetchedAt": "2026-12-08T14:29:22.267Z",
   "stars": 85,
   "forks": 59,
   "archived": false,
-  "pushedAt": "2026-12-04T20:58:01Z",
+  "pushedAt": "2026-12-07T21:10:13Z",
   "createdAt": "2020-07-30T15:32:42Z",
   "ownerType": "User",
   "commits90": 82,
@@ -13,9 +13,9 @@
   "lastReleaseAt": "2026-06-19T17:16:53Z",
   "issuesSampled": 19,
   "issueResponseDays": 1.21,
-  "prsSampled": 30,
-  "prMergeRate": 0.8,
-  "prMedianMergeDays": 18.57,
+  "prsSampled": 0,
+  "prMergeRate": null,
+  "prMedianMergeDays": null,
   "contributors": 26,
   "topContributorShare": 0.617
 }

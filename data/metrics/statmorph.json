@@ -1,7 +1,7 @@
 {
   "slug": "statmorph",
   "repo": "vrodgom/statmorph",
-  "fetchedAt": "2026-12-07T13:29:54.717Z",
+  "fetchedAt": "2026-12-08T14:29:22.267Z",
   "stars": 47,
   "forks": 18,
   "archived": false,
@@ -13,9 +13,9 @@
   "lastReleaseAt": "2026-10-24T19:33:18Z",
   "issuesSampled": 15,
   "issueResponseDays": 2.5,
-  "prsSampled": 3,
-  "prMergeRate": 1,
-  "prMedianMergeDays": 1.19,
+  "prsSampled": 0,
+  "prMergeRate": null,
+  "prMedianMergeDays": null,
   "contributors": 3,
   "topContributorShare": 0.991
 }

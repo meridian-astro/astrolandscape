@@ -1,7 +1,7 @@
 {
   "slug": "supernnova",
   "repo": "supernnova/supernnova",
-  "fetchedAt": "2026-12-07T13:29:54.717Z",
+  "fetchedAt": "2026-12-08T14:29:22.267Z",
   "stars": 38,
   "forks": 10,
   "archived": false,
@@ -13,9 +13,9 @@
   "lastReleaseAt": "2026-06-03T01:23:24Z",
   "issuesSampled": 7,
   "issueResponseDays": 122.18,
-  "prsSampled": 30,
-  "prMergeRate": 0.267,
-  "prMedianMergeDays": 7.39,
+  "prsSampled": 0,
+  "prMergeRate": null,
+  "prMedianMergeDays": null,
   "contributors": 7,
   "topContributorShare": 0.582
 }

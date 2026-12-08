@@ -1,7 +1,7 @@
 {
   "slug": "ldtk",
   "repo": "hpparvi/ldtk",
-  "fetchedAt": "2026-12-07T13:29:54.717Z",
+  "fetchedAt": "2026-12-08T14:29:22.267Z",
   "stars": 36,
   "forks": 19,
   "archived": false,
@@ -13,9 +13,9 @@
   "lastReleaseAt": "2026-10-15T14:45:19Z",
   "issuesSampled": 17,
   "issueResponseDays": 4.52,
-  "prsSampled": 10,
-  "prMergeRate": 0.9,
-  "prMedianMergeDays": 0.49,
+  "prsSampled": 0,
+  "prMergeRate": null,
+  "prMedianMergeDays": null,
   "contributors": 9,
   "topContributorShare": 0.872
 }

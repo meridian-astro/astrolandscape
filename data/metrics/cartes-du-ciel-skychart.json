@@ -1,7 +1,7 @@
 {
   "slug": "cartes-du-ciel-skychart",
   "repo": "pchev/skychart",
-  "fetchedAt": "2026-12-07T13:29:54.717Z",
+  "fetchedAt": "2026-12-08T14:29:22.267Z",
   "stars": 94,
   "forks": 20,
   "archived": false,
@@ -13,9 +13,9 @@
   "lastReleaseAt": "2024-06-22T09:45:00Z",
   "issuesSampled": 0,
   "issueResponseDays": null,
-  "prsSampled": 8,
-  "prMergeRate": 0.875,
-  "prMedianMergeDays": 0.9,
+  "prsSampled": 0,
+  "prMergeRate": null,
+  "prMedianMergeDays": null,
   "contributors": 4,
   "topContributorShare": 0.998
 }

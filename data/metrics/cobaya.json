@@ -1,7 +1,7 @@
 {
   "slug": "cobaya",
   "repo": "cobayasampler/cobaya",
-  "fetchedAt": "2026-12-07T13:29:54.717Z",
+  "fetchedAt": "2026-12-08T14:29:22.267Z",
   "stars": 184,
   "forks": 166,
   "archived": false,
@@ -13,9 +13,9 @@
   "lastReleaseAt": "2026-03-27T15:17:26Z",
   "issuesSampled": 22,
   "issueResponseDays": 0.05,
-  "prsSampled": 30,
-  "prMergeRate": 0.5,
-  "prMedianMergeDays": 3.94,
+  "prsSampled": 0,
+  "prMergeRate": null,
+  "prMedianMergeDays": null,
   "contributors": 34,
   "topContributorShare": 0.546
 }

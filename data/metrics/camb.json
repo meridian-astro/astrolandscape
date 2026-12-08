@@ -1,7 +1,7 @@
 {
   "slug": "camb",
   "repo": "cmbant/camb",
-  "fetchedAt": "2026-12-07T13:29:54.717Z",
+  "fetchedAt": "2026-12-08T14:29:22.267Z",
   "stars": 266,
   "forks": 199,
   "archived": false,
@@ -13,9 +13,9 @@
   "lastReleaseAt": "2026-11-27T18:40:08Z",
   "issuesSampled": 27,
   "issueResponseDays": 0.06,
-  "prsSampled": 30,
-  "prMergeRate": 0.5,
-  "prMedianMergeDays": 0.77,
+  "prsSampled": 0,
+  "prMergeRate": null,
+  "prMedianMergeDays": null,
   "contributors": 23,
   "topContributorShare": 0.902
 }

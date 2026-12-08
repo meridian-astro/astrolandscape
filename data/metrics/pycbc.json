@@ -1,7 +1,7 @@
 {
   "slug": "pycbc",
   "repo": "gwastro/pycbc",
-  "fetchedAt": "2026-12-07T13:29:54.717Z",
+  "fetchedAt": "2026-12-08T14:29:22.267Z",
   "stars": 395,
   "forks": 393,
   "archived": false,
@@ -9,13 +9,13 @@
   "createdAt": "2015-03-03T12:19:19Z",
   "ownerType": "Organization",
   "commits90": 109,
-  "commits365": 225,
+  "commits365": 224,
   "lastReleaseAt": "2026-11-27T13:54:46Z",
   "issuesSampled": 25,
   "issueResponseDays": 3.98,
-  "prsSampled": 30,
-  "prMergeRate": 0.833,
-  "prMedianMergeDays": 5.72,
+  "prsSampled": 0,
+  "prMergeRate": null,
+  "prMedianMergeDays": null,
   "contributors": 101,
   "topContributorShare": 0.35
 }

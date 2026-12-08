@@ -1,7 +1,7 @@
 {
   "slug": "pmwd",
   "repo": "eelregit/pmwd",
-  "fetchedAt": "2026-12-07T13:29:54.717Z",
+  "fetchedAt": "2026-12-08T14:29:22.267Z",
   "stars": 96,
   "forks": 25,
   "archived": false,
@@ -13,9 +13,9 @@
   "lastReleaseAt": "2022-02-17T16:29:52Z",
   "issuesSampled": 9,
   "issueResponseDays": 5.44,
-  "prsSampled": 22,
-  "prMergeRate": 0.636,
-  "prMedianMergeDays": 1.9,
+  "prsSampled": 0,
+  "prMergeRate": null,
+  "prMedianMergeDays": null,
   "contributors": 4,
   "topContributorShare": 0.924
 }

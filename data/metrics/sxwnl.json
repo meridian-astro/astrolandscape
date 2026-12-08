@@ -1,7 +1,7 @@
 {
   "slug": "sxwnl",
   "repo": "sxwnl/sxwnl",
-  "fetchedAt": "2026-12-07T13:29:54.717Z",
+  "fetchedAt": "2026-12-08T14:29:22.267Z",
   "stars": 328,
   "forks": 94,
   "archived": false,
@@ -13,9 +13,9 @@
   "lastReleaseAt": "2022-08-10T02:58:03Z",
   "issuesSampled": 5,
   "issueResponseDays": 0.02,
-  "prsSampled": 7,
-  "prMergeRate": 0.857,
-  "prMedianMergeDays": 0,
+  "prsSampled": 0,
+  "prMergeRate": null,
+  "prMedianMergeDays": null,
   "contributors": 3,
   "topContributorShare": 0.965
 }

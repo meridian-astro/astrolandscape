@@ -1,7 +1,7 @@
 {
   "slug": "profound",
   "repo": "asgr/profound",
-  "fetchedAt": "2026-12-07T13:29:54.717Z",
+  "fetchedAt": "2026-12-08T14:29:22.267Z",
   "stars": 51,
   "forks": 8,
   "archived": false,
@@ -13,9 +13,9 @@
   "lastReleaseAt": "2025-09-06T07:56:37Z",
   "issuesSampled": 6,
   "issueResponseDays": 0.01,
-  "prsSampled": 25,
-  "prMergeRate": 0.96,
-  "prMedianMergeDays": 0,
+  "prsSampled": 0,
+  "prMergeRate": null,
+  "prMedianMergeDays": null,
   "contributors": 3,
   "topContributorShare": 0.937
 }

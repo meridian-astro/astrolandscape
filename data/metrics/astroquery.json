@@ -1,9 +1,9 @@
 {
   "slug": "astroquery",
   "repo": "astropy/astroquery",
-  "fetchedAt": "2026-12-07T13:29:54.717Z",
-  "stars": 803,
-  "forks": 469,
+  "fetchedAt": "2026-12-08T14:29:22.267Z",
+  "stars": 804,
+  "forks": 470,
   "archived": false,
   "pushedAt": "2026-12-05T02:17:28Z",
   "createdAt": "2012-06-25T20:52:07Z",
@@ -13,9 +13,9 @@
   "lastReleaseAt": "2026-11-30T18:31:32Z",
   "issuesSampled": 18,
   "issueResponseDays": 0.85,
-  "prsSampled": 30,
-  "prMergeRate": 0.5,
-  "prMedianMergeDays": 3.05,
+  "prsSampled": 0,
+  "prMergeRate": null,
+  "prMedianMergeDays": null,
   "contributors": 201,
   "topContributorShare": 0.279
 }

@@ -1,7 +1,7 @@
 {
   "slug": "fetch",
   "repo": "devanshkv/fetch",
-  "fetchedAt": "2026-12-07T13:29:54.717Z",
+  "fetchedAt": "2026-12-08T14:29:22.267Z",
   "stars": 57,
   "forks": 40,
   "archived": false,
@@ -13,9 +13,9 @@
   "lastReleaseAt": "2020-06-24T01:11:43Z",
   "issuesSampled": 30,
   "issueResponseDays": 11.35,
-  "prsSampled": 15,
-  "prMergeRate": 0.6,
-  "prMedianMergeDays": 0.22,
+  "prsSampled": 0,
+  "prMergeRate": null,
+  "prMedianMergeDays": null,
   "contributors": 7,
   "topContributorShare": 0.741
 }

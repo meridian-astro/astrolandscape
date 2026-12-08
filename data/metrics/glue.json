@@ -1,11 +1,11 @@
 {
   "slug": "glue",
   "repo": "glue-viz/glue",
-  "fetchedAt": "2026-12-07T13:29:54.717Z",
+  "fetchedAt": "2026-12-08T14:29:22.267Z",
   "stars": 792,
   "forks": 166,
   "archived": false,
-  "pushedAt": "2026-12-01T17:13:35Z",
+  "pushedAt": "2026-12-07T23:34:32Z",
   "createdAt": "2011-05-18T20:58:54Z",
   "ownerType": "Organization",
   "commits90": 26,
@@ -13,9 +13,9 @@
   "lastReleaseAt": "2026-10-22T09:39:27Z",
   "issuesSampled": 23,
   "issueResponseDays": 16.84,
-  "prsSampled": 30,
-  "prMergeRate": 0.533,
-  "prMedianMergeDays": 0.55,
+  "prsSampled": 0,
+  "prMergeRate": null,
+  "prMedianMergeDays": null,
   "contributors": 54,
   "topContributorShare": 0.841
 }

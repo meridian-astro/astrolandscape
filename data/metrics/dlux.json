@@ -1,7 +1,7 @@
 {
   "slug": "dlux",
   "repo": "louisdesdoigts/dlux",
-  "fetchedAt": "2026-12-07T13:29:54.717Z",
+  "fetchedAt": "2026-12-08T14:29:22.267Z",
   "stars": 82,
   "forks": 20,
   "archived": false,
@@ -13,9 +13,9 @@
   "lastReleaseAt": "2026-07-22T23:04:55Z",
   "issuesSampled": 5,
   "issueResponseDays": 0.45,
-  "prsSampled": 30,
-  "prMergeRate": 0.6,
-  "prMedianMergeDays": 0,
+  "prsSampled": 0,
+  "prMergeRate": null,
+  "prMedianMergeDays": null,
   "contributors": 10,
   "topContributorShare": 0.497
 }

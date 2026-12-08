@@ -1,7 +1,7 @@
 {
   "slug": "dust-extinction",
   "repo": "karllark/dust_extinction",
-  "fetchedAt": "2026-12-07T13:29:54.717Z",
+  "fetchedAt": "2026-12-08T14:29:22.267Z",
   "stars": 51,
   "forks": 29,
   "archived": false,
@@ -13,9 +13,9 @@
   "lastReleaseAt": "2026-02-06T20:36:29Z",
   "issuesSampled": 19,
   "issueResponseDays": 1.64,
-  "prsSampled": 30,
-  "prMergeRate": 0.9,
-  "prMedianMergeDays": 0.05,
+  "prsSampled": 0,
+  "prMergeRate": null,
+  "prMedianMergeDays": null,
   "contributors": 12,
   "topContributorShare": 0.902
 }

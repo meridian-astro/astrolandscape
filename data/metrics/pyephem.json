@@ -1,7 +1,7 @@
 {
   "slug": "pyephem",
   "repo": "brandon-rhodes/pyephem",
-  "fetchedAt": "2026-12-07T13:29:54.717Z",
+  "fetchedAt": "2026-12-08T14:29:22.267Z",
   "stars": 905,
   "forks": 136,
   "archived": false,
@@ -13,9 +13,9 @@
   "lastReleaseAt": "2026-02-28T07:35:12Z",
   "issuesSampled": 30,
   "issueResponseDays": 0.84,
-  "prsSampled": 30,
-  "prMergeRate": 0.7,
-  "prMedianMergeDays": 2.63,
+  "prsSampled": 0,
+  "prMergeRate": null,
+  "prMedianMergeDays": null,
   "contributors": 32,
   "topContributorShare": 0.948
 }
