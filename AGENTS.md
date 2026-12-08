@@ -62,11 +62,47 @@ Pages: every route under `src/pages/` is a thin wrapper that passes a `lang` pro
 
 Pages read data only through `loadLandscape()`, which returns language-neutral `ProjectView`/`CategoryView` records (localized fields stay `{ en, zh }`) with projects sorted by health. Categories keep their `data/categories.yaml` order, which is the stack order. The same records back the static exports `/api/projects.json`, `/api/projects.csv` and `/api/categories.json`. `projects.json` is the data source for `packages/search`, so treat its shape as a public API.
 
-Header (`Layout.astro`): sticky bar with the constellation mark, nav tabs (landscape, radar, scoring, about), a search-field-shaped button that opens the search dialog, a language menu, a theme menu (`localStorage.theme` = auto | day | dark | night; auto follows `prefers-color-scheme` between day and dark and never picks night) and a GitHub link (`REPO_URL` in `src/i18n.ts`); below 760px the nav folds into a menu. `SearchDialog.astro` is the site-wide search (Ctrl/⌘K or `/`): it fetches `/api/projects.json` on first open and ranks with `packages/search/src/rank.ts`. Logo plates and generated tiles share one markup function, `plateHtml()` in `src/lib/plate.ts`, styled by `.plate` in global.css, so build-time pages and the search dialog render them identically.
-
-Design: the home page is a landscape map in the style of landscape.cncf.io / landscape2, styled as a quiet, data-first research tool (neutral surfaces, cards, one instrument-blue accent). `Explorer.astro` holds the toolbar (search, filters, Map/List switch), `LandscapeGrid.astro` (one card per category in stack order with a horizontal title row, one framed box per subcategory, one tile per project; from 1440px up the map is a 12-column grid where two neighbouring cards may share a line: `mapLines()` in `src/lib/layout.ts` walks the stack order (never reordering it) and picks lines of one card or two split 4/8…8/4 to make the map shortest, once for a 1361px map (1440px window, `--span-lg`) and once for 1713px (112rem, where the page reaches its max width, `--span-xl`, with box widths `--cols-xl`); at 1440px today only Data Access + Visualization pair up, at 112rem three pairs do, and `layout.test.ts` pins both; cards on a line share its height, and a card under 34rem folds its category link to the arrow (container query); `bandColumns()` in `src/lib/layout.ts` picks each box's starting width in tiles for the shortest band, never under 3 tiles, letting boxes wrap onto more lines when needed; it runs twice, for 1440px (`--cols-lg`, width 16.9 tiles) and 1024px (`--cols-md`, width 11.5); recompute those widths if band/box padding, gaps or the tile size change. Boxes share a line's spare width by column count, at most two extra columns each, and tiles have one fixed size. A tile holds only a 66px plate with no caption: the logo, or for projects without one the full name, and both content areas are about 55px square), the `ProjectRow` list view, and a hover card (a manual popover filled from the page's embedded JSON) that shows a tile's summary, health dimensions and links on hover or keyboard focus. Tiles are plain links to `/p/<slug>/`; touch screens get no card and a tap opens the page. The dot in a tile's corner is the health score: bigger means healthier, a red ring means stale or archived. Non-open-source projects get a dashed frame. Filtering dims non-matching tiles instead of removing them, so the map keeps its shape. The client uses MiniSearch, and the state lives in the URL query string. Three themes swap the CSS variables in `src/styles/global.css`: light (default, no attribute), `data-theme="dark"` (neutral dark) and `data-theme="night"` (red night vision, which also renders logos as red monochrome). Colors live only in those variables, and every new surface needs a value in all three. Fonts are IBM Plex Sans (text and UI) and IBM Plex Mono (numbers, counts, metadata, via `.num`); Barlow Semi Condensed 600 is kept only for names on generated tiles (`--tile-font`). All are self-hosted through `@fontsource`.
+`SearchDialog.astro` is the site-wide search (Ctrl/⌘K or `/`): it fetches `/api/projects.json` on first open and ranks with `packages/search/src/rank.ts`. Logo plates and generated tiles share one markup function, `plateHtml()` in `src/lib/plate.ts`, styled by `.plate` in global.css, so build-time pages and the search dialog render them identically.
 
 Logos: `data/logos.yaml` maps a slug to the official logo's source URL on the project's own website, docs or repo. `npm run logos` downloads it into `public/logos/`: SVG is kept but stripped of scripts, and raster images are trimmed and converted to 192px WebP. Both the manifest and the files are committed. The build fails if an entry has no project or no file. Projects without an entry get a generated tile: a tint from `tileHue(name)`, the same celestial-sphere line drawing on every tile, and a monogram (`src/lib/monogram.ts`, `src/lib/plate.ts`). On the landscape map the generated tile is the same 66px plate as a logo and shows the full name instead of the monogram (`fitName()` in `src/lib/tilename.ts`). It uses one line, or two when that gives a clearly bigger size, and a third only when two lines would fall below 10px. The size runs from 15px down to 10px, measured at build time from a glyph-width table of the UI font. Longer names end in an ellipsis. If the UI font changes, remeasure that table. Night vision forces every tile to red through `--tile-hue`. Prefer a project's own logo when available, falling back to its GitHub organization avatar; don't use personal GitHub avatars, default GitHub identicons, or icons under about 64px. To find candidates for new projects, run `npm run logos:candidates -- <slug>` and review the contact sheet.
+
+## Design
+
+### Principles
+
+The site is a quiet, data-first research tool: a landscape map in the style of landscape.cncf.io / landscape2, on neutral surfaces and cards with one instrument-blue accent. Three themes swap the CSS variables in `src/styles/global.css`: light (default, no attribute), `data-theme="dark"` (neutral dark) and `data-theme="night"` (red night vision, for use at the telescope without losing dark adaptation).
+
+- Colors live only in those variables, and every new surface gets a value in all three themes.
+- The accent marks links, focus, active or selected state and data bars; everything else stays neutral.
+- Flat surfaces use `--shadow-1`, which is `none` in dark and night, where borders carry the depth. `--shadow-2` is for floating layers (menus, hover card, search dialog) and the hover lift of linked cards and tiles.
+- Night vision shows only reds: logos render as red monochrome and generated tiles go red through `--tile-hue`. Check every new element in night.
+- Status pairs color with shape: the health dot's red ring, the dashed frame (see Tiles & plates).
+- Interactivity is vanilla JS inside Astro components; MiniSearch is the only client library.
+- Every UI string has an `en` and a `zh` value in `src/i18n.ts`.
+
+### Type
+
+IBM Plex Sans for text and UI, IBM Plex Mono for numbers, counts and metadata (`.num`), and Barlow Semi Condensed 600 only for names on generated tiles (`--tile-font`). All are self-hosted through `@fontsource`.
+
+### Header
+
+`Layout.astro`: a sticky bar with the constellation mark, nav tabs (landscape, radar, scoring, about), a search-field-shaped button that opens the search dialog, a language menu, a theme menu (`localStorage.theme` = auto | day | dark | night; auto follows `prefers-color-scheme` between day and dark and never picks night) and a GitHub link (`REPO_URL` in `src/i18n.ts`). Below 760px the nav folds into a menu. The mark is also the favicon: `public/favicon.svg` follows it by hand, and `favicon.ico` and `apple-touch-icon.png` are rendered from it with sharp, so redo all three when the mark changes.
+
+### Home map
+
+`Explorer.astro` holds the toolbar (search, filters, Map/List switch), the map (`LandscapeGrid.astro`) and the `ProjectRow` list view. The map has one card per category in stack order with a horizontal title row, one framed box per subcategory, and one tile per project.
+
+- Lines: from 1440px up the map is a 12-column grid where two neighbouring cards may share a line. `mapLines()` in `src/lib/layout.ts` walks the stack order (never reordering it) and picks lines of one card, or two split 4/8…8/4, to make the map shortest. It runs for two tiers: a 1440px window (`--span-lg`) and 112rem, where the page reaches its max width (`--span-xl`). `layout.test.ts` pins the pairings each tier gives today. Cards on a line share its height, and a card under 34rem folds its category link to the arrow (container query).
+- Boxes: `bandColumns()` picks each box's starting width in tiles for the shortest band, never under 3 tiles, and lets boxes wrap onto more lines. It runs per tier: `--cols-xl` (112rem), `--cols-lg` (1440px) and `--cols-md` (1024px). Boxes share a line's spare width by column count, at most two extra columns each.
+- Measurements: the px and tile-width constants in `layout.ts` were measured in Chrome. When band or box padding, gaps or the tile size change, re-measure them and update `layout.test.ts`.
+
+### Tiles & plates
+
+Tiles have one fixed size and hold only a 66px plate with no caption: the logo, or for projects without one the full name (see Logos); both content areas are about 55px square. The dot in a tile's corner is the health score: bigger means healthier, a red ring means stale or archived. Non-open-source projects get a dashed frame.
+
+### Interaction
+
+Tiles are plain links to `/p/<slug>/`. On hover or keyboard focus, a hover card (a manual popover filled from the page's embedded JSON) shows the tile's summary, health dimensions and links; touch screens get no card, and a tap opens the page. Filtering dims non-matching tiles instead of removing them, so the map keeps its shape. The client searches with MiniSearch, and the state lives in the URL query string.
 
 ## Search package (`packages/search/`, npm `astrolandscape-search`)
 
