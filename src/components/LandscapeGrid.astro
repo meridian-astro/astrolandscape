@@ -1,12 +1,13 @@
 ---
 /**
  * The landscape map: one band per category (stack order), one framed box per subcategory,
- * one tile per project. Tiles are plain links to the project page; on devices with a mouse,
+ * one tile per project. From 1440px up, neighbouring bands may share a line of a 12-column grid
+ * (mapLines() in src/lib/layout.ts picks the lines and splits); below that, one band per line. Tiles are plain links to the project page; on devices with a mouse,
  * Explorer.astro shows a summary card on hover or focus. The dot in a tile's corner is the health score (bigger =
  * healthier), the way a star atlas maps magnitude to dot size.
  */
 import ProjectLogo from './ProjectLogo.astro';
-import { bandColumns } from '../lib/layout';
+import { bandColumns, mapLines } from '../lib/layout';
 import type { CategoryView, Lang, ProjectView } from '../lib/data';
 import { prefix, t } from '../i18n';
 
@@ -19,21 +20,35 @@ const { lang, categories, projects } = Astro.props;
 const s = t(lang);
 
 const dot = (h: number) => (2.2 + (h / 100) * 3.6).toFixed(2);
+// Bands that have projects, with their non-empty subcategories, in stack order.
+const bands = categories
+  .map((c) => ({
+    c,
+    subs: c.subcategories
+      .map((sc) => ({ ...sc, items: projects.filter((p) => p.category === c.id && p.subcategory === sc.id) }))
+      .filter((g) => g.items.length),
+  }));
+const counts = bands.map((b) => b.subs.map((g) => g.items.length));
+// Map widths in px, measured in Chrome with a 15px scrollbar: 1361 at a 1440px window, and
+// 1713 at 112rem (1792px), where the page reaches its max width (1728 once the window is wider).
+const lg = mapLines(counts, 1361);
+const xl = mapLines(counts, 1713);
+
 const tileLabel = (p: ProjectView) =>
   `${p.name}: ${p.health === null ? s.notScored : `${s.health} ${p.health}`}${p.source !== 'open' ? `, ${s.sourceLabel[p.source]}` : ''}`;
 ---
 <div class="map">
-  {categories.map((c, ci) => {
-    const subs = c.subcategories
-      .map((sc) => ({ ...sc, items: projects.filter((p) => p.category === c.id && p.subcategory === sc.id) }))
-      .filter((g) => g.items.length);
+  {bands.map(({ c, subs }, ci) => {
     const n = subs.reduce((k, g) => k + g.items.length, 0);
-    const counts = subs.map((g) => g.items.length);
-    const { cols } = bandColumns(counts);
-    // Below 1440px the boxes area is narrower (about 11.5 tiles at 1024px): a second layout.
-    const { cols: colsMd } = bandColumns(counts, 11.5);
+    // Below 1440px the band is alone on its line, about 11.5 tiles wide at 1024px.
+    const { cols: colsMd } = bandColumns(counts[ci], 11.5);
     return (
-      <section class="band" aria-labelledby={`band-${c.id}`} data-category={c.id}>
+      <section
+        class="band"
+        style={`--span-lg:${lg[ci].span};--span-xl:${xl[ci].span}`}
+        aria-labelledby={`band-${c.id}`}
+        data-category={c.id}
+      >
         <header class="band-head">
           <h2 class="band-name" id={`band-${c.id}`}>
             <span class="idx num">{String(ci + 1).padStart(2, '0')}</span>
@@ -41,12 +56,12 @@ const tileLabel = (p: ProjectView) =>
             <span class="n num">{n}</span>
           </h2>
           <a class="band-link" href={`${prefix(lang)}/c/${c.id}/`} aria-label={c.name[lang]}>
-            {s.viewCategory} <span aria-hidden="true">→</span>
+            <span class="lbl">{s.viewCategory}</span> <span aria-hidden="true">→</span>
           </a>
         </header>
         <div class="boxes">
           {subs.map((g, i) => (
-            <section class="box" style={`--cols-lg:${cols[i]};--cols-md:${colsMd[i]}`} aria-label={g.name[lang]}>
+            <section class="box" style={`--cols-xl:${xl[ci].cols[i]};--cols-lg:${lg[ci].cols[i]};--cols-md:${colsMd[i]}`} aria-label={g.name[lang]}>
               <h3 title={g.name[lang]}><span class="t">{g.name[lang]}</span><span class="num">{g.items.length}</span></h3>
               <ul class="tiles">
                 {g.items.map((p) => (
@@ -76,11 +91,30 @@ const tileLabel = (p: ProjectView) =>
 </div>
 
 <style>
+  /*
+   * Wide screens: a 12-column grid; each band spans --span-lg (or --span-xl from 112rem) columns,
+   * so two neighbours share a line where mapLines() paired them. Bands on a line are as tall as
+   * the taller one; the boxes inside keep their own height.
+   */
   .map {
     display: grid;
     gap: 1rem;
   }
+  @media (min-width: 90rem) {
+    .map {
+      grid-template-columns: repeat(12, minmax(0, 1fr));
+    }
+    .band {
+      grid-column: span var(--span-lg);
+    }
+  }
+  @media (min-width: 112rem) {
+    .band {
+      grid-column: span var(--span-xl);
+    }
+  }
   .band {
+    container-type: inline-size;
     background: var(--surface);
     border: 1px solid var(--border);
     border-radius: var(--r-lg);
@@ -96,7 +130,9 @@ const tileLabel = (p: ProjectView) =>
   }
   .band-name {
     display: flex;
+    flex-wrap: wrap;
     align-items: baseline;
+    min-width: 0;
     gap: 0.6rem;
     font-size: var(--step-1);
     font-weight: 600;
@@ -133,6 +169,12 @@ const tileLabel = (p: ProjectView) =>
   }
   .band-link:hover span {
     transform: translateX(2px);
+  }
+  /* In a narrow band the link folds to its arrow; aria-label still names the category. */
+  @container (max-width: 34rem) {
+    .band-link .lbl {
+      display: none;
+    }
   }
   /* Boxes stretch to fill a line's height, so short boxes don't leave a blank strip. */
   .boxes {
@@ -186,6 +228,12 @@ const tileLabel = (p: ProjectView) =>
   @media (max-width: 89.99rem) {
     .box {
       --cols: var(--cols-md);
+    }
+  }
+  /* After the .box rule above, which it overrides: same specificity, so order decides. */
+  @media (min-width: 112rem) {
+    .box {
+      --cols: var(--cols-xl);
     }
   }
   .tiles {
