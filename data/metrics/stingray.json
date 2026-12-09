@@ -1,15 +1,15 @@
 {
   "slug": "stingray",
   "repo": "stingraysoftware/stingray",
-  "fetchedAt": "2026-12-08T14:29:22.267Z",
+  "fetchedAt": "2026-12-09T16:47:18.046Z",
   "stars": 230,
   "forks": 201,
   "archived": false,
-  "pushedAt": "2026-12-07T19:47:40Z",
+  "pushedAt": "2026-12-09T16:01:04Z",
   "createdAt": "2015-09-30T18:04:33Z",
   "ownerType": "Organization",
-  "commits90": 279,
-  "commits365": 425,
+  "commits90": 286,
+  "commits365": 433,
   "lastReleaseAt": "2026-03-13T13:43:11Z",
   "issuesSampled": 23,
   "issueResponseDays": 3.6,
@@ -17,5 +17,5 @@
   "prMergeRate": null,
   "prMedianMergeDays": null,
   "contributors": 73,
-  "topContributorShare": 0.632
+  "topContributorShare": 0.631
 }

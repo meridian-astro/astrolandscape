@@ -1,15 +1,15 @@
 {
   "slug": "ginga",
   "repo": "ejeschke/ginga",
-  "fetchedAt": "2026-12-08T14:29:22.267Z",
+  "fetchedAt": "2026-12-09T16:47:18.046Z",
   "stars": 131,
   "forks": 79,
   "archived": false,
-  "pushedAt": "2026-12-08T03:45:37Z",
+  "pushedAt": "2026-12-09T00:00:03Z",
   "createdAt": "2012-06-23T04:03:05Z",
   "ownerType": "User",
-  "commits90": 93,
-  "commits365": 241,
+  "commits90": 108,
+  "commits365": 256,
   "lastReleaseAt": "2026-12-02T00:58:23Z",
   "issuesSampled": 9,
   "issueResponseDays": 0.18,
@@ -17,5 +17,5 @@
   "prMergeRate": null,
   "prMedianMergeDays": null,
   "contributors": 34,
-  "topContributorShare": 0.736
+  "topContributorShare": 0.738
 }

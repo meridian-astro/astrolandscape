@@ -1,15 +1,15 @@
 {
   "slug": "regions",
   "repo": "astropy/regions",
-  "fetchedAt": "2026-12-08T14:29:22.267Z",
+  "fetchedAt": "2026-12-09T16:47:18.046Z",
   "stars": 66,
   "forks": 66,
   "archived": false,
-  "pushedAt": "2026-12-08T04:59:06Z",
+  "pushedAt": "2026-12-08T17:11:49Z",
   "createdAt": "2015-05-15T18:43:24Z",
   "ownerType": "Organization",
-  "commits90": 131,
-  "commits365": 454,
+  "commits90": 140,
+  "commits365": 464,
   "lastReleaseAt": "2026-10-17T00:50:48Z",
   "issuesSampled": 17,
   "issueResponseDays": 13.37,
@@ -17,5 +17,5 @@
   "prMergeRate": null,
   "prMedianMergeDays": null,
   "contributors": 29,
-  "topContributorShare": 0.549
+  "topContributorShare": 0.551
 }

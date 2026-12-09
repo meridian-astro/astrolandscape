@@ -1,7 +1,7 @@
 {
   "slug": "cds-fitstable-rust",
   "repo": "cds-astro/cds-fitstable-rust",
-  "fetchedAt": "2026-12-08T14:29:22.267Z",
+  "fetchedAt": "2026-12-09T16:47:18.046Z",
   "stars": 1,
   "forks": 0,
   "archived": false,
@@ -9,7 +9,7 @@
   "createdAt": "2025-09-15T13:27:35Z",
   "ownerType": "Organization",
   "commits90": 2,
-  "commits365": 38,
+  "commits365": 36,
   "lastReleaseAt": "2026-04-10T15:29:50Z",
   "issuesSampled": 0,
   "issueResponseDays": null,

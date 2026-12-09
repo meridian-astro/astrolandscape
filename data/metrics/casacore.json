@@ -1,15 +1,15 @@
 {
   "slug": "casacore",
   "repo": "casacore/casacore",
-  "fetchedAt": "2026-12-08T14:29:22.267Z",
+  "fetchedAt": "2026-12-09T16:47:18.046Z",
   "stars": 133,
   "forks": 97,
   "archived": false,
-  "pushedAt": "2026-12-08T13:29:51Z",
+  "pushedAt": "2026-12-08T20:51:20Z",
   "createdAt": "2015-03-31T06:27:52Z",
   "ownerType": "Organization",
-  "commits90": 48,
-  "commits365": 137,
+  "commits90": 50,
+  "commits365": 139,
   "lastReleaseAt": "2026-09-29T06:55:44Z",
   "issuesSampled": 24,
   "issueResponseDays": 2.27,
@@ -17,5 +17,5 @@
   "prMergeRate": null,
   "prMedianMergeDays": null,
   "contributors": 76,
-  "topContributorShare": 0.429
+  "topContributorShare": 0.428
 }

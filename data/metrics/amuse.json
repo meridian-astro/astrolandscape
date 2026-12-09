@@ -1,7 +1,7 @@
 {
   "slug": "amuse",
   "repo": "amusecode/amuse",
-  "fetchedAt": "2026-12-08T14:29:22.267Z",
+  "fetchedAt": "2026-12-09T16:47:18.046Z",
   "stars": 190,
   "forks": 120,
   "archived": false,
@@ -9,7 +9,7 @@
   "createdAt": "2014-04-07T12:35:07Z",
   "ownerType": "Organization",
   "commits90": 25,
-  "commits365": 385,
+  "commits365": 381,
   "lastReleaseAt": "2026-03-19T14:55:22Z",
   "issuesSampled": 7,
   "issueResponseDays": 23.01,

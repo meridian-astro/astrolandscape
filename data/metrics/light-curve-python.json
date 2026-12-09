@@ -1,7 +1,7 @@
 {
   "slug": "light-curve-python",
   "repo": "light-curve/light-curve-python",
-  "fetchedAt": "2026-12-08T14:29:22.267Z",
+  "fetchedAt": "2026-12-09T16:47:18.046Z",
   "stars": 50,
   "forks": 10,
   "archived": false,
@@ -9,7 +9,7 @@
   "createdAt": "2021-12-16T21:35:29Z",
   "ownerType": "Organization",
   "commits90": 77,
-  "commits365": 502,
+  "commits365": 500,
   "lastReleaseAt": "2026-11-06T19:54:24Z",
   "issuesSampled": 2,
   "issueResponseDays": 15.54,

@@ -1,21 +1,21 @@
 {
   "slug": "synthesizer",
   "repo": "synthesizer-project/synthesizer",
-  "fetchedAt": "2026-12-08T14:29:22.267Z",
+  "fetchedAt": "2026-12-09T16:47:18.046Z",
   "stars": 55,
   "forks": 26,
   "archived": false,
-  "pushedAt": "2026-12-08T13:02:09Z",
+  "pushedAt": "2026-12-09T16:00:19Z",
   "createdAt": "2022-04-21T01:32:28Z",
   "ownerType": "Organization",
-  "commits90": 675,
-  "commits365": 1836,
-  "lastReleaseAt": "2026-11-12T12:25:35Z",
+  "commits90": 722,
+  "commits365": 1892,
+  "lastReleaseAt": "2026-12-09T14:10:57Z",
   "issuesSampled": 10,
   "issueResponseDays": 0.34,
   "prsSampled": 0,
   "prMergeRate": null,
   "prMedianMergeDays": null,
   "contributors": 27,
-  "topContributorShare": 0.664
+  "topContributorShare": 0.663
 }
