@@ -1,15 +1,15 @@
 {
   "slug": "pyvo",
   "repo": "astropy/pyvo",
-  "fetchedAt": "2026-12-09T16:47:18.046Z",
+  "fetchedAt": "2026-12-10T18:14:50.392Z",
   "stars": 89,
   "forks": 65,
   "archived": false,
-  "pushedAt": "2026-12-08T22:18:54Z",
+  "pushedAt": "2026-12-10T10:56:21Z",
   "createdAt": "2013-06-22T13:24:39Z",
   "ownerType": "Organization",
-  "commits90": 20,
-  "commits365": 177,
+  "commits90": 25,
+  "commits365": 182,
   "lastReleaseAt": "2026-11-05T04:01:38Z",
   "issuesSampled": 20,
   "issueResponseDays": 0.34,
@@ -17,5 +17,5 @@
   "prMergeRate": null,
   "prMedianMergeDays": null,
   "contributors": 45,
-  "topContributorShare": 0.288
+  "topContributorShare": 0.287
 }

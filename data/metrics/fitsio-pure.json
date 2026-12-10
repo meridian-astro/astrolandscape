@@ -1,15 +1,15 @@
 {
   "slug": "fitsio-pure",
   "repo": "orbitalcommons/fitsio-pure",
-  "fetchedAt": "2026-12-09T16:47:18.046Z",
+  "fetchedAt": "2026-12-10T18:14:50.392Z",
   "stars": 6,
   "forks": 3,
   "archived": false,
-  "pushedAt": "2026-12-06T02:43:12Z",
+  "pushedAt": "2026-12-10T06:13:28Z",
   "createdAt": "2026-02-15T15:02:09Z",
   "ownerType": "Organization",
-  "commits90": 98,
-  "commits365": 158,
+  "commits90": 101,
+  "commits365": 161,
   "lastReleaseAt": "2026-12-06T02:43:13Z",
   "issuesSampled": 30,
   "issueResponseDays": 0.03,
@@ -17,5 +17,5 @@
   "prMergeRate": null,
   "prMedianMergeDays": null,
   "contributors": 3,
-  "topContributorShare": 0.987
+  "topContributorShare": 0.988
 }

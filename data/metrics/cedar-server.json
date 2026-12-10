@@ -1,7 +1,7 @@
 {
   "slug": "cedar-server",
   "repo": "smroid/cedar-server",
-  "fetchedAt": "2026-12-09T16:47:18.046Z",
+  "fetchedAt": "2026-12-10T18:14:50.392Z",
   "stars": 25,
   "forks": 7,
   "archived": false,
@@ -9,7 +9,7 @@
   "createdAt": "2023-07-26T04:37:11Z",
   "ownerType": "User",
   "commits90": 62,
-  "commits365": 355,
+  "commits365": 354,
   "lastReleaseAt": null,
   "issuesSampled": 5,
   "issueResponseDays": 0.64,

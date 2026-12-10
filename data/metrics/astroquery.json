@@ -1,7 +1,7 @@
 {
   "slug": "astroquery",
   "repo": "astropy/astroquery",
-  "fetchedAt": "2026-12-09T16:47:18.046Z",
+  "fetchedAt": "2026-12-10T18:14:50.392Z",
   "stars": 804,
   "forks": 470,
   "archived": false,
@@ -9,7 +9,7 @@
   "createdAt": "2012-06-25T20:52:07Z",
   "ownerType": "Organization",
   "commits90": 211,
-  "commits365": 777,
+  "commits365": 754,
   "lastReleaseAt": "2026-11-30T18:31:32Z",
   "issuesSampled": 17,
   "issueResponseDays": 0.92,

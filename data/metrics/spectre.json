@@ -1,15 +1,15 @@
 {
   "slug": "spectre",
   "repo": "sxs-collaboration/spectre",
-  "fetchedAt": "2026-12-09T16:47:18.046Z",
+  "fetchedAt": "2026-12-10T18:14:50.392Z",
   "stars": 205,
   "forks": 225,
   "archived": false,
-  "pushedAt": "2026-12-09T15:18:12Z",
+  "pushedAt": "2026-12-10T15:19:01Z",
   "createdAt": "2017-04-07T17:28:20Z",
   "ownerType": "Organization",
-  "commits90": 420,
-  "commits365": 1595,
+  "commits90": 431,
+  "commits365": 1605,
   "lastReleaseAt": "2026-11-17T23:24:41Z",
   "issuesSampled": 16,
   "issueResponseDays": 60,
@@ -17,5 +17,5 @@
   "prMergeRate": null,
   "prMedianMergeDays": null,
   "contributors": 75,
-  "topContributorShare": 0.282
+  "topContributorShare": 0.283
 }

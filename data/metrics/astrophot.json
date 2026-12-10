@@ -1,7 +1,7 @@
 {
   "slug": "astrophot",
   "repo": "autostronomy/astrophot",
-  "fetchedAt": "2026-12-09T16:47:18.046Z",
+  "fetchedAt": "2026-12-10T18:14:50.392Z",
   "stars": 106,
   "forks": 14,
   "archived": false,
@@ -9,7 +9,7 @@
   "createdAt": "2022-03-23T13:51:16Z",
   "ownerType": "Organization",
   "commits90": 16,
-  "commits365": 58,
+  "commits365": 57,
   "lastReleaseAt": "2026-11-23T15:41:04Z",
   "issuesSampled": 12,
   "issueResponseDays": 0.4,

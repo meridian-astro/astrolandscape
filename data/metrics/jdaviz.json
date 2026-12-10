@@ -1,15 +1,15 @@
 {
   "slug": "jdaviz",
   "repo": "spacetelescope/jdaviz",
-  "fetchedAt": "2026-12-09T16:47:18.046Z",
+  "fetchedAt": "2026-12-10T18:14:50.392Z",
   "stars": 180,
   "forks": 96,
   "archived": false,
-  "pushedAt": "2026-12-08T14:17:57Z",
+  "pushedAt": "2026-12-09T20:20:42Z",
   "createdAt": "2019-05-07T17:54:06Z",
   "ownerType": "Organization",
-  "commits90": 138,
-  "commits365": 441,
+  "commits90": 142,
+  "commits365": 444,
   "lastReleaseAt": "2026-11-18T21:48:20Z",
   "issuesSampled": 14,
   "issueResponseDays": 32.79,
@@ -17,5 +17,5 @@
   "prMergeRate": null,
   "prMedianMergeDays": null,
   "contributors": 45,
-  "topContributorShare": 0.223
+  "topContributorShare": 0.222
 }
