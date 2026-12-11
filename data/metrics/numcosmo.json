@@ -1,15 +1,15 @@
 {
   "slug": "numcosmo",
   "repo": "numcosmo/numcosmo",
-  "fetchedAt": "2026-12-10T18:14:50.392Z",
+  "fetchedAt": "2026-12-11T19:37:07.386Z",
   "stars": 49,
   "forks": 20,
   "archived": false,
-  "pushedAt": "2026-12-10T12:31:59Z",
+  "pushedAt": "2026-12-11T16:11:34Z",
   "createdAt": "2014-07-30T18:05:19Z",
   "ownerType": "Organization",
-  "commits90": 1140,
-  "commits365": 1505,
+  "commits90": 1150,
+  "commits365": 1519,
   "lastReleaseAt": "2026-11-20T00:32:24Z",
   "issuesSampled": 24,
   "issueResponseDays": 2.63,
@@ -17,5 +17,5 @@
   "prMergeRate": null,
   "prMedianMergeDays": null,
   "contributors": 14,
-  "topContributorShare": 0.886
+  "topContributorShare": 0.887
 }

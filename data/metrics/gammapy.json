@@ -1,21 +1,21 @@
 {
   "slug": "gammapy",
   "repo": "gammapy/gammapy",
-  "fetchedAt": "2026-12-10T18:14:50.392Z",
+  "fetchedAt": "2026-12-11T19:37:07.386Z",
   "stars": 297,
-  "forks": 277,
+  "forks": 278,
   "archived": false,
-  "pushedAt": "2026-12-09T11:38:55Z",
+  "pushedAt": "2026-12-11T18:56:53Z",
   "createdAt": "2013-05-15T07:50:40Z",
   "ownerType": "Organization",
-  "commits90": 749,
-  "commits365": 2480,
+  "commits90": 755,
+  "commits365": 2465,
   "lastReleaseAt": "2026-11-27T22:26:55Z",
   "issuesSampled": 12,
-  "issueResponseDays": 14.68,
+  "issueResponseDays": 7.86,
   "prsSampled": 0,
   "prMergeRate": null,
   "prMedianMergeDays": null,
   "contributors": 101,
-  "topContributorShare": 0.233
+  "topContributorShare": 0.232
 }

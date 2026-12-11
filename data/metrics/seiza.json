@@ -1,15 +1,15 @@
 {
   "slug": "seiza",
   "repo": "theatrus/seiza",
-  "fetchedAt": "2026-12-10T18:14:50.392Z",
+  "fetchedAt": "2026-12-11T19:37:07.386Z",
   "stars": 28,
   "forks": 4,
   "archived": false,
-  "pushedAt": "2026-12-10T15:49:56Z",
+  "pushedAt": "2026-12-11T19:28:07Z",
   "createdAt": "2026-07-12T20:18:37Z",
   "ownerType": "User",
-  "commits90": 346,
-  "commits365": 550,
+  "commits90": 350,
+  "commits365": 554,
   "lastReleaseAt": "2026-12-09T09:21:27Z",
   "issuesSampled": 19,
   "issueResponseDays": 1.15,
@@ -17,5 +17,5 @@
   "prMergeRate": null,
   "prMedianMergeDays": null,
   "contributors": 5,
-  "topContributorShare": 0.824
+  "topContributorShare": 0.825
 }

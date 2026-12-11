@@ -1,21 +1,21 @@
 {
   "slug": "multimodaluniverse",
   "repo": "multimodaluniverse/multimodaluniverse",
-  "fetchedAt": "2026-12-10T18:14:50.392Z",
+  "fetchedAt": "2026-12-11T19:37:07.386Z",
   "stars": 517,
   "forks": 71,
   "archived": false,
-  "pushedAt": "2026-12-01T14:27:00Z",
+  "pushedAt": "2026-12-11T15:50:16Z",
   "createdAt": "2023-10-23T20:46:39Z",
   "ownerType": "Organization",
-  "commits90": 0,
-  "commits365": 3,
+  "commits90": 2,
+  "commits365": 5,
   "lastReleaseAt": "2026-06-17T15:20:55Z",
   "issuesSampled": 14,
-  "issueResponseDays": 59.03,
+  "issueResponseDays": 68.03,
   "prsSampled": 0,
   "prMergeRate": null,
   "prMedianMergeDays": null,
   "contributors": 26,
-  "topContributorShare": 0.218
+  "topContributorShare": 0.217
 }

@@ -1,15 +1,15 @@
 {
   "slug": "quokka",
   "repo": "quokka-astro/quokka",
-  "fetchedAt": "2026-12-10T18:14:50.392Z",
+  "fetchedAt": "2026-12-11T19:37:07.386Z",
   "stars": 95,
   "forks": 27,
   "archived": false,
-  "pushedAt": "2026-12-10T15:05:24Z",
+  "pushedAt": "2026-12-11T18:31:35Z",
   "createdAt": "2020-02-07T03:26:54Z",
   "ownerType": "Organization",
-  "commits90": 107,
-  "commits365": 521,
+  "commits90": 109,
+  "commits365": 523,
   "lastReleaseAt": "2026-07-24T15:19:36Z",
   "issuesSampled": 10,
   "issueResponseDays": 0.03,
@@ -17,5 +17,5 @@
   "prMergeRate": null,
   "prMedianMergeDays": null,
   "contributors": 17,
-  "topContributorShare": 0.401
+  "topContributorShare": 0.4
 }
