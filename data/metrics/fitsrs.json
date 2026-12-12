@@ -1,21 +1,21 @@
 {
   "slug": "fitsrs",
   "repo": "cds-astro/fitsrs",
-  "fetchedAt": "2026-12-11T19:37:07.386Z",
+  "fetchedAt": "2026-12-12T18:16:37.996Z",
   "stars": 36,
   "forks": 13,
   "archived": false,
-  "pushedAt": "2026-11-09T13:52:07Z",
+  "pushedAt": "2026-12-12T07:37:33Z",
   "createdAt": "2021-01-20T16:21:41Z",
   "ownerType": "Organization",
-  "commits90": 4,
-  "commits365": 29,
+  "commits90": 6,
+  "commits365": 31,
   "lastReleaseAt": "2025-08-27T16:07:04Z",
   "issuesSampled": 18,
   "issueResponseDays": 4.09,
   "prsSampled": 0,
   "prMergeRate": null,
   "prMedianMergeDays": null,
-  "contributors": 6,
-  "topContributorShare": 0.609
+  "contributors": 7,
+  "topContributorShare": 0.608
 }

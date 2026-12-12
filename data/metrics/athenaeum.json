@@ -1,7 +1,7 @@
 {
   "slug": "athenaeum",
   "repo": "eg013ra1n/athenaeum",
-  "fetchedAt": "2026-12-11T19:37:07.386Z",
+  "fetchedAt": "2026-12-12T18:16:37.996Z",
   "stars": 13,
   "forks": 3,
   "archived": false,
@@ -9,7 +9,7 @@
   "createdAt": "2025-10-27T18:09:24Z",
   "ownerType": "User",
   "commits90": 1852,
-  "commits365": 3781,
+  "commits365": 3778,
   "lastReleaseAt": "2026-12-01T07:55:18Z",
   "issuesSampled": 2,
   "issueResponseDays": 17.33,
