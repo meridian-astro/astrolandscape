@@ -1,15 +1,15 @@
 {
   "slug": "solunatus",
   "repo": "funkite/solunatus",
-  "fetchedAt": "2026-12-12T18:16:37.996Z",
+  "fetchedAt": "2026-12-13T17:46:04.260Z",
   "stars": 3,
   "forks": 0,
   "archived": false,
-  "pushedAt": "2026-12-10T15:38:36Z",
+  "pushedAt": "2026-12-12T20:25:00Z",
   "createdAt": "2025-10-08T01:08:31Z",
   "ownerType": "User",
-  "commits90": 22,
-  "commits365": 97,
+  "commits90": 31,
+  "commits365": 106,
   "lastReleaseAt": "2026-11-10T18:24:41Z",
   "issuesSampled": 1,
   "issueResponseDays": 0.68,
@@ -17,5 +17,5 @@
   "prMergeRate": null,
   "prMedianMergeDays": null,
   "contributors": 3,
-  "topContributorShare": 0.832
+  "topContributorShare": 0.837
 }

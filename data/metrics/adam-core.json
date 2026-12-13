@@ -1,15 +1,15 @@
 {
   "slug": "adam-core",
   "repo": "b612-asteroid-institute/adam_core",
-  "fetchedAt": "2026-12-12T18:16:37.996Z",
+  "fetchedAt": "2026-12-13T17:46:04.260Z",
   "stars": 25,
   "forks": 5,
   "archived": false,
-  "pushedAt": "2026-12-11T15:56:18Z",
+  "pushedAt": "2026-12-13T16:01:14Z",
   "createdAt": "2022-12-23T19:03:02Z",
   "ownerType": "Organization",
-  "commits90": 83,
-  "commits365": 531,
+  "commits90": 85,
+  "commits365": 533,
   "lastReleaseAt": "2026-11-10T21:39:41Z",
   "issuesSampled": 4,
   "issueResponseDays": 60,
@@ -17,5 +17,5 @@
   "prMergeRate": null,
   "prMedianMergeDays": null,
   "contributors": 6,
-  "topContributorShare": 0.479
+  "topContributorShare": 0.48
 }

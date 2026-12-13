@@ -1,15 +1,15 @@
 {
   "slug": "astroframe-rs",
   "repo": "macourteau/astroframe-rs",
-  "fetchedAt": "2026-12-12T18:16:37.996Z",
+  "fetchedAt": "2026-12-13T17:46:04.260Z",
   "stars": 0,
   "forks": 0,
   "archived": false,
-  "pushedAt": "2026-12-08T00:07:58Z",
+  "pushedAt": "2026-12-13T11:06:48Z",
   "createdAt": "2026-08-22T16:41:21Z",
   "ownerType": "User",
-  "commits90": 37,
-  "commits365": 76,
+  "commits90": 38,
+  "commits365": 77,
   "lastReleaseAt": "2026-11-10T11:43:42Z",
   "issuesSampled": 0,
   "issueResponseDays": null,
@@ -17,5 +17,5 @@
   "prMergeRate": null,
   "prMedianMergeDays": null,
   "contributors": 2,
-  "topContributorShare": 0.776
+  "topContributorShare": 0.779
 }

@@ -1,7 +1,7 @@
 {
   "slug": "cds-healpix-rust",
   "repo": "cds-astro/cds-healpix-rust",
-  "fetchedAt": "2026-12-12T18:16:37.996Z",
+  "fetchedAt": "2026-12-13T17:46:04.260Z",
   "stars": 34,
   "forks": 15,
   "archived": false,
@@ -9,7 +9,7 @@
   "createdAt": "2019-01-17T14:00:08Z",
   "ownerType": "Organization",
   "commits90": 36,
-  "commits365": 57,
+  "commits365": 56,
   "lastReleaseAt": "2026-11-17T13:12:23Z",
   "issuesSampled": 21,
   "issueResponseDays": 6.88,

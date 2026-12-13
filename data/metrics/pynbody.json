@@ -1,7 +1,7 @@
 {
   "slug": "pynbody",
   "repo": "pynbody/pynbody",
-  "fetchedAt": "2026-12-12T18:16:37.996Z",
+  "fetchedAt": "2026-12-13T17:46:04.260Z",
   "stars": 193,
   "forks": 95,
   "archived": false,
@@ -9,7 +9,7 @@
   "createdAt": "2013-05-14T15:46:59Z",
   "ownerType": "Organization",
   "commits90": 158,
-  "commits365": 356,
+  "commits365": 354,
   "lastReleaseAt": "2026-10-08T20:07:55Z",
   "issuesSampled": 27,
   "issueResponseDays": 1.05,
