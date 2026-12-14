@@ -1,21 +1,21 @@
 {
   "slug": "sourcextractorplusplus",
   "repo": "astrorama/sourcextractorplusplus",
-  "fetchedAt": "2026-12-13T17:46:04.260Z",
+  "fetchedAt": "2026-12-14T19:19:26.677Z",
   "stars": 88,
   "forks": 10,
   "archived": false,
-  "pushedAt": "2026-12-04T15:49:36Z",
+  "pushedAt": "2026-12-14T15:09:34Z",
   "createdAt": "2017-09-14T13:29:59Z",
   "ownerType": "Organization",
-  "commits90": 104,
-  "commits365": 143,
-  "lastReleaseAt": "2026-12-03T17:36:20Z",
+  "commits90": 113,
+  "commits365": 152,
+  "lastReleaseAt": "2026-07-07T10:35:47Z",
   "issuesSampled": 21,
   "issueResponseDays": 0.79,
   "prsSampled": 0,
   "prMergeRate": null,
   "prMedianMergeDays": null,
   "contributors": 9,
-  "topContributorShare": 0.429
+  "topContributorShare": 0.432
 }

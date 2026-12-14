@@ -1,15 +1,15 @@
 {
   "slug": "ccl",
   "repo": "lsstdesc/ccl",
-  "fetchedAt": "2026-12-13T17:46:04.260Z",
+  "fetchedAt": "2026-12-14T19:19:26.677Z",
   "stars": 162,
-  "forks": 88,
+  "forks": 89,
   "archived": false,
-  "pushedAt": "2026-12-13T12:45:12Z",
+  "pushedAt": "2026-12-14T18:01:04Z",
   "createdAt": "2016-04-29T14:08:38Z",
   "ownerType": "Organization",
-  "commits90": 55,
-  "commits365": 177,
+  "commits90": 68,
+  "commits365": 190,
   "lastReleaseAt": "2026-07-28T09:08:12Z",
   "issuesSampled": 24,
   "issueResponseDays": 31.68,
@@ -17,5 +17,5 @@
   "prMergeRate": null,
   "prMedianMergeDays": null,
   "contributors": 67,
-  "topContributorShare": 0.169
+  "topContributorShare": 0.168
 }

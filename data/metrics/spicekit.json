@@ -1,15 +1,15 @@
 {
   "slug": "spicekit",
   "repo": "b612-asteroid-institute/spicekit",
-  "fetchedAt": "2026-12-13T17:46:04.260Z",
+  "fetchedAt": "2026-12-14T19:19:26.677Z",
   "stars": 5,
   "forks": 0,
   "archived": false,
-  "pushedAt": "2026-10-22T16:03:23Z",
+  "pushedAt": "2026-12-14T19:15:34Z",
   "createdAt": "2026-04-20T15:47:07Z",
   "ownerType": "Organization",
-  "commits90": 4,
-  "commits365": 33,
+  "commits90": 6,
+  "commits365": 35,
   "lastReleaseAt": "2026-04-22T00:57:59Z",
   "issuesSampled": 0,
   "issueResponseDays": null,
@@ -17,5 +17,5 @@
   "prMergeRate": null,
   "prMedianMergeDays": null,
   "contributors": 3,
-  "topContributorShare": 0.606
+  "topContributorShare": 0.6
 }

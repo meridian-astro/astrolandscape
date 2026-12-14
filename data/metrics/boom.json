@@ -1,21 +1,21 @@
 {
   "slug": "boom",
   "repo": "boom-astro/boom",
-  "fetchedAt": "2026-12-13T17:46:04.260Z",
+  "fetchedAt": "2026-12-14T19:19:26.677Z",
   "stars": 21,
   "forks": 22,
   "archived": false,
-  "pushedAt": "2026-12-13T04:12:54Z",
+  "pushedAt": "2026-12-14T18:52:52Z",
   "createdAt": "2024-06-15T23:38:00Z",
   "ownerType": "Organization",
-  "commits90": 379,
-  "commits365": 655,
-  "lastReleaseAt": "2026-12-11T19:22:18Z",
+  "commits90": 377,
+  "commits365": 662,
+  "lastReleaseAt": "2026-12-13T22:15:09Z",
   "issuesSampled": 5,
   "issueResponseDays": 60,
   "prsSampled": 0,
   "prMergeRate": null,
   "prMedianMergeDays": null,
   "contributors": 16,
-  "topContributorShare": 0.354
+  "topContributorShare": 0.359
 }

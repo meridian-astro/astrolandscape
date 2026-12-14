@@ -1,15 +1,15 @@
 {
   "slug": "spiceypy",
   "repo": "andrewannex/spiceypy",
-  "fetchedAt": "2026-12-13T17:46:04.260Z",
-  "stars": 498,
-  "forks": 96,
+  "fetchedAt": "2026-12-14T19:19:26.677Z",
+  "stars": 499,
+  "forks": 97,
   "archived": false,
-  "pushedAt": "2026-12-13T07:22:01Z",
+  "pushedAt": "2026-12-13T20:45:14Z",
   "createdAt": "2014-01-13T19:29:09Z",
   "ownerType": "User",
-  "commits90": 32,
-  "commits365": 88,
+  "commits90": 33,
+  "commits365": 89,
   "lastReleaseAt": "2026-11-11T17:21:17Z",
   "issuesSampled": 24,
   "issueResponseDays": 0.11,
@@ -17,5 +17,5 @@
   "prMergeRate": null,
   "prMedianMergeDays": null,
   "contributors": 32,
-  "topContributorShare": 0.906
+  "topContributorShare": 0.905
 }

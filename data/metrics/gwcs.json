@@ -1,15 +1,15 @@
 {
   "slug": "gwcs",
   "repo": "spacetelescope/gwcs",
-  "fetchedAt": "2026-12-13T17:46:04.260Z",
+  "fetchedAt": "2026-12-14T19:19:26.677Z",
   "stars": 59,
   "forks": 56,
   "archived": false,
-  "pushedAt": "2026-12-09T21:36:47Z",
+  "pushedAt": "2026-12-14T19:11:09Z",
   "createdAt": "2015-01-13T20:16:16Z",
   "ownerType": "Organization",
   "commits90": 28,
-  "commits365": 251,
+  "commits365": 252,
   "lastReleaseAt": "2026-12-09T21:37:48Z",
   "issuesSampled": 15,
   "issueResponseDays": 20.11,
@@ -17,5 +17,5 @@
   "prMergeRate": null,
   "prMedianMergeDays": null,
   "contributors": 32,
-  "topContributorShare": 0.462
+  "topContributorShare": 0.461
 }
