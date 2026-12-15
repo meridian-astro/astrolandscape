@@ -1,7 +1,7 @@
 {
   "slug": "astronn",
   "repo": "henrysky/astronn",
-  "fetchedAt": "2026-12-14T19:19:26.677Z",
+  "fetchedAt": "2026-12-15T23:09:34.485Z",
   "stars": 211,
   "forks": 51,
   "archived": false,
@@ -9,7 +9,7 @@
   "createdAt": "2017-10-14T01:40:28Z",
   "ownerType": "User",
   "commits90": 0,
-  "commits365": 12,
+  "commits365": 11,
   "lastReleaseAt": "2023-04-26T18:34:26Z",
   "issuesSampled": 15,
   "issueResponseDays": 0.48,

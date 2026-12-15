@@ -1,15 +1,15 @@
 {
   "slug": "photutils",
   "repo": "astropy/photutils",
-  "fetchedAt": "2026-12-14T19:19:26.677Z",
+  "fetchedAt": "2026-12-15T23:09:34.485Z",
   "stars": 316,
   "forks": 157,
   "archived": false,
-  "pushedAt": "2026-12-14T18:12:16Z",
+  "pushedAt": "2026-12-15T18:54:40Z",
   "createdAt": "2011-10-25T02:39:28Z",
   "ownerType": "Organization",
-  "commits90": 1208,
-  "commits365": 2806,
+  "commits90": 1233,
+  "commits365": 2868,
   "lastReleaseAt": "2026-10-16T23:52:32Z",
   "issuesSampled": 23,
   "issueResponseDays": 2.02,
@@ -17,5 +17,5 @@
   "prMergeRate": null,
   "prMedianMergeDays": null,
   "contributors": 64,
-  "topContributorShare": 0.857
+  "topContributorShare": 0.858
 }

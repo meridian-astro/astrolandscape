@@ -1,15 +1,15 @@
 {
   "slug": "q3c",
   "repo": "segasai/q3c",
-  "fetchedAt": "2026-12-14T19:19:26.677Z",
+  "fetchedAt": "2026-12-15T23:09:34.485Z",
   "stars": 91,
   "forks": 27,
   "archived": false,
-  "pushedAt": "2026-12-01T17:52:23Z",
+  "pushedAt": "2026-12-15T14:13:12Z",
   "createdAt": "2015-03-28T15:01:30Z",
   "ownerType": "User",
-  "commits90": 20,
-  "commits365": 50,
+  "commits90": 28,
+  "commits365": 58,
   "lastReleaseAt": "2026-11-04T17:59:39Z",
   "issuesSampled": 29,
   "issueResponseDays": 0.23,
@@ -17,5 +17,5 @@
   "prMergeRate": null,
   "prMedianMergeDays": null,
   "contributors": 4,
-  "topContributorShare": 0.974
+  "topContributorShare": 0.975
 }

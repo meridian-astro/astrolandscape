@@ -1,21 +1,21 @@
 {
   "slug": "healpy",
   "repo": "healpy/healpy",
-  "fetchedAt": "2026-12-14T19:19:26.677Z",
-  "stars": 328,
+  "fetchedAt": "2026-12-15T23:09:34.485Z",
+  "stars": 329,
   "forks": 205,
   "archived": false,
-  "pushedAt": "2026-12-14T18:49:52Z",
+  "pushedAt": "2026-12-15T22:53:19Z",
   "createdAt": "2011-07-06T11:08:31Z",
   "ownerType": "Organization",
-  "commits90": 32,
-  "commits365": 109,
+  "commits90": 39,
+  "commits365": 116,
   "lastReleaseAt": "2026-10-03T21:23:34Z",
   "issuesSampled": 17,
   "issueResponseDays": 1.37,
   "prsSampled": 0,
   "prMergeRate": null,
   "prMedianMergeDays": null,
-  "contributors": 75,
-  "topContributorShare": 0.533
+  "contributors": 76,
+  "topContributorShare": 0.534
 }

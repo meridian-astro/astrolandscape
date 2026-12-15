@@ -1,7 +1,7 @@
 {
   "slug": "castro",
   "repo": "amrex-astro/castro",
-  "fetchedAt": "2026-12-14T19:19:26.677Z",
+  "fetchedAt": "2026-12-15T23:09:34.485Z",
   "stars": 350,
   "forks": 107,
   "archived": false,
@@ -9,7 +9,7 @@
   "createdAt": "2015-01-21T20:10:37Z",
   "ownerType": "Organization",
   "commits90": 14,
-  "commits365": 156,
+  "commits365": 155,
   "lastReleaseAt": "2026-12-01T17:10:30Z",
   "issuesSampled": 3,
   "issueResponseDays": 0.01,
