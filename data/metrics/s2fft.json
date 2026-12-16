@@ -1,15 +1,15 @@
 {
   "slug": "s2fft",
   "repo": "astro-informatics/s2fft",
-  "fetchedAt": "2026-12-15T23:09:34.485Z",
+  "fetchedAt": "2026-12-16T14:25:47.962Z",
   "stars": 236,
   "forks": 20,
   "archived": false,
-  "pushedAt": "2026-12-15T23:12:06Z",
+  "pushedAt": "2026-12-16T14:14:23Z",
   "createdAt": "2022-03-01T12:29:18Z",
   "ownerType": "Organization",
-  "commits90": 38,
-  "commits365": 79,
+  "commits90": 41,
+  "commits365": 82,
   "lastReleaseAt": "2026-10-09T19:42:44Z",
   "issuesSampled": 11,
   "issueResponseDays": 60,
@@ -17,5 +17,5 @@
   "prMergeRate": null,
   "prMedianMergeDays": null,
   "contributors": 19,
-  "topContributorShare": 0.459
+  "topContributorShare": 0.458
 }

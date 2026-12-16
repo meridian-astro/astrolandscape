@@ -1,7 +1,7 @@
 {
   "slug": "reboundx",
   "repo": "dtamayo/reboundx",
-  "fetchedAt": "2026-12-15T23:09:34.485Z",
+  "fetchedAt": "2026-12-16T14:25:47.962Z",
   "stars": 128,
   "forks": 78,
   "archived": false,
@@ -9,7 +9,7 @@
   "createdAt": "2015-05-18T02:50:08Z",
   "ownerType": "User",
   "commits90": 0,
-  "commits365": 89,
+  "commits365": 85,
   "lastReleaseAt": "2026-08-20T19:01:09Z",
   "issuesSampled": 25,
   "issueResponseDays": 0.44,

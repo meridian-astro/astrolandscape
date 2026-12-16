@@ -1,7 +1,7 @@
 {
   "slug": "splash",
   "repo": "danieljprice/splash",
-  "fetchedAt": "2026-12-15T23:09:34.485Z",
+  "fetchedAt": "2026-12-16T14:25:47.962Z",
   "stars": 77,
   "forks": 51,
   "archived": false,
@@ -9,7 +9,7 @@
   "createdAt": "2017-01-17T02:00:11Z",
   "ownerType": "User",
   "commits90": 33,
-  "commits365": 191,
+  "commits365": 190,
   "lastReleaseAt": "2026-09-30T12:10:23Z",
   "issuesSampled": 24,
   "issueResponseDays": 34.03,

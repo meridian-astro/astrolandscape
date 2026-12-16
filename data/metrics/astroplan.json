@@ -1,15 +1,15 @@
 {
   "slug": "astroplan",
   "repo": "astropy/astroplan",
-  "fetchedAt": "2026-12-15T23:09:34.485Z",
+  "fetchedAt": "2026-12-16T14:25:47.962Z",
   "stars": 226,
-  "forks": 135,
+  "forks": 136,
   "archived": false,
-  "pushedAt": "2026-12-15T21:35:30Z",
+  "pushedAt": "2026-12-16T05:16:01Z",
   "createdAt": "2015-04-27T22:00:00Z",
   "ownerType": "Organization",
-  "commits90": 214,
-  "commits365": 235,
+  "commits90": 218,
+  "commits365": 239,
   "lastReleaseAt": "2024-04-05T01:03:49Z",
   "issuesSampled": 21,
   "issueResponseDays": 60,
@@ -17,5 +17,5 @@
   "prMergeRate": null,
   "prMedianMergeDays": null,
   "contributors": 51,
-  "topContributorShare": 0.348
+  "topContributorShare": 0.347
 }
