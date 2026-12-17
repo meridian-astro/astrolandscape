@@ -1,7 +1,7 @@
 {
   "slug": "threeml",
   "repo": "threeml/threeml",
-  "fetchedAt": "2026-12-16T14:25:47.962Z",
+  "fetchedAt": "2026-12-17T09:53:14.850Z",
   "stars": 86,
   "forks": 69,
   "archived": false,
@@ -9,7 +9,7 @@
   "createdAt": "2014-11-21T17:20:22Z",
   "ownerType": "Organization",
   "commits90": 6,
-  "commits365": 353,
+  "commits365": 347,
   "lastReleaseAt": "2016-04-19T17:01:41Z",
   "issuesSampled": 30,
   "issueResponseDays": 51.14,

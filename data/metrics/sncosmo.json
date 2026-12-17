@@ -1,21 +1,21 @@
 {
   "slug": "sncosmo",
   "repo": "sncosmo/sncosmo",
-  "fetchedAt": "2026-12-16T14:25:47.962Z",
+  "fetchedAt": "2026-12-17T09:53:14.850Z",
   "stars": 91,
   "forks": 83,
   "archived": false,
-  "pushedAt": "2026-12-16T02:25:21Z",
+  "pushedAt": "2026-12-16T22:21:06Z",
   "createdAt": "2012-11-29T22:22:17Z",
   "ownerType": "Organization",
-  "commits90": 8,
-  "commits365": 15,
+  "commits90": 11,
+  "commits365": 18,
   "lastReleaseAt": "2026-12-16T02:25:22Z",
   "issuesSampled": 15,
   "issueResponseDays": 11.84,
   "prsSampled": 0,
   "prMergeRate": null,
   "prMedianMergeDays": null,
-  "contributors": 37,
-  "topContributorShare": 0.628
+  "contributors": 39,
+  "topContributorShare": 0.626
 }

@@ -1,7 +1,7 @@
 {
   "slug": "rustafits",
   "repo": "eg013ra1n/rustafits",
-  "fetchedAt": "2026-12-16T14:25:47.962Z",
+  "fetchedAt": "2026-12-17T09:53:14.850Z",
   "stars": 4,
   "forks": 4,
   "archived": false,
@@ -9,7 +9,7 @@
   "createdAt": "2025-11-05T08:13:19Z",
   "ownerType": "User",
   "commits90": 97,
-  "commits365": 244,
+  "commits365": 236,
   "lastReleaseAt": "2026-11-24T17:07:37Z",
   "issuesSampled": 0,
   "issueResponseDays": null,

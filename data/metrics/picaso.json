@@ -1,7 +1,7 @@
 {
   "slug": "picaso",
   "repo": "natashabatalha/picaso",
-  "fetchedAt": "2026-12-16T14:25:47.962Z",
+  "fetchedAt": "2026-12-17T09:53:14.850Z",
   "stars": 93,
   "forks": 70,
   "archived": false,
@@ -9,7 +9,7 @@
   "createdAt": "2017-12-07T16:34:06Z",
   "ownerType": "User",
   "commits90": 5,
-  "commits365": 334,
+  "commits365": 329,
   "lastReleaseAt": "2026-09-18T20:00:58Z",
   "issuesSampled": 10,
   "issueResponseDays": 42.01,
