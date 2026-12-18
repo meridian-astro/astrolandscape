@@ -1,7 +1,7 @@
 {
   "slug": "healpy",
   "repo": "healpy/healpy",
-  "fetchedAt": "2026-12-17T09:53:14.850Z",
+  "fetchedAt": "2026-12-18T09:38:42.787Z",
   "stars": 329,
   "forks": 205,
   "archived": false,
@@ -9,7 +9,7 @@
   "createdAt": "2011-07-06T11:08:31Z",
   "ownerType": "Organization",
   "commits90": 47,
-  "commits365": 123,
+  "commits365": 122,
   "lastReleaseAt": "2026-10-03T21:23:34Z",
   "issuesSampled": 17,
   "issueResponseDays": 1.37,

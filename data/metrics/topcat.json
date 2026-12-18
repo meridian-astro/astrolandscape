@@ -1,15 +1,15 @@
 {
   "slug": "topcat",
   "repo": "starlink/starjava",
-  "fetchedAt": "2026-12-17T09:53:14.850Z",
+  "fetchedAt": "2026-12-18T09:38:42.787Z",
   "stars": 122,
   "forks": 29,
   "archived": false,
-  "pushedAt": "2026-12-16T14:08:27Z",
+  "pushedAt": "2026-12-18T04:39:11Z",
   "createdAt": "2013-04-25T18:51:07Z",
   "ownerType": "Organization",
-  "commits90": 42,
-  "commits365": 226,
+  "commits90": 52,
+  "commits365": 237,
   "lastReleaseAt": "2026-08-21T12:30:32Z",
   "issuesSampled": 26,
   "issueResponseDays": 0.19,
@@ -17,5 +17,5 @@
   "prMergeRate": null,
   "prMedianMergeDays": null,
   "contributors": 11,
-  "topContributorShare": 0.809
+  "topContributorShare": 0.808
 }

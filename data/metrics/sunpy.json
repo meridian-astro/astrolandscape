@@ -1,15 +1,15 @@
 {
   "slug": "sunpy",
   "repo": "sunpy/sunpy",
-  "fetchedAt": "2026-12-17T09:53:14.850Z",
+  "fetchedAt": "2026-12-18T09:38:42.787Z",
   "stars": 1055,
-  "forks": 735,
+  "forks": 737,
   "archived": false,
-  "pushedAt": "2026-12-16T17:46:51Z",
+  "pushedAt": "2026-12-17T16:38:59Z",
   "createdAt": "2011-08-06T15:34:08Z",
   "ownerType": "Organization",
-  "commits90": 60,
-  "commits365": 551,
+  "commits90": 67,
+  "commits365": 553,
   "lastReleaseAt": "2026-10-09T08:05:01Z",
   "issuesSampled": 18,
   "issueResponseDays": 5.88,
@@ -17,5 +17,5 @@
   "prMergeRate": null,
   "prMedianMergeDays": null,
   "contributors": 201,
-  "topContributorShare": 0.254
+  "topContributorShare": 0.255
 }

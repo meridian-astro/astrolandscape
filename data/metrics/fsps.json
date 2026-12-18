@@ -1,7 +1,7 @@
 {
   "slug": "fsps",
   "repo": "cconroy20/fsps",
-  "fetchedAt": "2026-12-17T09:53:14.850Z",
+  "fetchedAt": "2026-12-18T09:38:42.787Z",
   "stars": 109,
   "forks": 57,
   "archived": false,
@@ -11,7 +11,7 @@
   "commits90": 6,
   "commits365": 28,
   "lastReleaseAt": "2026-08-03T14:25:14Z",
-  "issuesSampled": 26,
+  "issuesSampled": 25,
   "issueResponseDays": 60,
   "prsSampled": 0,
   "prMergeRate": null,
