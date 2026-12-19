@@ -1,7 +1,7 @@
 {
   "slug": "graphnet",
   "repo": "graphnet-team/graphnet",
-  "fetchedAt": "2026-12-18T09:38:42.787Z",
+  "fetchedAt": "2026-12-19T09:15:22.964Z",
   "stars": 122,
   "forks": 115,
   "archived": false,
@@ -9,7 +9,7 @@
   "createdAt": "2021-04-12T07:55:34Z",
   "ownerType": "Organization",
   "commits90": 30,
-  "commits365": 175,
+  "commits365": 174,
   "lastReleaseAt": "2025-12-19T08:37:55Z",
   "issuesSampled": 3,
   "issueResponseDays": 60,

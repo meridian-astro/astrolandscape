@@ -1,15 +1,15 @@
 {
   "slug": "cds-mapproj-rust",
   "repo": "cds-astro/cds-mapproj-rust",
-  "fetchedAt": "2026-12-18T09:38:42.787Z",
+  "fetchedAt": "2026-12-19T09:15:22.964Z",
   "stars": 10,
   "forks": 5,
   "archived": false,
-  "pushedAt": "2026-12-11T14:54:46Z",
+  "pushedAt": "2026-12-18T10:31:27Z",
   "createdAt": "2022-11-18T08:57:47Z",
   "ownerType": "Organization",
-  "commits90": 23,
-  "commits365": 25,
+  "commits90": 25,
+  "commits365": 27,
   "lastReleaseAt": null,
   "issuesSampled": 1,
   "issueResponseDays": 643.42,
@@ -17,5 +17,5 @@
   "prMergeRate": null,
   "prMedianMergeDays": null,
   "contributors": 3,
-  "topContributorShare": 0.698
+  "topContributorShare": 0.689
 }

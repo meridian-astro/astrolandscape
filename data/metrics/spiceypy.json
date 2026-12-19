@@ -1,7 +1,7 @@
 {
   "slug": "spiceypy",
   "repo": "andrewannex/spiceypy",
-  "fetchedAt": "2026-12-18T09:38:42.787Z",
+  "fetchedAt": "2026-12-19T09:15:22.964Z",
   "stars": 499,
   "forks": 97,
   "archived": false,
@@ -9,7 +9,7 @@
   "createdAt": "2014-01-13T19:29:09Z",
   "ownerType": "User",
   "commits90": 33,
-  "commits365": 89,
+  "commits365": 88,
   "lastReleaseAt": "2026-11-11T17:21:17Z",
   "issuesSampled": 24,
   "issueResponseDays": 0.11,

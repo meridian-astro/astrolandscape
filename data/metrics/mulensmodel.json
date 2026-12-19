@@ -1,7 +1,7 @@
 {
   "slug": "mulensmodel",
   "repo": "rpoleski/mulensmodel",
-  "fetchedAt": "2026-12-18T09:38:42.787Z",
+  "fetchedAt": "2026-12-19T09:15:22.964Z",
   "stars": 70,
   "forks": 21,
   "archived": false,
@@ -9,7 +9,7 @@
   "createdAt": "2016-08-27T02:19:23Z",
   "ownerType": "User",
   "commits90": 63,
-  "commits365": 337,
+  "commits365": 330,
   "lastReleaseAt": "2026-09-25T13:57:01Z",
   "issuesSampled": 11,
   "issueResponseDays": 1.99,

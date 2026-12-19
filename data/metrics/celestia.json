@@ -1,14 +1,14 @@
 {
   "slug": "celestia",
   "repo": "celestiaproject/celestia",
-  "fetchedAt": "2026-12-18T09:38:42.787Z",
-  "stars": 2433,
+  "fetchedAt": "2026-12-19T09:15:22.964Z",
+  "stars": 2434,
   "forks": 372,
   "archived": false,
   "pushedAt": "2026-12-18T04:19:06Z",
   "createdAt": "2016-10-26T19:37:31Z",
   "ownerType": "Organization",
-  "commits90": 89,
+  "commits90": 88,
   "commits365": 299,
   "lastReleaseAt": "2023-11-04T19:55:20Z",
   "issuesSampled": 29,
@@ -16,6 +16,6 @@
   "prsSampled": 0,
   "prMergeRate": null,
   "prMedianMergeDays": null,
-  "contributors": 61,
+  "contributors": 60,
   "topContributorShare": 0.458
 }
