@@ -1,15 +1,15 @@
 {
   "slug": "fits-header",
   "repo": "nightwatch-astro/fits-header",
-  "fetchedAt": "2026-12-19T09:15:22.964Z",
+  "fetchedAt": "2026-12-20T09:25:02.681Z",
   "stars": 1,
   "forks": 0,
   "archived": false,
-  "pushedAt": "2026-12-18T20:07:00Z",
+  "pushedAt": "2026-12-20T08:02:41Z",
   "createdAt": "2026-07-11T09:33:59Z",
   "ownerType": "Organization",
-  "commits90": 11,
-  "commits365": 75,
+  "commits90": 14,
+  "commits365": 78,
   "lastReleaseAt": "2026-10-19T08:11:34Z",
   "issuesSampled": 2,
   "issueResponseDays": 30.26,
@@ -17,5 +17,5 @@
   "prMergeRate": null,
   "prMedianMergeDays": null,
   "contributors": 4,
-  "topContributorShare": 0.714
+  "topContributorShare": 0.729
 }

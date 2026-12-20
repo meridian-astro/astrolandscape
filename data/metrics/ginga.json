@@ -1,7 +1,7 @@
 {
   "slug": "ginga",
   "repo": "ejeschke/ginga",
-  "fetchedAt": "2026-12-19T09:15:22.964Z",
+  "fetchedAt": "2026-12-20T09:25:02.681Z",
   "stars": 131,
   "forks": 79,
   "archived": false,
@@ -9,7 +9,7 @@
   "createdAt": "2012-06-23T04:03:05Z",
   "ownerType": "User",
   "commits90": 142,
-  "commits365": 285,
+  "commits365": 284,
   "lastReleaseAt": "2026-12-09T19:27:34Z",
   "issuesSampled": 9,
   "issueResponseDays": 0.18,

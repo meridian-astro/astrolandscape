@@ -1,15 +1,15 @@
 {
   "slug": "tls",
   "repo": "hippke/tls",
-  "fetchedAt": "2026-12-19T09:15:22.964Z",
+  "fetchedAt": "2026-12-20T09:25:02.681Z",
   "stars": 68,
   "forks": 30,
   "archived": false,
-  "pushedAt": "2026-11-13T06:33:50Z",
+  "pushedAt": "2026-12-19T10:42:44Z",
   "createdAt": "2018-09-11T18:09:09Z",
   "ownerType": "User",
-  "commits90": 130,
-  "commits365": 131,
+  "commits90": 131,
+  "commits365": 132,
   "lastReleaseAt": "2026-11-12T21:39:05Z",
   "issuesSampled": 26,
   "issueResponseDays": 0.84,
@@ -17,5 +17,5 @@
   "prMergeRate": null,
   "prMedianMergeDays": null,
   "contributors": 8,
-  "topContributorShare": 0.978
+  "topContributorShare": 0.979
 }

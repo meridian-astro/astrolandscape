@@ -1,7 +1,7 @@
 {
   "slug": "spacerocks",
   "repo": "kjnapier/spacerocks",
-  "fetchedAt": "2026-12-19T09:15:22.964Z",
+  "fetchedAt": "2026-12-20T09:25:02.681Z",
   "stars": 24,
   "forks": 2,
   "archived": false,
@@ -9,7 +9,7 @@
   "createdAt": "2019-12-31T21:23:42Z",
   "ownerType": "User",
   "commits90": 26,
-  "commits365": 30,
+  "commits365": 29,
   "lastReleaseAt": null,
   "issuesSampled": 2,
   "issueResponseDays": 30,
