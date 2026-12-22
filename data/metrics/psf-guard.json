@@ -1,15 +1,15 @@
 {
   "slug": "psf-guard",
   "repo": "theatrus/psf-guard",
-  "fetchedAt": "2026-12-21T10:37:50.366Z",
+  "fetchedAt": "2026-12-22T10:16:17.869Z",
   "stars": 53,
   "forks": 3,
   "archived": false,
-  "pushedAt": "2026-12-21T08:20:29Z",
+  "pushedAt": "2026-12-22T02:32:10Z",
   "createdAt": "2025-08-27T03:34:33Z",
   "ownerType": "User",
-  "commits90": 816,
-  "commits365": 1202,
+  "commits90": 826,
+  "commits365": 1212,
   "lastReleaseAt": "2026-12-19T09:13:19Z",
   "issuesSampled": 26,
   "issueResponseDays": 1.28,
@@ -17,5 +17,5 @@
   "prMergeRate": null,
   "prMedianMergeDays": null,
   "contributors": 3,
-  "topContributorShare": 0.889
+  "topContributorShare": 0.89
 }
