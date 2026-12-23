@@ -1,7 +1,7 @@
 {
   "slug": "cartes-du-ciel-skychart",
   "repo": "pchev/skychart",
-  "fetchedAt": "2026-12-22T10:16:17.869Z",
+  "fetchedAt": "2026-12-23T10:03:12.449Z",
   "stars": 94,
   "forks": 20,
   "archived": false,
@@ -9,7 +9,7 @@
   "createdAt": "2018-03-02T10:14:18Z",
   "ownerType": "User",
   "commits90": 20,
-  "commits365": 56,
+  "commits365": 55,
   "lastReleaseAt": "2024-06-22T09:45:00Z",
   "issuesSampled": 0,
   "issueResponseDays": null,

@@ -1,15 +1,15 @@
 {
   "slug": "saoimage-ds9",
   "repo": "saoimageds9/saoimageds9",
-  "fetchedAt": "2026-12-22T10:16:17.869Z",
-  "stars": 146,
+  "fetchedAt": "2026-12-23T10:03:12.449Z",
+  "stars": 148,
   "forks": 27,
   "archived": false,
-  "pushedAt": "2026-12-22T00:10:36Z",
+  "pushedAt": "2026-12-22T21:20:42Z",
   "createdAt": "2019-01-05T19:22:56Z",
   "ownerType": "Organization",
-  "commits90": 636,
-  "commits365": 1170,
+  "commits90": 640,
+  "commits365": 1174,
   "lastReleaseAt": "2026-11-05T13:50:05Z",
   "issuesSampled": 30,
   "issueResponseDays": 12.38,
@@ -17,5 +17,5 @@
   "prMergeRate": null,
   "prMedianMergeDays": null,
   "contributors": 7,
-  "topContributorShare": 0.818
+  "topContributorShare": 0.987
 }
