@@ -1,7 +1,7 @@
 {
   "slug": "sbpy",
   "repo": "nasa-planetary-science/sbpy",
-  "fetchedAt": "2026-12-23T10:03:12.449Z",
+  "fetchedAt": "2026-12-24T10:25:29.992Z",
   "stars": 80,
   "forks": 37,
   "archived": false,
@@ -9,7 +9,7 @@
   "createdAt": "2017-05-04T22:02:47Z",
   "ownerType": "Organization",
   "commits90": 0,
-  "commits365": 15,
+  "commits365": 14,
   "lastReleaseAt": "2025-12-02T21:47:29Z",
   "issuesSampled": 12,
   "issueResponseDays": 0,

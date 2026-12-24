@@ -1,7 +1,7 @@
 {
   "slug": "exodata",
   "repo": "oiwn/exodata",
-  "fetchedAt": "2026-12-23T10:03:12.449Z",
+  "fetchedAt": "2026-12-24T10:25:29.992Z",
   "stars": 19,
   "forks": 0,
   "archived": false,
@@ -9,7 +9,7 @@
   "createdAt": "2024-06-19T09:01:12Z",
   "ownerType": "User",
   "commits90": 42,
-  "commits365": 281,
+  "commits365": 279,
   "lastReleaseAt": "2026-12-20T19:11:58Z",
   "issuesSampled": 1,
   "issueResponseDays": 0.02,
