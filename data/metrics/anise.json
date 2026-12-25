@@ -1,21 +1,21 @@
 {
   "slug": "anise",
   "repo": "nyx-space/anise",
-  "fetchedAt": "2026-12-24T10:25:29.992Z",
-  "stars": 302,
+  "fetchedAt": "2026-12-25T10:35:36.378Z",
+  "stars": 303,
   "forks": 64,
   "archived": false,
-  "pushedAt": "2026-12-24T04:49:10Z",
+  "pushedAt": "2026-12-24T20:34:46Z",
   "createdAt": "2021-12-01T05:02:12Z",
   "ownerType": "Organization",
-  "commits90": 256,
-  "commits365": 759,
+  "commits90": 260,
+  "commits365": 764,
   "lastReleaseAt": "2026-12-17T06:01:06Z",
   "issuesSampled": 18,
   "issueResponseDays": 5.34,
   "prsSampled": 0,
   "prMergeRate": null,
   "prMedianMergeDays": null,
-  "contributors": 30,
-  "topContributorShare": 0.782
+  "contributors": 31,
+  "topContributorShare": 0.781
 }

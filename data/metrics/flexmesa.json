@@ -1,21 +1,21 @@
 {
   "slug": "flexmesa",
   "repo": "joshspeagle/flexmesa",
-  "fetchedAt": "2026-12-24T10:25:29.992Z",
+  "fetchedAt": "2026-12-25T10:35:36.378Z",
   "stars": 3,
   "forks": 0,
   "archived": false,
-  "pushedAt": "2026-12-24T10:22:36Z",
+  "pushedAt": "2026-12-25T10:14:53Z",
   "createdAt": "2026-11-05T00:19:49Z",
   "ownerType": "User",
-  "commits90": 3440,
-  "commits365": 3440,
-  "lastReleaseAt": "2026-12-19T19:09:28Z",
+  "commits90": 3459,
+  "commits365": 3459,
+  "lastReleaseAt": "2026-12-25T05:05:49Z",
   "issuesSampled": 0,
   "issueResponseDays": null,
   "prsSampled": 0,
   "prMergeRate": null,
   "prMedianMergeDays": null,
   "contributors": 3,
-  "topContributorShare": 0.904
+  "topContributorShare": 0.905
 }

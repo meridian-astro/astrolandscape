@@ -1,15 +1,15 @@
 {
   "slug": "sidereal",
   "repo": "sidereal-io/sidereal",
-  "fetchedAt": "2026-12-24T10:25:29.992Z",
+  "fetchedAt": "2026-12-25T10:35:36.378Z",
   "stars": 19,
   "forks": 3,
   "archived": false,
-  "pushedAt": "2026-12-24T06:13:56Z",
+  "pushedAt": "2026-12-25T02:46:44Z",
   "createdAt": "2025-06-22T03:33:37Z",
   "ownerType": "Organization",
-  "commits90": 591,
-  "commits365": 996,
+  "commits90": 568,
+  "commits365": 998,
   "lastReleaseAt": "2026-12-15T21:08:58Z",
   "issuesSampled": 14,
   "issueResponseDays": 1.46,
@@ -17,5 +17,5 @@
   "prMergeRate": null,
   "prMedianMergeDays": null,
   "contributors": 6,
-  "topContributorShare": 0.612
+  "topContributorShare": 0.613
 }
