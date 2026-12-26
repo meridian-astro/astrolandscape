@@ -1,21 +1,21 @@
 {
   "slug": "unisolver",
   "repo": "uma-technology/unisolver",
-  "fetchedAt": "2026-12-25T10:35:36.378Z",
+  "fetchedAt": "2026-12-26T10:01:59.786Z",
   "stars": 4,
   "forks": 2,
   "archived": false,
-  "pushedAt": "2026-12-20T12:08:51Z",
+  "pushedAt": "2026-12-25T17:15:53Z",
   "createdAt": "2026-09-27T07:13:59Z",
   "ownerType": "Organization",
-  "commits90": 206,
-  "commits365": 206,
-  "lastReleaseAt": "2026-12-20T12:12:41Z",
+  "commits90": 214,
+  "commits365": 214,
+  "lastReleaseAt": "2026-12-25T17:56:29Z",
   "issuesSampled": 0,
   "issueResponseDays": null,
   "prsSampled": 0,
   "prMergeRate": null,
   "prMedianMergeDays": null,
-  "contributors": 0,
-  "topContributorShare": null
+  "contributors": 1,
+  "topContributorShare": 1
 }

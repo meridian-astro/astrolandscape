@@ -1,15 +1,15 @@
 {
   "slug": "phantom",
   "repo": "danieljprice/phantom",
-  "fetchedAt": "2026-12-25T10:35:36.378Z",
+  "fetchedAt": "2026-12-26T10:01:59.786Z",
   "stars": 172,
   "forks": 356,
   "archived": false,
-  "pushedAt": "2026-12-23T22:24:46Z",
+  "pushedAt": "2026-12-26T02:06:44Z",
   "createdAt": "2020-05-31T23:30:43Z",
   "ownerType": "User",
-  "commits90": 633,
-  "commits365": 1445,
+  "commits90": 653,
+  "commits365": 1465,
   "lastReleaseAt": "2026-05-13T01:57:58Z",
   "issuesSampled": 21,
   "issueResponseDays": 58.97,
@@ -17,5 +17,5 @@
   "prMergeRate": null,
   "prMedianMergeDays": null,
   "contributors": 72,
-  "topContributorShare": 0.424
+  "topContributorShare": 0.423
 }
