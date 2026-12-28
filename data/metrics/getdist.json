@@ -1,21 +1,21 @@
 {
   "slug": "getdist",
   "repo": "cmbant/getdist",
-  "fetchedAt": "2026-12-27T10:19:10.232Z",
+  "fetchedAt": "2026-12-28T11:33:23.853Z",
   "stars": 199,
   "forks": 65,
   "archived": false,
-  "pushedAt": "2026-12-27T09:49:48Z",
+  "pushedAt": "2026-12-27T18:28:39Z",
   "createdAt": "2015-05-20T15:26:59Z",
   "ownerType": "User",
-  "commits90": 2,
-  "commits365": 17,
+  "commits90": 7,
+  "commits365": 22,
   "lastReleaseAt": "2026-05-08T11:41:14Z",
   "issuesSampled": 28,
   "issueResponseDays": 0.16,
   "prsSampled": 0,
   "prMergeRate": null,
   "prMedianMergeDays": null,
-  "contributors": 15,
-  "topContributorShare": 0.94
+  "contributors": 16,
+  "topContributorShare": 0.936
 }

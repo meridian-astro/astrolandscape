@@ -1,21 +1,21 @@
 {
   "slug": "ccdproc",
   "repo": "astropy/ccdproc",
-  "fetchedAt": "2026-12-27T10:19:10.232Z",
+  "fetchedAt": "2026-12-28T11:33:23.853Z",
   "stars": 96,
   "forks": 103,
   "archived": false,
-  "pushedAt": "2026-12-27T01:32:57Z",
+  "pushedAt": "2026-12-27T17:21:02Z",
   "createdAt": "2013-10-07T13:05:51Z",
   "ownerType": "Organization",
-  "commits90": 33,
-  "commits365": 388,
+  "commits90": 31,
+  "commits365": 392,
   "lastReleaseAt": "2025-07-05T15:40:45Z",
   "issuesSampled": 0,
   "issueResponseDays": null,
   "prsSampled": 0,
   "prMergeRate": null,
   "prMedianMergeDays": null,
-  "contributors": 58,
-  "topContributorShare": 0.547
+  "contributors": 59,
+  "topContributorShare": 0.546
 }
