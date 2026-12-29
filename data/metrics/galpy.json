@@ -1,15 +1,15 @@
 {
   "slug": "galpy",
   "repo": "jobovy/galpy",
-  "fetchedAt": "2026-12-28T11:33:23.853Z",
+  "fetchedAt": "2026-12-29T11:00:03.748Z",
   "stars": 287,
   "forks": 123,
   "archived": false,
-  "pushedAt": "2026-12-28T09:20:54Z",
+  "pushedAt": "2026-12-29T09:20:59Z",
   "createdAt": "2011-09-13T03:20:30Z",
   "ownerType": "User",
-  "commits90": 256,
-  "commits365": 512,
+  "commits90": 264,
+  "commits365": 519,
   "lastReleaseAt": "2026-12-01T21:45:24Z",
   "issuesSampled": 20,
   "issueResponseDays": 0.82,
@@ -17,5 +17,5 @@
   "prMergeRate": null,
   "prMedianMergeDays": null,
   "contributors": 40,
-  "topContributorShare": 0.88
+  "topContributorShare": 0.879
 }

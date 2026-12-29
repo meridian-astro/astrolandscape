@@ -1,21 +1,21 @@
 {
   "slug": "wotan",
   "repo": "hippke/wotan",
-  "fetchedAt": "2026-12-28T11:33:23.853Z",
+  "fetchedAt": "2026-12-29T11:00:03.748Z",
   "stars": 182,
   "forks": 27,
   "archived": false,
-  "pushedAt": "2026-12-28T09:10:18Z",
+  "pushedAt": "2026-12-29T08:43:58Z",
   "createdAt": "2019-02-23T17:24:58Z",
   "ownerType": "User",
-  "commits90": 65,
-  "commits365": 65,
-  "lastReleaseAt": "2026-12-28T09:10:24Z",
+  "commits90": 68,
+  "commits365": 68,
+  "lastReleaseAt": "2026-12-29T08:44:14Z",
   "issuesSampled": 0,
   "issueResponseDays": null,
   "prsSampled": 0,
   "prMergeRate": null,
   "prMedianMergeDays": null,
   "contributors": 5,
-  "topContributorShare": 0.909
+  "topContributorShare": 0.906
 }

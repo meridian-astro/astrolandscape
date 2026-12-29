@@ -1,21 +1,21 @@
 {
   "slug": "hendrics",
   "repo": "stingraysoftware/hendrics",
-  "fetchedAt": "2026-12-28T11:33:23.853Z",
+  "fetchedAt": "2026-12-29T11:00:03.748Z",
   "stars": 26,
   "forks": 19,
   "archived": false,
-  "pushedAt": "2026-12-28T05:46:24Z",
+  "pushedAt": "2026-12-29T10:36:54Z",
   "createdAt": "2017-06-19T07:00:03Z",
   "ownerType": "Organization",
-  "commits90": 91,
-  "commits365": 254,
-  "lastReleaseAt": "2026-12-25T22:32:33Z",
+  "commits90": 231,
+  "commits365": 394,
+  "lastReleaseAt": "2026-12-29T10:36:54Z",
   "issuesSampled": 22,
   "issueResponseDays": 1.03,
   "prsSampled": 0,
   "prMergeRate": null,
   "prMedianMergeDays": null,
   "contributors": 10,
-  "topContributorShare": 0.99
+  "topContributorShare": 0.991
 }
