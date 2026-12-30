@@ -1,15 +1,15 @@
 {
   "slug": "camb",
   "repo": "cmbant/camb",
-  "fetchedAt": "2026-12-29T11:00:03.748Z",
+  "fetchedAt": "2026-12-30T10:47:02.443Z",
   "stars": 268,
   "forks": 201,
   "archived": false,
-  "pushedAt": "2026-12-29T10:30:04Z",
+  "pushedAt": "2026-12-30T10:26:56Z",
   "createdAt": "2015-06-17T16:02:54Z",
   "ownerType": "User",
-  "commits90": 101,
-  "commits365": 221,
+  "commits90": 105,
+  "commits365": 225,
   "lastReleaseAt": "2026-11-27T18:40:08Z",
   "issuesSampled": 27,
   "issueResponseDays": 0.07,
@@ -17,5 +17,5 @@
   "prMergeRate": null,
   "prMedianMergeDays": null,
   "contributors": 25,
-  "topContributorShare": 0.887
+  "topContributorShare": 0.886
 }

@@ -1,7 +1,7 @@
 {
   "slug": "indi",
   "repo": "indilib/indi",
-  "fetchedAt": "2026-12-29T11:00:03.748Z",
+  "fetchedAt": "2026-12-30T10:47:02.443Z",
   "stars": 465,
   "forks": 467,
   "archived": false,
@@ -9,7 +9,7 @@
   "createdAt": "2016-05-15T19:56:13Z",
   "ownerType": "Organization",
   "commits90": 356,
-  "commits365": 603,
+  "commits365": 602,
   "lastReleaseAt": "2026-12-09T09:18:50Z",
   "issuesSampled": 30,
   "issueResponseDays": 7.19,

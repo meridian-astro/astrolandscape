@@ -1,21 +1,21 @@
 {
   "slug": "solvemyastro",
   "repo": "eg013ra1n/solvemyastro",
-  "fetchedAt": "2026-12-29T11:00:03.748Z",
+  "fetchedAt": "2026-12-30T10:47:02.443Z",
   "stars": 1,
   "forks": 0,
   "archived": false,
-  "pushedAt": "2026-12-28T22:42:06Z",
+  "pushedAt": "2026-12-30T09:41:04Z",
   "createdAt": "2026-08-24T10:15:33Z",
   "ownerType": "User",
-  "commits90": 98,
-  "commits365": 150,
-  "lastReleaseAt": "2026-12-28T21:47:19Z",
+  "commits90": 104,
+  "commits365": 156,
+  "lastReleaseAt": "2026-12-30T09:41:16Z",
   "issuesSampled": 0,
   "issueResponseDays": null,
   "prsSampled": 0,
   "prMergeRate": null,
   "prMedianMergeDays": null,
   "contributors": 2,
-  "topContributorShare": 0.827
+  "topContributorShare": 0.833
 }

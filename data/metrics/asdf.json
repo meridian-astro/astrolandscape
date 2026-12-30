@@ -1,7 +1,7 @@
 {
   "slug": "asdf",
   "repo": "asdf-format/asdf",
-  "fetchedAt": "2026-12-29T11:00:03.748Z",
+  "fetchedAt": "2026-12-30T10:47:02.443Z",
   "stars": 574,
   "forks": 71,
   "archived": false,
@@ -9,7 +9,7 @@
   "createdAt": "2014-03-25T19:00:43Z",
   "ownerType": "Organization",
   "commits90": 42,
-  "commits365": 482,
+  "commits365": 480,
   "lastReleaseAt": "2026-10-19T16:48:37Z",
   "issuesSampled": 14,
   "issueResponseDays": 60,
