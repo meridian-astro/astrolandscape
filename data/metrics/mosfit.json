@@ -1,21 +1,21 @@
 {
   "slug": "mosfit",
   "repo": "guillochon/mosfit",
-  "fetchedAt": "2026-12-30T10:47:02.443Z",
+  "fetchedAt": "2026-12-31T10:58:15.606Z",
   "stars": 58,
   "forks": 63,
   "archived": false,
-  "pushedAt": "2026-12-29T21:19:35Z",
+  "pushedAt": "2026-12-30T22:11:16Z",
   "createdAt": "2016-09-09T15:37:55Z",
   "ownerType": "User",
-  "commits90": 67,
-  "commits365": 151,
-  "lastReleaseAt": "2026-10-28T14:52:51Z",
+  "commits90": 83,
+  "commits365": 167,
+  "lastReleaseAt": "2026-12-30T22:06:16Z",
   "issuesSampled": 28,
   "issueResponseDays": 11.91,
   "prsSampled": 0,
   "prMergeRate": null,
   "prMedianMergeDays": null,
   "contributors": 18,
-  "topContributorShare": 0.817
+  "topContributorShare": 0.816
 }

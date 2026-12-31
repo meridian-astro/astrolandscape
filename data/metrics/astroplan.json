@@ -1,7 +1,7 @@
 {
   "slug": "astroplan",
   "repo": "astropy/astroplan",
-  "fetchedAt": "2026-12-30T10:47:02.443Z",
+  "fetchedAt": "2026-12-31T10:58:15.606Z",
   "stars": 227,
   "forks": 137,
   "archived": false,
@@ -12,7 +12,7 @@
   "commits365": 249,
   "lastReleaseAt": "2026-12-27T23:51:42Z",
   "issuesSampled": 20,
-  "issueResponseDays": 43.09,
+  "issueResponseDays": 31.67,
   "prsSampled": 0,
   "prMergeRate": null,
   "prMedianMergeDays": null,

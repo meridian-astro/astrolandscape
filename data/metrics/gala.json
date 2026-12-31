@@ -1,15 +1,15 @@
 {
   "slug": "gala",
   "repo": "adrn/gala",
-  "fetchedAt": "2026-12-30T10:47:02.443Z",
+  "fetchedAt": "2026-12-31T10:58:15.606Z",
   "stars": 153,
   "forks": 69,
   "archived": false,
-  "pushedAt": "2026-12-28T19:41:52Z",
+  "pushedAt": "2026-12-30T21:20:51Z",
   "createdAt": "2014-03-10T00:56:18Z",
   "ownerType": "User",
-  "commits90": 189,
-  "commits365": 413,
+  "commits90": 197,
+  "commits365": 421,
   "lastReleaseAt": "2026-12-01T14:42:05Z",
   "issuesSampled": 12,
   "issueResponseDays": 5.03,
@@ -17,5 +17,5 @@
   "prMergeRate": null,
   "prMedianMergeDays": null,
   "contributors": 25,
-  "topContributorShare": 0.908
+  "topContributorShare": 0.907
 }

@@ -1,7 +1,7 @@
 {
   "slug": "dust-extinction",
   "repo": "karllark/dust_extinction",
-  "fetchedAt": "2026-12-30T10:47:02.443Z",
+  "fetchedAt": "2026-12-31T10:58:15.606Z",
   "stars": 51,
   "forks": 29,
   "archived": false,
@@ -9,7 +9,7 @@
   "createdAt": "2017-01-08T19:10:24Z",
   "ownerType": "User",
   "commits90": 15,
-  "commits365": 78,
+  "commits365": 74,
   "lastReleaseAt": "2026-02-06T20:36:29Z",
   "issuesSampled": 20,
   "issueResponseDays": 1.26,

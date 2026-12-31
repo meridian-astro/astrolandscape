@@ -1,21 +1,21 @@
 {
   "slug": "fsps",
   "repo": "cconroy20/fsps",
-  "fetchedAt": "2026-12-30T10:47:02.443Z",
+  "fetchedAt": "2026-12-31T10:58:15.606Z",
   "stars": 109,
   "forks": 57,
   "archived": false,
-  "pushedAt": "2026-12-29T20:15:34Z",
+  "pushedAt": "2026-12-30T21:01:58Z",
   "createdAt": "2015-04-16T20:10:57Z",
   "ownerType": "User",
-  "commits90": 7,
-  "commits365": 31,
-  "lastReleaseAt": "2026-08-03T14:25:14Z",
+  "commits90": 11,
+  "commits365": 35,
+  "lastReleaseAt": "2026-12-30T20:58:16Z",
   "issuesSampled": 25,
   "issueResponseDays": 60,
   "prsSampled": 0,
   "prMergeRate": null,
   "prMedianMergeDays": null,
   "contributors": 11,
-  "topContributorShare": 0.601
+  "topContributorShare": 0.591
 }
