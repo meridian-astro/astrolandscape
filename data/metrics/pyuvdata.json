@@ -1,7 +1,7 @@
 {
   "slug": "pyuvdata",
   "repo": "radioastronomysoftwaregroup/pyuvdata",
-  "fetchedAt": "2026-12-31T10:58:15.606Z",
+  "fetchedAt": "2027-01-01T11:07:29.125Z",
   "stars": 103,
   "forks": 44,
   "archived": false,
@@ -16,6 +16,6 @@
   "prsSampled": 0,
   "prMergeRate": null,
   "prMedianMergeDays": null,
-  "contributors": 45,
+  "contributors": 44,
   "topContributorShare": 0.429
 }

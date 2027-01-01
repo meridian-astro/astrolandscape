@@ -1,21 +1,21 @@
 {
   "slug": "lenstronomy",
   "repo": "lenstronomy/lenstronomy",
-  "fetchedAt": "2026-12-31T10:58:15.606Z",
+  "fetchedAt": "2027-01-01T11:07:29.125Z",
   "stars": 228,
-  "forks": 146,
+  "forks": 147,
   "archived": false,
-  "pushedAt": "2026-12-30T21:42:16Z",
+  "pushedAt": "2027-01-01T00:45:23Z",
   "createdAt": "2017-02-02T22:01:06Z",
   "ownerType": "Organization",
-  "commits90": 215,
-  "commits365": 759,
+  "commits90": 233,
+  "commits365": 777,
   "lastReleaseAt": "2026-10-29T01:25:13Z",
   "issuesSampled": 19,
   "issueResponseDays": 0.37,
   "prsSampled": 0,
   "prMergeRate": null,
   "prMedianMergeDays": null,
-  "contributors": 75,
-  "topContributorShare": 0.489
+  "contributors": 76,
+  "topContributorShare": 0.49
 }
