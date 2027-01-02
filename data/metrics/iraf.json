@@ -1,7 +1,7 @@
 {
   "slug": "iraf",
   "repo": "iraf-community/iraf",
-  "fetchedAt": "2027-01-01T11:07:29.125Z",
+  "fetchedAt": "2027-01-02T10:25:10.842Z",
   "stars": 184,
   "forks": 54,
   "archived": false,
@@ -9,7 +9,7 @@
   "createdAt": "2017-04-26T09:46:06Z",
   "ownerType": "Organization",
   "commits90": 0,
-  "commits365": 57,
+  "commits365": 54,
   "lastReleaseAt": "2026-09-09T09:25:58Z",
   "issuesSampled": 25,
   "issueResponseDays": 0.13,

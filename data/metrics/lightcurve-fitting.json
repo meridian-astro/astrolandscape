@@ -1,15 +1,15 @@
 {
   "slug": "lightcurve-fitting",
   "repo": "boom-astro/lightcurve-fitting",
-  "fetchedAt": "2027-01-01T11:07:29.125Z",
+  "fetchedAt": "2027-01-02T10:25:10.842Z",
   "stars": 3,
   "forks": 6,
   "archived": false,
-  "pushedAt": "2026-12-05T18:04:17Z",
+  "pushedAt": "2027-01-01T22:43:01Z",
   "createdAt": "2026-02-22T01:29:00Z",
   "ownerType": "Organization",
-  "commits90": 45,
-  "commits365": 85,
+  "commits90": 47,
+  "commits365": 87,
   "lastReleaseAt": null,
   "issuesSampled": 0,
   "issueResponseDays": null,
@@ -17,5 +17,5 @@
   "prMergeRate": null,
   "prMedianMergeDays": null,
   "contributors": 3,
-  "topContributorShare": 0.747
+  "topContributorShare": 0.741
 }

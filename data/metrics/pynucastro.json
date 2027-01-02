@@ -1,7 +1,7 @@
 {
   "slug": "pynucastro",
   "repo": "pynucastro/pynucastro",
-  "fetchedAt": "2027-01-01T11:07:29.125Z",
+  "fetchedAt": "2027-01-02T10:25:10.842Z",
   "stars": 93,
   "forks": 48,
   "archived": false,
@@ -9,7 +9,7 @@
   "createdAt": "2015-12-14T18:18:03Z",
   "ownerType": "Organization",
   "commits90": 56,
-  "commits365": 334,
+  "commits365": 333,
   "lastReleaseAt": "2026-10-30T14:27:52Z",
   "issuesSampled": 0,
   "issueResponseDays": null,

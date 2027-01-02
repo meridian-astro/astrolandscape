@@ -1,15 +1,15 @@
 {
   "slug": "astropy-healpix",
   "repo": "astropy/astropy-healpix",
-  "fetchedAt": "2027-01-01T11:07:29.125Z",
+  "fetchedAt": "2027-01-02T10:25:10.842Z",
   "stars": 63,
   "forks": 30,
   "archived": false,
-  "pushedAt": "2027-01-01T09:13:28Z",
+  "pushedAt": "2027-01-02T02:33:52Z",
   "createdAt": "2016-08-14T20:13:51Z",
   "ownerType": "Organization",
-  "commits90": 4,
-  "commits365": 42,
+  "commits90": 5,
+  "commits365": 43,
   "lastReleaseAt": "2026-07-20T20:57:57Z",
   "issuesSampled": 13,
   "issueResponseDays": 0.21,
@@ -17,5 +17,5 @@
   "prMergeRate": null,
   "prMedianMergeDays": null,
   "contributors": 18,
-  "topContributorShare": 0.445
+  "topContributorShare": 0.444
 }

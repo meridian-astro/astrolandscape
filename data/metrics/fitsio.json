@@ -1,14 +1,14 @@
 {
   "slug": "fitsio",
   "repo": "esheldon/fitsio",
-  "fetchedAt": "2027-01-01T11:07:29.125Z",
+  "fetchedAt": "2027-01-02T10:25:10.842Z",
   "stars": 151,
   "forks": 66,
   "archived": false,
-  "pushedAt": "2026-12-31T17:59:36Z",
+  "pushedAt": "2027-01-01T22:13:01Z",
   "createdAt": "2011-09-12T05:35:41Z",
   "ownerType": "User",
-  "commits90": 7,
+  "commits90": 9,
   "commits365": 46,
   "lastReleaseAt": "2026-07-16T12:14:01Z",
   "issuesSampled": 20,
@@ -16,6 +16,6 @@
   "prsSampled": 0,
   "prMergeRate": null,
   "prMedianMergeDays": null,
-  "contributors": 31,
-  "topContributorShare": 0.668
+  "contributors": 32,
+  "topContributorShare": 0.667
 }

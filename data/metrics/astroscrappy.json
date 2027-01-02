@@ -1,7 +1,7 @@
 {
   "slug": "astroscrappy",
   "repo": "astropy/astroscrappy",
-  "fetchedAt": "2027-01-01T11:07:29.125Z",
+  "fetchedAt": "2027-01-02T10:25:10.842Z",
   "stars": 82,
   "forks": 35,
   "archived": false,
@@ -9,7 +9,7 @@
   "createdAt": "2015-06-03T23:53:02Z",
   "ownerType": "Organization",
   "commits90": 4,
-  "commits365": 16,
+  "commits365": 15,
   "lastReleaseAt": "2025-10-31T15:40:28Z",
   "issuesSampled": 17,
   "issueResponseDays": 55.46,
